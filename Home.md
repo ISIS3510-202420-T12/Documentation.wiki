@@ -1,4 +1,4 @@
-Welcome to the team 12 wiki! Here you will find all the information about the activities we will made during this period. 
+Welcome to the team 12 wiki! Here you will find all the information about the activities we will make during this period. 
 
 [Week 1](https://github.com/MISO12-20242/Documentation/wiki/Week-1)
 
