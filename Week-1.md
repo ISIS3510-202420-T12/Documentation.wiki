@@ -1,4 +1,4 @@
-[Home](https://github.com/MISO12-20242/Documentation/wiki)
+[Home](https://github.com/MOVILES20242-12/Documentation/wiki)
 
 In this week we selected 2 apps, one made with Flutter and the other one made with Kotlin.
 
