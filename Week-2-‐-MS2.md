@@ -9,7 +9,7 @@
 
 * Food waste - Ronald Pardo
 
-* Los Andes parking App - Julián Castro
+* Los Andes parking App - Julián Castro, Alejandro Gómez
 
 * Wheel App - Daniel Acevedo
 
