@@ -7,7 +7,7 @@
 
 * Clothes in Bogota(Reuse) - Julián Villate
 
-* Food waste - Ronald Pardo
+* Sustainable transportation on a university campus - Ronald Pardo
 
 * Los Andes parking App - Julián Castro, Alejandro Gómez
 
