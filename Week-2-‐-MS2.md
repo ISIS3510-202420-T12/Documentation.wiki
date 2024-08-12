@@ -11,7 +11,7 @@
 
 * Los Andes parking App - Julián Castro
 
-* Wheel App
+* Wheel App - Daniel Acevedo
 
 ## Interview structure
 
