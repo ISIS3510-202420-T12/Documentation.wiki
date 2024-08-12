@@ -11,7 +11,7 @@
 
 * Los Andes parking App - Julián Castro, Alejandro Gómez
 
-* Wheel App - Daniel Acevedo
+* Wheels App - Daniel Acevedo
 
 ## Interview structure
 
@@ -52,3 +52,6 @@ If the answer is yes, ask **Would you use an App that helps you find a parking s
 
 ***End of the interview***
 
+### Wheels App
+
+***Greeting and start of the interview***
