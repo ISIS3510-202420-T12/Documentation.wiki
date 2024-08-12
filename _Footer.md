@@ -1,1 +1,1 @@
-![](https://bloqueneon.uniandes.edu.co/content/enforced/291256-UN_202420_ISIS3510_I/CONSTR_APLICACIONES_MOVILES/assets/images/banner%20completo.png?ou=291256)
+<img width="1335" alt="banner completo" src="https://github.com/user-attachments/assets/81c64a40-b290-487a-85e9-f4a31278b742">
