@@ -5,11 +5,11 @@
 
 ## Problems selected
 
-* Clothes in Bogota(Reuse) Julian Villate
+* Clothes in Bogota(Reuse) - Julián Villate
 
 * Student brigade
 
-* Los Andes parking App
+* Los Andes parking App - Julián Castro
 
 * Wheel App
 
@@ -33,6 +33,22 @@ If the answer is yes ask **¿Would you use an App to buy used clothes?** _This f
 
 if the answer is no ask **why**... _Understanding the reasons behind any reluctance to buy used clothes can provide valuable insights into potential barriers or misconceptions. These insights can guide the development of the app by addressing these concerns, whether they are related to hygiene, quality, or stigma associated with used clothing._
 
+
+***End of the interview***
+
+### Los Andes parking App
+
+***Greeting and start of the interview***
+
+**How often do you use your car to go to Uniandes?** _This question helps to understand how often does this problem affect the interviewee in the span of a week. It's very important for the app's development, as it helps to see the bigger picture and define which are the worst days in terms of finding a parking spot._
+
+**Which are the hours that you think it's more difficult to find a parking spot?** _This question helps to understand, in the days he/she uses his/her car, at what time does this problem really affect the interviewee. It's very important for the app's development, as it helps to understand and define which are the peak and off-peak hours in every day of the week._
+
+**Which parking lot do you usually go to?** _This question addresses the capacity of the parking lots near Uniandes, and it can be key when it comes to the app's development and decision-taking, as it helps to establish a zone and know which parking lots should be taken into consideration and which ones shouldn't.
+
+**Have you ever found your preferred parking lot full or you ever had problems finding a spot there?** _This question directly tackles the core of the app’s idea, which is to solve the problem of not finding a parking spot near Uniandes. The answer helps in identifying how difficult this problem is for students. Taking all this into account, we can find the way to shape the app so it helps solve the problem._
+
+If the answer is yes, ask **Would you use an App that helps you find a parking spot?** _This follow-up question is aimed towards knowing how comfortable would the interviewee feel using an app that tells where can he/she find an empty spot, or if he/she rather look for it on his/her own, which is also understandable._
 
 ***End of the interview***
 
