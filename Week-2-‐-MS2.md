@@ -61,5 +61,5 @@ If the answer is yes, ask **Would you use an App that helps you find a parking s
 Before starting the interview, both the interviewer will present themselves and the interviewer will tell the person to be interviewed the reason as to why this interview is being made and what the problem is about, then questions will be made. 
 
 | Question | Purpose | Possible follow-ups |
-| --------------------------------------------------------------------
+| ---------|---------|---------------------|
 | What is your primary mode of transportation to and from the university? | To establish a baseline understanding of current transportation habits. This helps identify the most common modes of transportation and overall satisfaction levels, which will inform the areas where the new solution can provide the most value. | How long does your typical commute take? \n How satisfied are you with this mode of transportation on a scale of 1-10? Why? |
