@@ -44,7 +44,7 @@ if the answer is no ask **why**... _Understanding the reasons behind any relucta
 
 **Which are the hours that you think it's more difficult to find a parking spot?** _This question helps to understand, in the days he/she uses his/her car, at what time does this problem really affect the interviewee. It's very important for the app's development, as it helps to understand and define which are the peak and off-peak hours in every day of the week._
 
-**Which parking lot do you usually go to?** _This question addresses the capacity of the parking lots near Uniandes, and it can be key when it comes to the app's development and decision-taking, as it helps to establish a zone and know which parking lots should be taken into consideration and which ones shouldn't.
+**Which parking lot do you usually go to?** _This question addresses the capacity of the parking lots near Uniandes, and it can be key when it comes to the app's development and decision-taking, as it helps to establish a zone and know which parking lots should be taken into consideration and which ones shouldn't._
 
 **Have you ever found your preferred parking lot full or you ever had problems finding a spot there?** _This question directly tackles the core of the app’s idea, which is to solve the problem of not finding a parking spot near Uniandes. The answer helps in identifying how difficult this problem is for students. Taking all this into account, we can find the way to shape the app so it helps solve the problem._
 
