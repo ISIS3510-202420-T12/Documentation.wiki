@@ -5,7 +5,7 @@
 
 ## Problems selected
 
-* Clothes in Bogota(Reuse) - Julián Villate
+* Clothes in Bogota(Reuse) - Julián Villate, Laura Arias
 
 * Sustainable transportation on a university campus - Ronald Pardo
 
