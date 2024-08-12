@@ -7,7 +7,7 @@
 
 * Clothes in Bogota(Reuse) - Julián Villate
 
-* Student brigade
+* Food waste - Ronald Pardo
 
 * Los Andes parking App - Julián Castro
 
