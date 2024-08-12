@@ -1,11 +1,6 @@
-[Home](https://github.com/MOVILES20242-12/Documentation/wiki)
+# Problems we're interested in
 
-***
-
-
-## Problems selected
-
-* Clothes in Bogota(Reuse) - Julián Villate, Laura Arias
+* Clothes in Bogota (Reuse) - Julián Villate, Laura Arias
 
 * Sustainable transportation on a university campus - Ronald Pardo
 
