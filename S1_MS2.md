@@ -139,4 +139,5 @@ The interview was short but smooth as we could get answer to very important ques
 
 **Julian:** Ok thank you very much.
 
-Would you like any further edits or additions to this script?
+
+***
