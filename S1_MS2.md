@@ -98,11 +98,7 @@ Before starting the interview, both the interviewer will present themselves and 
 The interview was short but smooth as we could get answer to very important questions. The interviwed stated that he often uses Internet to buy clothes, this means that internet is a very common channel to buy clothes nowadays. In the other hand, the interviewed said that he buys used clothes lowkey answering our most important question, are people really interested in this problem? Finally, I decided to be more direct and ask if he would use an app to buy second hand clothes and his answer was possitive
 
 ### Transcription
-Sure, let's translate the entire script into English for you while maintaining the original structure:
 
-Title: **Audio from WhatsApp 2024-08-13 at 16.43.09_c6b01a63.dat**
-
-Script Contents:
 
 **Julian:** Hello, thank you for taking the time to accept this interview. My name is Julian Villate, and I'm going to interview you about a project, ask some questions about a new application to sell used clothes. Would you mind answering some questions quickly?
 
