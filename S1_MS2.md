@@ -86,3 +86,64 @@ Before starting the interview, both the interviewer will present themselves and 
 | Question | Purpose | Possible follow-ups |
 | ---------|---------|---------------------|
 | What is your primary mode of transportation to and from the university? | To establish a baseline understanding of current transportation habits. This helps identify the most common modes of transportation and overall satisfaction levels, which will inform the areas where the new solution can provide the most value. | How long does your typical commute take? \n How satisfied are you with this mode of transportation on a scale of 1-10? Why? |
+
+
+
+## Interview Results
+
+***
+
+## Clothes in Bogota(reuse) Problem - Julian Villate
+### Summary
+The interview was short but smooth as we could get answer to very important questions. The interviwed stated that he often uses Internet to buy clothes, this means that internet is a very common channel to buy clothes nowadays. In the other hand, the interviewed said that he buys used clothes lowkey answering our most important question, are people really interested in this problem? Finally, I decided to be more direct and ask if he would use an app to buy second hand clothes and his answer was possitive
+
+### Transcription
+Sure, let's translate the entire script into English for you while maintaining the original structure:
+
+Title: **Audio from WhatsApp 2024-08-13 at 16.43.09_c6b01a63.dat**
+
+Script Contents:
+
+**Julian:** Hello, thank you for taking the time to accept this interview. My name is Julian Villate, and I'm going to interview you about a project, ask some questions about a new application to sell used clothes. Would you mind answering some questions quickly?
+
+**Obed:** Sure, no problem.
+
+**Julian:** Before starting, it
+
+**Obed:** would be good if I could record
+
+**Julian:** this interview, to be able to review your answers later. It is important that you know that this information is going to be kept confidential. Do you agree with this?
+
+**Obed:** Yes, yes, no problem.
+
+**Julian:** Well, the first question is, how old are you?
+
+**Obed:** I am 22 years old.
+
+**Julian:** And how often do you buy clothes?
+
+**Obed:** Um, not very often, actually, only when I have money, every 3 to 6 months, when I need a new outfit or something. But in reality, not very often.
+
+**Julian:** Ok, and where do you buy these clothes?
+
+**Obed:** Actually, online, I like
+
+**Julian:** to buy online.
+
+**Obed:** I buy from brands that are quite large.
+
+**Julian:** Ok, and well, if there was an application specifically where you could buy exclusively second-hand clothes, would you use it?
+
+**Obed:** Yes, as I mentioned, I use a lot of applications online and, well, websites. And well, of course, if there is the opportunity to buy in retail through the application or a website, I think I will do it.
+
+**Julian:** Ok, very much for your time and your answers. If you have any opinion, any additional comment you'd like to share, don't hesitate to tell me.
+
+**Obed:** Ok, I don't think I
+
+**Julian:** have any comment, but thanks.
+
+**Obed:** Ok, very
+
+**Julian:** much.
+
+Would you like any further edits or additions to this script?
