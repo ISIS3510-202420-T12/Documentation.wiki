@@ -134,12 +134,9 @@ The interview was short but smooth as we could get answer to very important ques
 
 **Julian:** Ok, very much for your time and your answers. If you have any opinion, any additional comment you'd like to share, don't hesitate to tell me.
 
-**Obed:** Ok, I don't think I
+**Obed:** Ok, I don't think I have any comment, but thanks.
 
-**Julian:** have any comment, but thanks.
 
-**Obed:** Ok, very
-
-**Julian:** much.
+**Julian:** Ok thank you very much.
 
 Would you like any further edits or additions to this script?
