@@ -148,3 +148,18 @@ The interview was short but smooth as we could get answer to very important ques
 
 
 ***
+
+## Sustainable Transportation on a University Campus in Bogotá - Ronald Pardo
+
+This interview was made in english with the help of a college student from Uniandes in the half of their careers and with enough experience to know about what transportation mediums would fit her best and on which situations. An important factor to take into account when it comes to analyse a possible solution is the socioeconomical stadistics, because these might differ from college to college and also the location on which this college and where most of their students live at. 
+
+https://github.com/user-attachments/assets/64b0cfd4-007e-4a36-a545-5183e7eceb7e
+
+### Defining the problem: What? How? Why? Who?
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | lorem | lorem | lorem | lorem |
+| 2 | lorem | lorem | lorem | lorem |
+| 3 | lorem | lorem | lorem | lorem |
+| 4 | lorem | lorem | lorem | lorem |
