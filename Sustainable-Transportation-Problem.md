@@ -27,3 +27,10 @@ This interview was made in english with the help of a college student from Unian
 https://github.com/user-attachments/assets/64b0cfd4-007e-4a36-a545-5183e7eceb7e
 
 ## Situations
+
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | It's early in the morning and the class starts at 6:30 am, and I am late | Too many people are waiting in line for the next bus, others are skipping turns, and some are pushing people | The majority of people in the city use the same method of transportation (Transmilenio), and it's peak hour | A college student with a midterm at 6:30 am |
+| 2 | There's a demonstration of people on a main highway, and the bus stops so people leave the bus | People are desperate to get back home, and the situation is confusing as to why people are leaving, so they do the same | The highway is blocked, and it might take an hour for it to be clear so that the bus can move again | A college student who stayed up all night yesterday and had a bad day with exams today |
+| 3 | I can't find a convenient route back to my home | The public transport routes are not built near my home, and I have to resort to private ways of transportation | I want to get back to my home fast because the traffic on the route is heavy, but I have to spend large amounts of money monthly to go back home | A college student who lives far from the city center and has a scholarship |
+| 4 | I get sick most of the times when I go back home | Whenever I take public transportation, it is always full of people, and being too close is inevitable in those cases | On a bus with many people, the probability of someone having a cold is high, and most of them are not careful with sanitary measures | A teacher who has to lecture every day of the week, 5 hours a day, with throat pain |
