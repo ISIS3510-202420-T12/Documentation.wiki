@@ -82,9 +82,9 @@ The interview was short but smooth as we could get answer to very important ques
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
 | 1 | I want to sell my favorite jacket | Letting people put the prices themselves if they like it | I've been growing an the jacket doesn't fit me anymore| A teenager at 8:00 am|
-| 2 | Juan is walking on the septima and finds cheap clothes | Vendors often gather in the septima to sell used clothes| j | A college student who stayed up all night yesterday and had a bad day with exams today |
-| 3 | I can't find a convenient route back to my home | The public transport routes are not built near my home, and I have to resort to private ways of transportation | I want to get back to my home fast because the traffic on the route is heavy, but I have to spend large amounts of money monthly to go back home | A college student who lives far from the city center and has a scholarship |
-| 4 | I get sick most of the times when I go back home | Whenever I take public transportation, it is always full of people, and being too close is inevitable in those cases | On a bus with many people, the probability of someone having a cold is high, and most of them are not careful with sanitary measures | A teacher who has to lecture every day of the week, 5 hours a day, with throat pain |
+| 2 | Juan is walking on the septima and finds cheap clothes | He find vendors on the street | Vendors often gather in the septima to sell used clothes | A 17 old man who is new in Bogota |
+| 3 | George doesn't have money but needs new clothes | He spended all his money | Needs new clothes for a date | A teenager who likes Fashion|
+| 4 | Juana gives her clothes to her friend | She packed all her old clothes and drived to her friend's house | She outgrowth her clothes and her friend likes her clothes | A yound adult in Bogota |
 
 # Interview 2
 _Author: Laura Arias_
