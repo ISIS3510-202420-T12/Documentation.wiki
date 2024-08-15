@@ -25,5 +25,5 @@ _You'll find details and interviews by clicking on each problem_
 # Video of the solution prototype (blueprint)
 
 
-# Protype details
+# Prototype details
 You can find the figma where we made the prototype [here](https://www.figma.com/design/AFPhCXJEk5dhCUma08IOwy/Prototipo-moviles?node-id=0-1&t=xyBLS7dCz2euZYsS-1)
