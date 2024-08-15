@@ -7,7 +7,7 @@ _You'll find details and interviews by clicking on each problem_
 
 * [Los Andes parking app](https://github.com/MOVILES20242-12/Documentation/wiki/Los-Andes-Parking-Problem) - Interviews by **Julián Castro** and **Alejandro Gómez**
 
-* [Wheels app] - Interview by **Daniel Acevedo**
+* [Wheels app](https://github.com/MOVILES20242-12/Documentation/wiki/Wheels-App-Problem) - Interview by **Daniel Acevedo**
 
 ## Interview structure
 
