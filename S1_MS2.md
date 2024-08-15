@@ -1,12 +1,13 @@
 # Problems we're interested in
+_You'll find details and interviews by clicking on each problem_
 
-* Clothes in Bogota (Reuse) - Julián Villate, Laura Arias
+* [Clothes in Bogota (Reuse)](https://github.com/MOVILES20242-12/Documentation/wiki/Clothes-in-Bogota-Problem) - Interviews by **Julián Villate** and **Laura Arias**
 
-* Sustainable transportation on a university campus - Ronald Pardo
+* [Sustainable transportation on a university campus] - Interview by **Ronald Pardo**
 
-* Los Andes parking App - Julián Castro, Alejandro Gómez
+* [Los Andes parking app] - Interviews by **Julián Castro** and **Alejandro Gómez**
 
-* Wheels App - Daniel Acevedo
+* [Wheels app] - Interview by **Daniel Acevedo**
 
 ## Interview structure
 
