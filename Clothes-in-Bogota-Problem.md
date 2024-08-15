@@ -91,6 +91,41 @@ _Author: Laura Arias_
 
 ## Interview Structure
 
+**Background information**
+
+* Can you please tell me your name, age, and occupation?
+    * **Purpose:** To have an understanding of who the interviewee is and have information to build a profile around their answers.
+
+**Experience with the issue**
+
+* Usually, what do you do with clothes that you’re not wearing anymore? Be it because they become too old, you don’t use them enough or you simply don’t want them in your closet anymore.
+    * **Purpose:** To get information on how the interviewee currently deals with old clothes, if they’re going to waste or being repurposed.
+
+* How difficult is it for you to find a proper place to dispose of used clothing?
+    * **Purpose:** To get a sense on how prominent the issue could be and get more information on how the issue has affected them.
+
+**Second-hand clothing buy-sell and donation**
+
+* Have you ever bought second-hand clothes? What are your thoughts on the practice of buying and selling second-hand clothing?
+    * **Purpose:** To redirect the conversation towards the buy-sell of second-hand clothing and obtain their perspective on the matter and if it is something they do actively.
+
+* What do you think about clothes donation? Do you know of any places where you can do so?
+    * **Purpose:** To redirect the conversation towards donation and know how informed the interviewee is on clothes donation.
+
+* Personally, would you rather sell your old clothes or donate them? Why?
+    * **Purpose:** To see the preference on each service and the reason behind it so it can be taken into account when developing a solution.
+
+**Thoughts on a tool**
+
+* Would you think it useful to have a tool that allows you to easily sell/donate your old clothes or find second-hand clothing for sale?
+    * **Purpose:** To have a direct opinion on whether a tool resolving this issue would be seen as a good idea.
+
+**Closure**
+
+* Is there anything else you’d like to share about your experience with the handling of used clothing? Something you wish for on the matter or that could be relevant when trying to come up with a solution that helps reduce landfill contamination through clothes disposal?
+    * **Purpose:** To ensure all relevant topics have been discussed and to gather any additional insights the interviewee may have.
+
+
 ## Interview Summary
 
 ## Situations
