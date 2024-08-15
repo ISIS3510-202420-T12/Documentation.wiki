@@ -3,7 +3,7 @@ _You'll find details and interviews by clicking on each problem_
 
 * [Clothes in Bogota (Reuse)](https://github.com/MOVILES20242-12/Documentation/wiki/Clothes-in-Bogota-Problem) - Interviews by **Julián Villate** and **Laura Arias**
 
-* [Sustainable transportation on a university campus] - Interview by **Ronald Pardo**
+* [Sustainable transportation on a university campus](https://github.com/MOVILES20242-12/Documentation/wiki/Sustainable-Transportation-Problem) - Interview by **Ronald Pardo**
 
 * [Los Andes parking app] - Interviews by **Julián Castro** and **Alejandro Gómez**
 
