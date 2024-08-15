@@ -5,7 +5,7 @@ _You'll find details and interviews by clicking on each problem_
 
 * [Sustainable transportation on a university campus](https://github.com/MOVILES20242-12/Documentation/wiki/Sustainable-Transportation-Problem) - Interview by **Ronald Pardo**
 
-* [Los Andes parking app] - Interviews by **Julián Castro** and **Alejandro Gómez**
+* [Los Andes parking app](https://github.com/MOVILES20242-12/Documentation/wiki/Los-Andes-Parking-Problem) - Interviews by **Julián Castro** and **Alejandro Gómez**
 
 * [Wheels app] - Interview by **Daniel Acevedo**
 
