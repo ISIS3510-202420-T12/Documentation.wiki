@@ -35,3 +35,8 @@ _Author: Daniel Acevedo_
 |                                                                                                |                                                                                                          |  Was there anything about the user experience that discouraged you from continuing to use them?                                                              |
 | **What features do you think would be essential in a ride-sharing app for students?**          | To identify key functionalities that students expect in a ride-sharing app.                              |  How would these features improve your experience compared to WhatsApp or previous apps?                                                                     |
 |                                                                                                |                                                                                                          |  Are there any innovative features you can think of that could enhance the app?                                                                              |
+
+
+## Interview Summary
+
+## Situations
