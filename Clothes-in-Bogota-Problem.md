@@ -29,6 +29,9 @@ if the answer is no ask **why**... _Understanding the reasons behind any relucta
 
 ## Interview Summary
 
+https://github.com/user-attachments/assets/af929d84-bd77-4e73-96e6-fd9c8a78a66e
+
+
 ### Summary
 The interview was short but smooth as we could get answer to very important questions. The interviwed stated that he often uses Internet to buy clothes, this means that internet is a very common channel to buy clothes nowadays. In the other hand, the interviewed said that he buys used clothes lowkey answering our most important question, are people really interested in this problem? Finally, I decided to be more direct and ask if he would use an app to buy second hand clothes and his answer was possitive
 
