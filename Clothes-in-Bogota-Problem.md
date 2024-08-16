@@ -1,6 +1,6 @@
 # Overview
 
-The problem of used clothing in Bogotá has become increasingly concerning, as the city grapples with the environmental and social impact of textile waste. Many residents frequently discard clothing that is still in good condition, contributing to growing landfills and exacerbating pollution. Additionally, the informal second-hand market struggles to manage the sheer volume of discarded garments, often resulting in unsold items being improperly disposed of. This cycle not only harms the environment but also undermines efforts to promote sustainable fashion and responsible consumption in the city.
+The problem of the disposal of used clothing in Bogota has become increasingly concerning, as the city grapples with the environmental and social impact of textile waste. Many residents frequently discard clothing that is still in good condition, contributing to growing landfills and exacerbating pollution. Additionally, the informal second-hand market struggles to manage the sheer volume of discarded garments, often resulting in unsold items being improperly disposed of. This cycle not only harms the environment but also undermines efforts to promote sustainable fashion and responsible consumption in the city.
 
 # Interview 1
 _Author: Julián Villate_
@@ -9,7 +9,7 @@ _Author: Julián Villate_
 
 ***Greeting and start of the interview***
 
-**How old are you?** _Understanding the age of the interviewee is crucial as it helps in segmenting the target audience. Different age groups have varying shopping behaviors and attitudes towards buying used clothes. For example, younger audiences might be more open to sustainable fashion trends, while older individuals might have different priorities._
+**How old are you?** _Understanding the age of the interviewee is crucial as it helps in segmenting the target audience. Different age groups have varying shopping behaviours and attitudes towards buying used clothes. For example, younger audiences might be more open to sustainable fashion trends, while older individuals might have different priorities._
 
 
 
@@ -31,11 +31,9 @@ if the answer is no ask **why**... _Understanding the reasons behind any relucta
 
 https://github.com/user-attachments/assets/af929d84-bd77-4e73-96e6-fd9c8a78a66e
 
+The interview was short but smooth as we could get answers to very important questions. The interviewee stated that he often uses the Internet to buy clothes, which means the Internet is a very common channel to buy clothes nowadays. On the other hand, the interviewee said that he buys used clothes lowkey answering our most important question, are people really interested in this problem? Finally, I decided to be more direct and ask if he would use an app to buy second-hand clothes and his answer was positive
 
-### Summary
-The interview was short but smooth as we could get answer to very important questions. The interviwed stated that he often uses Internet to buy clothes, this means that internet is a very common channel to buy clothes nowadays. In the other hand, the interviewed said that he buys used clothes lowkey answering our most important question, are people really interested in this problem? Finally, I decided to be more direct and ask if he would use an app to buy second hand clothes and his answer was possitive
-
-### Transcription
+### Transcript
 
 
 **Julian:** Hello, thank you for taking the time to accept this interview. My name is Julian Villate, and I'm going to interview you about a project, ask some questions about a new application to sell used clothes. Would you mind answering some questions quickly?
@@ -46,7 +44,7 @@ The interview was short but smooth as we could get answer to very important ques
 
 **Obed:** would be good if I could record
 
-**Julian:** this interview, to be able to review your answers later. It is important that you know that this information is going to be kept confidential. Do you agree with this?
+**Julian:** This interview, to be able to review your answers later. It is important that you know that this information is going to be kept confidential. Do you agree with this?
 
 **Obed:** Yes, yes, no problem.
 
@@ -81,10 +79,10 @@ The interview was short but smooth as we could get answer to very important ques
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 | I want to sell my favorite jacket | Letting people put the prices themselves if they like it | I've been growing an the jacket doesn't fit me anymore| A teenager at 8:00 am|
-| 2 | Juan is walking on the septima and finds cheap clothes | He find vendors on the street | Vendors often gather in the septima to sell used clothes | A 17 old man who is new in Bogota |
-| 3 | George doesn't have money but needs new clothes | He spended all his money | Needs new clothes for a date | A teenager who likes Fashion|
-| 4 | Juana gives her clothes to her friend | She packed all her old clothes and drived to her friend's house | She outgrowth her clothes and her friend likes her clothes | A yound adult in Bogota |
+| 1 | I want to sell my favourite jacket | Letting people put the prices themselves if they like it | I've been growing and the jacket doesn't fit me anymore| A teenager at 8:00 am|
+| 2 | Juan is walking on the Septima and finds cheap clothes | He finds vendors on the street | Vendors often gather in the Septima to sell used clothes | A 17 old man who is new in Bogota |
+| 3 | George doesn't have money but needs new clothes | He spent all his money | Needs new clothes for a date | A teenager who likes Fashion|
+| 4 | Juana gives her clothes to her friend | She packs all her old clothes and drives to her friend's house | She outgrowth her clothes and her friend likes her clothes | A young adult in Bogota |
 
 # Interview 2
 _Author: Laura Arias_
@@ -102,7 +100,7 @@ _Author: Laura Arias_
     * **Purpose:** To get information on how the interviewee currently deals with old clothes, if they’re going to waste or being repurposed.
 
 * How difficult is it for you to find a proper place to dispose of used clothing?
-    * **Purpose:** To get a sense on how prominent the issue could be and get more information on how the issue has affected them.
+    * **Purpose:** To get a sense of how prominent the issue could be and get more information on how the issue has affected them.
 
 **Second-hand clothing buy-sell and donation**
 
@@ -113,7 +111,7 @@ _Author: Laura Arias_
     * **Purpose:** To redirect the conversation towards donation and know how informed the interviewee is on clothes donation.
 
 * Personally, would you rather sell your old clothes or donate them? Why?
-    * **Purpose:** To see the preference on each service and the reason behind it so it can be taken into account when developing a solution.
+    * **Purpose:** To see the preference for each service and the reason behind it so it can be taken into account when developing a solution.
 
 **Thoughts on a tool**
 
