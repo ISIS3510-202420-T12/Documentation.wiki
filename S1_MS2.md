@@ -35,6 +35,8 @@ An example of this ideation procress on Mural is explained here:
 
 On this image we can visualize the first, second and some part of the third step of the brainstorming process. Once we had all the ideas we voted them out and them combined the ones that looked very similar in groups of colors. 
 
+After grouping the ideas we could of merged them in single idea notes, but we considered that this would be enough as each idea has a significance and an essence in the way they were typed, also there were not big groups that would make us consider merging them in single ones.
+
 ## Solutions
 
 # Video of the solution prototype (blueprint)
