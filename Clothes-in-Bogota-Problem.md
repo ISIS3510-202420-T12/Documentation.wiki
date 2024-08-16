@@ -1,6 +1,6 @@
 # Overview
 
-[Resumen corto del problema]
+The problem of used clothing in Bogotá has become increasingly concerning, as the city grapples with the environmental and social impact of textile waste. Many residents frequently discard clothing that is still in good condition, contributing to growing landfills and exacerbating pollution. Additionally, the informal second-hand market struggles to manage the sheer volume of discarded garments, often resulting in unsold items being improperly disposed of. This cycle not only harms the environment but also undermines efforts to promote sustainable fashion and responsible consumption in the city.
 
 # Interview 1
 _Author: Julián Villate_
