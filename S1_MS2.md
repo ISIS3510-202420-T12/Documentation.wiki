@@ -21,6 +21,14 @@ _You'll find details and interviews by clicking on each problem_
 
 ## Procedure
 
+In order to make an useful brainstorm many steps had to be followed, specifically steps detailed on the Design thinking strategy. On this strategy we follow the following steps:
+
+1. Empathize: on this step we try to understand the user problem, in order to achieve this for 4 problems we had we used the interview results and made observations of the people that experienced this problem and also experienced them on first hand since these are problems we had faced before.
+
+2. Definition: through the use of journey maps and situations, which are reflected on the 4 What? How? Why? Who? tables made for each problem.
+
+3. Ideate: this is our last step and on which the brainstorming was made. We made the brainstorm focused on the selected problem and all the insights gathered. The team ideas were then virtualized on the tool Mural where we first did the brainstorming itself, secondly we made a votation on which each memeber had at much 3 votes, to then finally merge similar ideas into the same ones and refine the 
+
 ## Solutions
 
 # Video of the solution prototype (blueprint)
