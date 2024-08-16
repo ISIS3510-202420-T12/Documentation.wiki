@@ -27,7 +27,13 @@ In order to make an useful brainstorm many steps had to be followed, specificall
 
 2. Definition: through the use of journey maps and situations, which are reflected on the 4 What? How? Why? Who? tables made for each problem.
 
-3. Ideate: this is our last step and on which the brainstorming was made. We made the brainstorm focused on the selected problem and all the insights gathered. The team ideas were then virtualized on the tool Mural where we first did the brainstorming itself, secondly we made a votation on which each memeber had at much 3 votes, to then finally merge similar ideas into the same ones and refine the 
+3. Ideate: this is our last step and on which the brainstorming was made. We made the brainstorm focused on the selected problem and all the insights gathered. The team ideas were then virtualized on the tool Mural where we first did the brainstorming itself, secondly we made a votation on which each memeber had at much 3 votes, to then finally merge similar ideas into the same ones and refine the current ones to adapt them to a solution
+
+An example of this ideation procress on Mural is explained here:
+
+![image](https://github.com/user-attachments/assets/6c76344e-8d0b-40ad-8e04-c864dbf7273a)
+
+On this image we can visualize the first, second and some part of the third step of the brainstorming process. Once we had all the ideas we voted them out and them combined the ones that looked very similar in groups of colors. 
 
 ## Solutions
 
