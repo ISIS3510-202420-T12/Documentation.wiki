@@ -13,6 +13,7 @@ _You'll find details and interviews by clicking on each problem_
 # Journey Maps
 
 ## Journey Map 1
+![Obed's Journey Map](https://github.com/user-attachments/assets/325b1dd0-0ac1-4f2e-bfa7-ca3e26051796)
 
 ## Journey Map 2
 
