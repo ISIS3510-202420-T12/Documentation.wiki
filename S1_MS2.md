@@ -40,7 +40,3 @@ After grouping the ideas, we could have merged them into single idea notes, but 
 ## Solutions
 
 # Video of the solution prototype (blueprint)
-
-
-# Prototype details
-You can find the figma where we made the prototype [here](https://www.figma.com/design/AFPhCXJEk5dhCUma08IOwy/Prototipo-moviles?node-id=0-1&t=xyBLS7dCz2euZYsS-1)
