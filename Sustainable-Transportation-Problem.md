@@ -1,6 +1,6 @@
 # Overview
 
-[Resumen corto del problema]
+The problem of sustainable transportation on a university campus is very common. Many universities have a high number of students, faculty, and staff who commute to and from campus daily, resulting in a large carbon footprint and traffic congestion. An app could address this problem by providing a convenient and easy-to-use platform for coordinating carpooling and ride sharing, which can reduce the number of single-occupancy vehicles on the road, thus reducing the university's carbon footprint and traffic congestion.
 
 # Interview
 _Author: Ronald Pardo_
