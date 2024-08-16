@@ -1,6 +1,6 @@
 # Overview
 
-[Resumen corto del problema]
+The problem with the current Wheels service is that communication for ride-sharing among students is handled through uncoordinated WhatsApp groups. Drivers repeatedly share the same information, leading to inefficiencies, limited accessibility, and difficulty managing rides. This lack of structure makes the process cumbersome for both drivers and passengers, resulting in missed opportunities, frustration, and potential delays. A centralized app could streamline coordination, reduce parking occupancy, and lower transportation costs while fostering student collaboration.
 
 # Interview
 _Author: Daniel Acevedo_
