@@ -126,4 +126,9 @@ _Author: Laura Arias_
 
 ## Interview Summary
 
+
+https://github.com/user-attachments/assets/561ac094-bb74-4f0d-b8ba-2e38e7830794
+
+## Full Interview
+
 ## Situations
