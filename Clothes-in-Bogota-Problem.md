@@ -101,7 +101,7 @@ https://github.com/user-attachments/assets/561ac094-bb74-4f0d-b8ba-2e38e7830794
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 | Sara wants to donate her old clothes to charity | She doesn't stress much although she wishes she had more options | She has a family member to whom she can give the clothes for donation, but her aside, Sara doesn't really know of many other places where she could donate |
+| 1 | Sara wants to donate her old clothes to charity | She doesn't stress much although she wishes she had more options | She has a family member to whom she can give the clothes for donation, but her aside, Sara doesn't really know of many other places where she could donate | A young woman with old clothes that knows someone who works for charity |
 | 2 | Sara wants to buy second-hand clothes | She worries about the quality of the clothing and whether the price is fair | She doesn't always have a guarantee without knowing the seller is trustworthy or being able to properly assess the state of the fabric | A young adult looking for good clothes at a good price |
 | 3 | Sara
 | 4 | 
