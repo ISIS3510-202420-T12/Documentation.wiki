@@ -1,6 +1,12 @@
-Welcome to the team 12 wiki! Here you will find all the information about the activities we will make during this period. 
+# Team 12
+Welcome to the Team 12 wiki! Here you will find all the documentation on our project!
 
-[Week 1](https://github.com/MOVILES20242-12/Documentation/wiki/S1_MS1)
+## Flutter
+* Daniel Acevedo - DanielAcevedo99
+* Laura Arias - Laudarias
+* Julian Villate - JackRakham
 
-[Week 2](https://github.com/MOVILES20242-12/Documentation/wiki/S1_MS2)
-
+## Kotlin
+* Julián Castro - juliancdv20
+* Alejandro Gomez - AlejoGomezC
+* Ronald Pardo - Xia-an-Shu
