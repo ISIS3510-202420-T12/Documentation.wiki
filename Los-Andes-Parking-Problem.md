@@ -36,6 +36,28 @@ _Author:_ Alejandro Gómez Colorado
 
 ## Interview Structure
 
+***Greeting and start of the interview***
+
+**Do you frequently use the parking lot at Los Andes University? If so, how often do you experience difficulties finding a parking spot?**
+
+_This question helps gauge how often the interviewee faces the problem and how significant the parking issue is for regular users. It also sets the stage for understanding their level of frustration or need for a solution._
+
+**How long, on average, do you spend waiting in line to park your car at the university? Do you consider this time reasonable?**
+
+_This question aims to quantify the inconvenience by asking for specific details about waiting time. It also assesses the user's perception of what is acceptable, highlighting the severity of the issue._
+
+**Would you find it helpful to have real-time information about the parking lot's availability before arriving? Why or why not?**
+
+_This question assesses the interviewee's interest in a potential solution, specifically the usefulness of real-time data. It explores how such information could change their experience._
+
+**Have you ever missed a class or event due to difficulties finding parking? How did that experience impact you?**
+
+_By asking about personal experiences, this question seeks to understand the real-world consequences of the parking issue, making the problem more relatable and urgent._
+
+**If the university were to implement a solution, such as a mobile app providing real-time parking information, how likely would you be to use it?**
+
+_This final question assesses the likelihood of adoption for a proposed solution, giving an indication of whether the effort to develop such a tool would be worthwhile._
+
 ## Interview Summary
 
 ## Situacions
