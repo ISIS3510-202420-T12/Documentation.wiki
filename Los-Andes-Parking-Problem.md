@@ -69,4 +69,8 @@ _This final question assesses the likelihood of adoption for a proposed solution
 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 | I want to find a parking space at Uniandes | I'm stressed because I can't find any |It's rush hour | A teenager at 8:00 am|
+| 1 | I need to attend an important meeting on campus | I'm frustrated because the parking lot is full | There is no real-time information about availability | A professor running late at 10:30 am |
+| 2 | I want to park quickly to avoid missing my class | I'm anxious because the parking line is long | I didn't anticipate the demand at this time | A student arriving for a 9:00 am lecture |
+| 3 | I planned to study in the library for exams | I'm upset because I have to wait 30 minutes to park | It's exam week, and parking is in high demand | A senior student needing to study at 2:00 pm |
+| 4 | I need to drop off a project at the faculty office | I'm frustrated because I can't find a parking spot near the building | It's raining heavily, and all nearby spots are taken | A student with a deadline at 3:00 pm |
+
