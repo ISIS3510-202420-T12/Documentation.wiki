@@ -58,6 +58,9 @@ _By asking about personal experiences, this question seeks to understand the rea
 
 _This final question assesses the likelihood of adoption for a proposed solution, giving an indication of whether the effort to develop such a tool would be worthwhile._
 
+
+***End of the interview***
+
 ## Interview Summary
 
 ## Situacions
