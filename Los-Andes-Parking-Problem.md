@@ -1,6 +1,6 @@
 # Overview
 
-[Resumen corto del problema]
+Fashion industry is one of the most polluting in the world, with much of the discarded clothing, still in good condition, ending up in landfills, which increases pollution. A potential solution is to create a platform that connects people who want to get rid of their clothes with charities that can reuse or repurpose them, helping to reduce the environmental impact.
 
 # Interview 1
 _Author:_ Julián Castro del Valle
