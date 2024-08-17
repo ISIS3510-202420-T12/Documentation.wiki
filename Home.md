@@ -6,9 +6,9 @@ Welcome to the Team 12 wiki! Here you will find all the documentation on our pro
 ## Flutter
 * Daniel Acevedo - DanielAcevedo99
 * Laura Arias - Laudarias
-* Julian Villate - JackRakham
+* Julián Villate - JackRakham
 
 ## Kotlin
 * Julián Castro - juliancdv20
-* Alejandro Gomez - AlejoGomezC
+* Alejandro Gómez - AlejoGomezC
 * Ronald Pardo - Xia-an-Shu
