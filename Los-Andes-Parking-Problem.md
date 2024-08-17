@@ -27,6 +27,10 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_castrod_uniandes_edu_co/Ecv9
 
 ## Situations
 
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 | I want to find a parking space at Uniandes | I'm stressed because I can't find any |It's rush hour | A teenager at 8:00 am|
+
 # Interview 2
 _Author:_
 
