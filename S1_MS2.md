@@ -41,3 +41,5 @@ After grouping the ideas, we could have merged them into single idea notes, but 
 
 
 # Video of the solution prototype (blueprint)
+
+[Youtube link](https://www.youtube.com/watch?v=o0m4itNyCoc)
