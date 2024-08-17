@@ -31,6 +31,8 @@ If the answer is yes, ask **Would you use an App that helps you find a parking s
 |-----------|-------|------|------|------|
 | 1 | I want to find a parking space at Uniandes | I'm stressed because I can't find any |It's rush hour | A teenager at 8:00 am|
 | 2 | I want to reserve a parking spot in Uniandes| I'm worried of not finding a spot on time | I'm late to class | a Uniandino at 12 pm |
+| 3 | I need to arrive on time to the parking lot | I feel stressed because I don't want to leave my keys to the parking lot's administrator|I have an exam to attend | a student in rush hour|
+|4 | I need to arrive early to the university | I feel stressed because I can't find a spot | I'm a teaching assistant and my teacher needs me | a student at 2 pm |
 
 # Interview 2
 _Author:_ Alejandro Gómez Colorado
