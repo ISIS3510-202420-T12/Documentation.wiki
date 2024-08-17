@@ -3,7 +3,7 @@
 [Resumen corto del problema]
 
 # Interview 1
-_Author:_
+_Author:_ Julián Castro del Valle
 
 ## Interview Structure
 
