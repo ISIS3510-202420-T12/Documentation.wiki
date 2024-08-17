@@ -63,4 +63,6 @@ _This final question assesses the likelihood of adoption for a proposed solution
 
 ## Interview Summary
 
+[Full Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/a_gomez65_uniandes_edu_co/Eej3bYJboNRIoA3cNkZWpLcBL-C2Wa3BU6omIZ5py_CAZw?e=h8u5yb&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
 ## Situacions
