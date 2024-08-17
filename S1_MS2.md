@@ -39,6 +39,5 @@ In this image, we can visualize the first, second, and some part of the third st
 
 After grouping the ideas, we could have merged them into single idea notes, but we considered that this would be enough as each idea has a significance and an essence in the way they were typed. Also, there were not big groups that would make us consider merging them into single ones.
 
-## Solutions
 
 # Video of the solution prototype (blueprint)
