@@ -16,6 +16,8 @@ _You'll find details and interviews by clicking on each problem_
 ![Obed's Journey Map](https://github.com/user-attachments/assets/325b1dd0-0ac1-4f2e-bfa7-ca3e26051796)
 
 ## Journey Map 2
+![Customer Journey Map Whiteboard](https://github.com/user-attachments/assets/bfaa53ca-eb6e-4f12-a237-a30a3f910b55)
+
 
 # Brainstorming Process
 
