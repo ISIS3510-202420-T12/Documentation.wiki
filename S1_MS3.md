@@ -10,7 +10,7 @@
 
 _Author:_ Julian Villate
 
-_Prospestive user:_
+_Prospestive user:_ A practical and environmentally conscious adult man, aged 30-50, who values efficiency and sustainability. He regularly declutters his wardrobe, seeking convenient ways to sell or donate quality clothes he no longer needs. Motivated by a desire to reduce waste and contribute positively to the environment, he looks for user-friendly platforms that offer both financial benefits and a meaningful impact. With a busy lifestyle, he prefers solutions that are straightforward and time-efficient.
 
 ## Empathy Map 2
 _Author:_
