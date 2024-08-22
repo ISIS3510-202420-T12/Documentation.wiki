@@ -22,7 +22,7 @@ If consumers are educated about what happens to clothes after donation, they may
 ## Validation and aditional interviews
 
 The main purpose of the first hypothesis is check if it they really are too much clothes circulating in the market, more than we need in urban centers. This would implie that we should pay attention to the places where there is and there isn't overcomsuption.  
-We did a little interview to mainly students from the University and these were the results:
+"We conducted an interview mainly aimed to students from the university and these were the results:
 ![Grafica entrevista moviles 1](https://github.com/user-attachments/assets/1ec83e13-eba0-41fb-91e3-2cd784fab848)
 There were 52 person interviewed and surprisingly they proved the hypothesis wrong.
 
