@@ -5,7 +5,9 @@
 # Empathy Maps
 
 ## Empathy Map 1
-_Author:_
+![image](https://github.com/user-attachments/assets/f96ccae0-a680-489b-9aff-c9212a4e3d1d)
+
+_Author:_ Julian Villate
 
 _Prospestive user:_
 
