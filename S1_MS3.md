@@ -19,6 +19,8 @@ If awareness campaigns and convenient disposal options are not provided, the maj
 ### Hypothesis "Consumers believe that donating clothes is always beneficial, unaware that some donated items are not reused and end up contributing to waste"
 If consumers are educated about what happens to clothes after donation, they may be more selective and responsible in their donation practices, leading to a decrease in the volume of low-quality, non-reusable items being donated.
 
+## Validation and aditional interviews
+
 
 # Decision Process
 
