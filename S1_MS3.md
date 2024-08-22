@@ -12,14 +12,14 @@ Addressing clothing contamination through recycling, upcycling, and responsible 
 
 In order to understand the problem we made some hypothesis about what happens with used clothes in Bogotá.
 
-### Hypothesis "The fast fashion industry encourages overconsumption, leading to an excess of used clothes that are quickly discarded"
+#### Hypothesis "The fast fashion industry encourages overconsumption, leading to an excess of used clothes that are quickly discarded"
 If consumer attitudes shift towards valuing quality over quantity, and if the fashion industry promotes sustainable practices, the volume of used clothes being discarded will decrease, leading to a reduction in environmental contamination.
-###  Hypothesis "The majority of used clothes are not properly disposed of, leading to significant environmental contamination"
+####  Hypothesis "The majority of used clothes are not properly disposed of, leading to significant environmental contamination"
 If awareness campaigns and convenient disposal options are not provided, the majority of people will continue to dispose of their used clothes in landfills or incinerators, resulting in increased environmental pollution and resource depletion.
-### Hypothesis "Consumers believe that donating clothes is always beneficial, unaware that some donated items are not reused and end up contributing to waste"
+#### Hypothesis "Consumers believe that donating clothes is always beneficial, unaware that some donated items are not reused and end up contributing to waste"
 If consumers are educated about what happens to clothes after donation, they may be more selective and responsible in their donation practices, leading to a decrease in the volume of low-quality, non-reusable items being donated.
 
-## Validation and aditional interviews
+### Validation and aditional interviews
 
 The main purpose of the first hypothesis is check if it they really are too much clothes circulating in the market, more than we need in urban centers. This would implie that we should pay attention to the places where there is and there isn't overcomsuption.  
 "We conducted an interview mainly aimed to students from the university and these were the results:
