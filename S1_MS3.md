@@ -25,6 +25,9 @@ The main purpose of the first hypothesis is check if it they really are too much
 "We conducted an interview mainly aimed to students from the university and these were the results:
 ![Grafica entrevista moviles 1](https://github.com/user-attachments/assets/1ec83e13-eba0-41fb-91e3-2cd784fab848)
 There were 52 person interviewed and surprisingly they proved the hypothesis wrong.
+For the second hypothesis we needed to answer the questions "Hoe does people dispose of their old clothes", so we include this questions in our survey and these were the answers:
+![Grafica disposal de ropa](https://github.com/user-attachments/assets/f18e4ced-14e0-4af6-be0f-300c91f4c1d3)
+
 
 
 
