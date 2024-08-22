@@ -10,7 +10,7 @@ Addressing clothing contamination through recycling, upcycling, and responsible 
 
 ## Problem
 
-In order to validate the problem we made hipotesis about what happens with used clothes in Bogotá.
+In order to understand the problem we made some hypothesis about what happens with used clothes in Bogotá.
 
 ### Hypothesis "The fast fashion industry encourages overconsumption, leading to an excess of used clothes that are quickly discarded"
 If consumer attitudes shift towards valuing quality over quantity, and if the fashion industry promotes sustainable practices, the volume of used clothes being discarded will decrease, leading to a reduction in environmental contamination.
