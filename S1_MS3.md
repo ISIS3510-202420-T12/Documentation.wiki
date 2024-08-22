@@ -21,7 +21,7 @@ If consumers are educated about what happens to clothes after donation, they may
 
 ## Validation and aditional interviews
 
-The main purpose of the first hypothesis is check if it they really are too much clothes circulating in the market, more than we need.
+The main purpose of the first hypothesis is check if it they really are too much clothes circulating in the market, more than we need in urban centers. This would implie that we should pay attention to the places where there is and there isn't overcomsuption.  
 
 # Decision Process
 
