@@ -8,6 +8,16 @@ Moreover, the social impact of clothing waste cannot be overlooked. The disposal
 
 Addressing clothing contamination through recycling, upcycling, and responsible disposal practices is crucial for reducing environmental harm, conserving resources, and fostering a more sustainable and equitable society. By mitigating the negative effects of clothing waste, society can move toward a circular economy that values durability, reuse, and responsible consumption.
 
+## Problem
+
+In order to validate the problem we made hipotesis about what happens with used clothes in Bogotá.
+
+### The fast fashion industry encourages overconsumption, leading to an excess of used clothes that are quickly discarded.
+If consumer attitudes shift towards valuing quality over quantity, and if the fashion industry promotes sustainable practices, the volume of used clothes being discarded will decrease, leading to a reduction in environmental contamination.
+###  The majority of used clothes are not properly disposed of, leading to significant environmental contamination.
+If awareness campaigns and convenient disposal options are not provided, the majority of people will continue to dispose of their used clothes in landfills or incinerators, resulting in increased environmental pollution and resource depletion.
+###  Consumers believe that donating clothes is always beneficial, unaware that some donated items are not reused and end up contributing to waste.
+If consumers are educated about what happens to clothes after donation, they may be more selective and responsible in their donation practices, leading to a decrease in the volume of low-quality, non-reusable items being donated.
 
 
 # Decision Process
