@@ -42,7 +42,8 @@ _Prospestive user:_
 # Personas
 
 ## Persona 1
-_Authors:_
+_Authors:_ Daniel Acevedo
+![Ryan Castro](https://github.com/user-attachments/assets/92bacf0c-ccee-48b3-a9a6-2cfd26a0c919)
 
 ## Persona 2
 _Authors:_
