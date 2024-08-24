@@ -76,14 +76,12 @@ _Prospective user: Andrés Suárez_
 
 
 ## Empathy Map 5
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Laura Arias_
 
-_Prospestive user: [NOMBRE Y APELLIDO]_
+_Prospestive user: Sara Villa_
 
-## Empathy Map 6
-_Author: [NOMBRE Y APELLIDO]_
+![Empathy Map](https://github.com/user-attachments/assets/3dc4559e-300b-4b66-ada7-b026861d6d65)
 
-_Prospestive user: [NOMBRE Y APELLIDO]_
 
 # Personas
 
