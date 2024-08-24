@@ -91,11 +91,11 @@ _Authors: Daniel Acevedo & Ronald Pardo_
 
 
 ## Persona 2
-_Authors: Julián Villate_
+_Authors: Julián Villate & Julián Castro_
 ![image](https://github.com/user-attachments/assets/d7312cb8-8a57-4baa-b357-0926cc5e7217)
 
 ## Persona 3
-_Authors: Laura Arias_
+_Authors: Laura Arias & Alejandro Gómez_
 
 ![Personas-Donación](https://github.com/user-attachments/assets/c53f0056-2a55-4619-9903-1e4444940ce3)
 
