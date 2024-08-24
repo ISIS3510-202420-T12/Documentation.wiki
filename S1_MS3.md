@@ -4,7 +4,7 @@ Like done on the last brainstorming documented on this wiki on page MS2, we foll
 
 #### Detailed ideas/features obtained through the brainstorming are present here on this [Miro file](https://miro.com/welcomeonboard/dmVWTk1IY256MDBpTFVKbTJZWFk3dnoyTmhjUFh0eVdHWXRXZE5rRm1YNEZWWXBIYm1qbm1OMllRcWxTT3RWTXwzMDc0NDU3MzU1MTkxMjc5Mzk1fDI=?share_link_id=194170910941) and the following image:
 
-image
+![brainstorming](https://github.com/user-attachments/assets/353d4fca-654e-4e08-bc8d-29a1427a5906)
 
 In this image, we can visualize all the ideas voted and classified on tags.
 
