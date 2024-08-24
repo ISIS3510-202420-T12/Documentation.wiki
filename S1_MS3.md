@@ -26,6 +26,18 @@ And finally votations were many, on this step we decided that each member would 
 
 # Decision Process
 
+The first step in our decision-making process was to engage in a divergence phase, where the goal was to generate as many ideas as possible without immediate judgment. We used a brainstorming session, which is a technique taught in class, to encourage creativity and free thinking among team members.
+
+During the brainstorming session, we asked open-ended questions such as:
+
+* How can we create a platform that encourages people to buy second-hand clothes?
+* What are the challenges people face when buying or selling second-hand clothing?
+* How can we make the experience of buying second-hand clothes fun and rewarding?
+
+This approach allowed us to explore a wide range of ideas, from creating an app that gamifies the shopping experience to developing a marketplace. We came up with numerous potential solutions, focusing on different aspects such as user experience, sustainability, pricing, and community engagement.
+
+
+
 # Empathy Maps
 
 ## Empathy Map 1
