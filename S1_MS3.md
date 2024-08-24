@@ -42,8 +42,6 @@ This approach allowed us to explore a wide range of ideas, from creating an app 
 
 ## Empathy Map 1
 
-
-
 _Author: Julian Villate_
 
 _Prospestive user: Jhon Valencia_
@@ -87,8 +85,7 @@ _Prospestive user: Sara Villa_
 
 ## Persona 1
 _Authors: Daniel Acevedo & Ronald Pardo_
-![Personas-Venta](https://github.com/user-attachments/assets/823e7357-6ecb-4390-85a7-fcbe5c9a5a53)
-
+![Personas-Venta](https://github.com/user-attachments/assets/051128ae-b462-47b4-bf4f-b697a7c26a39)
 
 ## Persona 2
 _Authors: Julián Villate & Julián Castro_
