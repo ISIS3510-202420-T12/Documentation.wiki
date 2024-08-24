@@ -74,7 +74,7 @@ _Authors: Daniel Acevedo & Ronald Pardo_
 
 ## Persona 2
 _Authors: Julián Villate
-![image](https://github.com/user-attachments/assets/24714e68-11c2-481e-94ec-1715be57cb36)
+![image](https://github.com/user-attachments/assets/d7312cb8-8a57-4baa-b357-0926cc5e7217)
 
 ## Persona 3
 _Authors: [NOMBRES Y APELLIDOS]_
