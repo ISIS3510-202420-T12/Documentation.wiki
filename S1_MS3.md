@@ -73,7 +73,7 @@ _Authors: Daniel Acevedo & Ronald Pardo_
 ![Ryan Castro (1)](https://github.com/user-attachments/assets/e76ba53b-2b5b-4e5d-a313-1811c90c964a)
 
 ## Persona 2
-_Authors: Julián Villate
+_Authors: Julián Villate_
 ![image](https://github.com/user-attachments/assets/d7312cb8-8a57-4baa-b357-0926cc5e7217)
 
 ## Persona 3
