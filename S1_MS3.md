@@ -67,9 +67,12 @@ _Prospestive user: Alan_
 
 
 ## Empathy Map 4
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Julián Castro del Valle_
 
-_Prospestive user: [NOMBRE Y APELLIDO]_
+_Prospective user: Andrés Suárez_
+
+![image](https://github.com/user-attachments/assets/b0c40921-d418-4d38-a0ed-965466ece62b)
+
 
 ## Empathy Map 5
 _Author: [NOMBRE Y APELLIDO]_
