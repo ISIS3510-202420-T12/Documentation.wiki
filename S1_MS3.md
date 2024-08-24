@@ -38,9 +38,9 @@ _Prospestive user:_ A practical and environmentally conscious adult man, aged 30
 
 ## Empathy Map 2
 _Author:_ Daniel Acevedo
-![Untitled_2024-08-24_00-22-23](https://github.com/user-attachments/assets/10a7880c-a848-449a-a3cb-d67b27b07c79)
+_Prospestive user:_ Samuel is a sustainability-minded individual with unused clothes at home. He wants to declutter and donate his clothes to help others and reduce waste, but he is frustrated by the lack of easy, accessible donation options. He hopes for a simple way to make a positive environmental impact and contribute to a more sustainable future.
 
-_Prospestive user:_ Samuel is a sustainability-minded individual with unused clothes piling up at home. He wants to declutter and donate his clothes to help others and reduce waste, but he is frustrated by the lack of easy, accessible donation options. He hopes for a simple way to make a positive environmental impact and contribute to a more sustainable future.
+![Untitled_2024-08-24_00-22-23](https://github.com/user-attachments/assets/10a7880c-a848-449a-a3cb-d67b27b07c79)
 
 ## Empathy Map 3
 _Author:_
