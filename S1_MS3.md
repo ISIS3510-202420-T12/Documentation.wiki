@@ -51,7 +51,7 @@ _Author: Alejandro Gómez_
 
 _Prospestive user: Alan_
 
-![image](https://github.com/user-attachments/assets/ad76d1fa-6a0c-4f92-ac10-ae3d84d827cf)
+![image](https://github.com/user-attachments/assets/3239197b-bb95-43c1-8014-d8fedeb5517b)
 
 
 ## Empathy Map 4
