@@ -48,13 +48,12 @@ _Prospestive user: Jhon Valencia_
 
 ![image](https://github.com/user-attachments/assets/0511b402-998a-4748-8caa-5305b6991926)
 
-
 ## Empathy Map 2
-_Author: Daniel Acevedo_
+_Author: Laura Arias_
 
-_Prospestive user: Samuel Fernandez_
+_Prospestive user: Sara Villa_
 
-![Untitled_2024-08-24_00-22-23](https://github.com/user-attachments/assets/10a7880c-a848-449a-a3cb-d67b27b07c79)
+![Empathy Map](https://github.com/user-attachments/assets/3dc4559e-300b-4b66-ada7-b026861d6d65)
 
 ## Empathy Map 3
 _Author: Alejandro Gómez_
@@ -72,13 +71,12 @@ _Prospective user: Andrés Suárez_
 ![Untitled](https://github.com/user-attachments/assets/e668f126-bbc3-481f-8226-3b36cb30ccbe)
 
 
-
 ## Empathy Map 5
-_Author: Laura Arias_
+_Author: Daniel Acevedo_
 
-_Prospestive user: Sara Villa_
+_Prospestive user: Samuel Fernandez_
 
-![Empathy Map](https://github.com/user-attachments/assets/3dc4559e-300b-4b66-ada7-b026861d6d65)
+![Empathy Map - fix](https://github.com/user-attachments/assets/6287a6e5-53bf-460a-bc49-801b46a7a614)
 
 
 # Personas
