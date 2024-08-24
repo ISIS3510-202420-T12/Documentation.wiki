@@ -47,9 +47,12 @@ _Prospestive user: Samuel_
 ![Untitled_2024-08-24_00-22-23](https://github.com/user-attachments/assets/10a7880c-a848-449a-a3cb-d67b27b07c79)
 
 ## Empathy Map 3
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Alejandro Gómez_
 
-_Prospestive user: [NOMBRE Y APELLIDO]_
+_Prospestive user: Alan_
+
+![image](https://github.com/user-attachments/assets/ad76d1fa-6a0c-4f92-ac10-ae3d84d827cf)
+
 
 ## Empathy Map 4
 _Author: [NOMBRE Y APELLIDO]_
