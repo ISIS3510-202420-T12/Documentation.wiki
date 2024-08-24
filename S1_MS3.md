@@ -1,20 +1,16 @@
 # Brainstorming Process (process for smart features)
 
-In order to make a useful smart features brainstorm, many steps had to be followed, specifically steps detailed in the Design Thinking strategy. In this strategy, we follow the following steps:
-
-Empathize: In this step, we try to understand the user problem. In order to achieve this for the 4 problems we had, we used the interview results and made observations of the people that experienced these problems. We also experienced them firsthand since these are problems we had faced before.
-
-Define: Through the use of journey maps and situations, which are reflected in the 4 What? How? Why? Who? tables made for each problem.
-
-Ideate: This is our last step and on which the brainstorming was made. We focused the brainstorm on the selected problem and all the insights gathered. The team's ideas were then visualized on the tool Mural where we first did the brainstorming itself. Secondly, we conducted a vote in which each member had up to 3 votes, to then finally merge similar ideas into the same ones and refine the current ones to adapt them to a solution.
+Like done on the last brainstorming documented on this wiki on page MS2, we followed a series of step considered on the design thinking process, which is detailed on the said wiki page. In this process of brainstorming we used the tool Miro boards to allow each member add their ideas and obtain a successful brainstorm. Here we did 3 things: first was to create ideas itself, then we classify them using tags and finally we followed a votation.
 
 #### Detailed ideas/features obtained through the brainstorming are present here on this [Miro file](https://miro.com/welcomeonboard/dmVWTk1IY256MDBpTFVKbTJZWFk3dnoyTmhjUFh0eVdHWXRXZE5rRm1YNEZWWXBIYm1qbm1OMllRcWxTT3RWTXwzMDc0NDU3MzU1MTkxMjc5Mzk1fDI=?share_link_id=194170910941) and the following image:
 
 image
 
-In this image, we can visualize the first, second, and some part of the third step of the brainstorming process. Once we had all the ideas we voted.
+In this image, we can visualize all the ideas voted and classified on tags.
 
-Once voted, we classified all ideas into the following categories: UI/UX, finance, business rules, donations & communities, technology, marketing and security. The reason as to why we did this relies on the fact that tagging ideas into class allows readability of these as the tags give a context on which they would be applied and the reason of them. Also these solutions might involve human contact, government documentation and money exchange, therefore we consider important to classify ideas on whether they can improve the security aspect of the app both physically or virtually, improve the finance moves or whether they consider as necessary a technological solution extra.
+Once all ideas were gathered, we classified all ideas into the following categories: UI/UX, finance, business rules, donations & communities, technology, marketing and security. The reason as to why we did this relies on the fact that tagging ideas into class allows readability of these as the tags give a context on which they would be applied and the reason of them. Also these solutions might involve human contact, government documentation and money exchange, therefore we consider important to classify ideas on whether they can improve the security aspect of the app both physically or virtually, improve the finance moves or whether they consider as necessary a technological solution extra.
+
+And finally votations were many, on this step we decided that each member would not only have 3 votes as this is too little to the variety of ideas present (which themselves are complex each) and instead each member would have an unlimited number of votes.
 
 #### Selected ideas/features and how they help solve this problem:
 
