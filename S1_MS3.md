@@ -87,7 +87,8 @@ _Prospestive user: Sara Villa_
 
 ## Persona 1
 _Authors: Daniel Acevedo & Ronald Pardo_
-![Ryan Castro (1)](https://github.com/user-attachments/assets/e76ba53b-2b5b-4e5d-a313-1811c90c964a)
+![Personas-Venta](https://github.com/user-attachments/assets/823e7357-6ecb-4390-85a7-fcbe5c9a5a53)
+
 
 ## Persona 2
 _Authors: Julián Villate_
@@ -96,8 +97,8 @@ _Authors: Julián Villate_
 ## Persona 3
 _Authors: Laura Arias_
 
-![Empathy Maps-Donación](https://github.com/user-attachments/assets/c53f0056-2a55-4619-9903-1e4444940ce3)
+![Personas-Donación](https://github.com/user-attachments/assets/c53f0056-2a55-4619-9903-1e4444940ce3)
 
 # Solution Description
 
-The problem of unused clothes wasting space in wardrobes will be solved by creating a marketplace for buying and selling second-hand clothes. Users will be able to list items for sale with photos and descriptions, and they will also be able to browse and purchase second-hand clothes securely. A very particular aspect is that the scope of the app's users will be limited to Uniandes only, to create a sense of community in students and employees (teachers, administrative personnel, etc). Also, donations for foundations, NGOs and people in need will be received as well. Just for mentioning some of the things that the solution itself will have, it features a typical marketplace, as well as a profile and a map that will indicate places that can receive clothing donations. We’ll highlight the environmental benefits of reusing clothing, attracting eco-conscious users by focusing on sustainability and making strong emphasis on the positive impact of donating clothes or giving them a second chance, such that someone else that needs them can continue using them and giving them a better use rather than leaving them aside as garbage or at the corner of their original owners' wardrobe, where they are of no use. The app will also feature functionalities like notification panels or dedicated sections for clothes in discount or clothes separated by gender/age (men, women, kids) to make things easier for users to browse.
+The problem of unused clothes wasting space in wardrobes will be solved by creating a marketplace for buying and selling second-hand clothes. Users will be able to list items for sale with photos and descriptions, and they will also be able to browse and purchase second-hand clothes securely. A very particular aspect is that the scope of the app's users will be limited to Uniandes only, to create a sense of community in students and employees (teachers, administrative personnel, etc). Also, donations for foundations, NGOs and people in need will also be received. Just to mention some of the things that the solution itself will have, it features a typical marketplace, as well as a profile and a map that will indicate places that can receive clothing donations. We’ll highlight the environmental benefits of reusing clothing, attracting eco-conscious users by focusing on sustainability and making strong emphasis on the positive impact of donating clothes or giving them a second chance, such that someone else who needs them can continue using them and giving them a better use rather than leaving them aside as garbage or at the corner of their original owners' wardrobe, where they are of no use. The app will also feature functionalities like notification panels or dedicated sections for clothes in discount or clothes separated by gender/age (men, women, kids) to make things easier for users to browse.
