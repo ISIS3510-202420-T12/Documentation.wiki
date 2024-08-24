@@ -32,9 +32,9 @@ And finally votations were many, on this step we decided that each member would 
 
 
 
-_Author:_ Julian Villate
+_Author: Julian Villate_
 
-_Prospestive user:_ Jhon Castro
+_Prospestive user: Jhon_
 
 ![image](https://github.com/user-attachments/assets/0511b402-998a-4748-8caa-5305b6991926)
 
