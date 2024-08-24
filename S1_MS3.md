@@ -1,4 +1,4 @@
-# Brainstorming Process (process for smart features)
+# Brainstorming Process
 
 Like done on the last brainstorming documented on this wiki on page MS2, we followed a series of step considered on the design thinking process, which is detailed on the said wiki page. In this process of brainstorming we used the tool Miro boards to allow each member add their ideas and obtain a successful brainstorm. Here we did 3 things: first was to create ideas itself, then we classify them using tags and finally we followed a votation.
 
