@@ -16,6 +16,12 @@ And finally votations were many, on this step we decided that each member would 
 
 | Idea/feature | How this helps solve the problem |
 |--------------|----------------------------------|
+| For security reasons chats with vendors or other user will not be possible, with this measure we avoid dealing with scams through messages or even plans of robbers. Commenting will the only way of communication, only  the page of the item being sold  | Apps and solutions like Fiverr face this problem very often, many scammers tend to use bots to lure new people on the app to then scam them, with this we can prevent these kind of scams on the app and avoid the costs of its implications. |
+| Through partnerships with big brands like Exito group or Bancolombia (CO) we can give certifications and rewards to those individuals or juridic individuals that donate a lot and this will be recognized by the government to help give tax reductions and other shopping rewards for those of low income that don't pay a lot of taxes (like Puntos Colombia or Puntos Cencosud, donating will give some of these) |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 
 # Decision Process
