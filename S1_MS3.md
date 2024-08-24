@@ -8,7 +8,7 @@ Define: Through the use of journey maps and situations, which are reflected in t
 
 Ideate: This is our last step and on which the brainstorming was made. We focused the brainstorm on the selected problem and all the insights gathered. The team's ideas were then visualized on the tool Mural where we first did the brainstorming itself. Secondly, we conducted a vote in which each member had up to 3 votes, to then finally merge similar ideas into the same ones and refine the current ones to adapt them to a solution.
 
-Detailed ideas/features obtained through the brainstorming are present here on this [Miro file](https://miro.com/welcomeonboard/dmVWTk1IY256MDBpTFVKbTJZWFk3dnoyTmhjUFh0eVdHWXRXZE5rRm1YNEZWWXBIYm1qbm1OMllRcWxTT3RWTXwzMDc0NDU3MzU1MTkxMjc5Mzk1fDI=?share_link_id=194170910941) and the following image:
+#### Detailed ideas/features obtained through the brainstorming are present here on this [Miro file](https://miro.com/welcomeonboard/dmVWTk1IY256MDBpTFVKbTJZWFk3dnoyTmhjUFh0eVdHWXRXZE5rRm1YNEZWWXBIYm1qbm1OMllRcWxTT3RWTXwzMDc0NDU3MzU1MTkxMjc5Mzk1fDI=?share_link_id=194170910941) and the following image:
 
 image
 
@@ -16,7 +16,7 @@ In this image, we can visualize the first, second, and some part of the third st
 
 Once voted, we classified all ideas into the following categories: UI/UX, finance, business rules, donations & communities, technology, marketing and security. The reason as to why we did this relies on the fact that tagging ideas into class allows readability of these as the tags give a context on which they would be applied and the reason of them. Also these solutions might involve human contact, government documentation and money exchange, therefore we consider important to classify ideas on whether they can improve the security aspect of the app both physically or virtually, improve the finance moves or whether they consider as necessary a technological solution extra.
 
-### Selected ideas/features and how they help solve this problem:
+#### Selected ideas/features and how they help solve this problem:
 
 | Idea/feature | How this helps solve the problem |
 |--------------|----------------------------------|
