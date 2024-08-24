@@ -46,7 +46,7 @@ This approach allowed us to explore a wide range of ideas, from creating an app 
 
 _Author: Julian Villate_
 
-_Prospestive user: Jhon_
+_Prospestive user: Jhon Valencia_
 
 ![image](https://github.com/user-attachments/assets/0511b402-998a-4748-8caa-5305b6991926)
 
@@ -54,14 +54,14 @@ _Prospestive user: Jhon_
 ## Empathy Map 2
 _Author: Daniel Acevedo_
 
-_Prospestive user: Samuel_
+_Prospestive user: Samuel Fernandez_
 
 ![Untitled_2024-08-24_00-22-23](https://github.com/user-attachments/assets/10a7880c-a848-449a-a3cb-d67b27b07c79)
 
 ## Empathy Map 3
 _Author: Alejandro Gómez_
 
-_Prospestive user: Alan_
+_Prospestive user: Alan Martinez_
 
 ![image](https://github.com/user-attachments/assets/7c9682e8-4a48-4400-b897-c6d4cafc04c2)
 
