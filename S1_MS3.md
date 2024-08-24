@@ -89,7 +89,7 @@ _Authors: Daniel Acevedo & Ronald Pardo_
 
 ## Persona 2
 _Authors: Julián Villate & Julián Castro_
-![image](https://github.com/user-attachments/assets/d7312cb8-8a57-4baa-b357-0926cc5e7217)
+![Personas-Compra](https://github.com/user-attachments/assets/26ecd881-930a-4a99-ae3c-e891dddd5b0e)
 
 ## Persona 3
 _Authors: Laura Arias & Alejandro Gómez_
