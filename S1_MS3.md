@@ -34,7 +34,7 @@ And finally votations were many, on this step we decided that each member would 
 
 _Author:_ Julian Villate
 
-_Prospestive user:_ Jhon, a practical and environmentally conscious adult man, aged 23, who values efficiency and sustainability. He regularly declutters his wardrobe, seeking convenient ways to sell or donate quality clothes he no longer needs. Motivated by a desire to reduce waste and contribute positively to the environment, he looks for user-friendly platforms that offer both financial benefits and a meaningful impact. With a busy lifestyle, he prefers solutions that are straightforward and time-efficient.
+_Prospestive user:_ Jhon Castro
 
 ![image](https://github.com/user-attachments/assets/0511b402-998a-4748-8caa-5305b6991926)
 
