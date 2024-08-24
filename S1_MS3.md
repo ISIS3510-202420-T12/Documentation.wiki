@@ -40,42 +40,42 @@ _Prospestive user:_ Jhon Castro
 
 
 ## Empathy Map 2
-_Author:_ Daniel Acevedo
+_Author: Daniel Acevedo_
 
-_Prospestive user:_ Samuel is a sustainability-minded individual with unused clothes at home. He wants to declutter and donate his clothes to help others and reduce waste, but he is frustrated by the lack of easy, accessible donation options. He hopes for a simple way to make a positive environmental impact and contribute to a more sustainable future.
+_Prospestive user: Samuel_
 
 ![Untitled_2024-08-24_00-22-23](https://github.com/user-attachments/assets/10a7880c-a848-449a-a3cb-d67b27b07c79)
 
 ## Empathy Map 3
-_Author:_
+_Author: [NOMBRE Y APELLIDO]_
 
-_Prospestive user:_
+_Prospestive user: [NOMBRE Y APELLIDO]_
 
 ## Empathy Map 4
-_Author:_
+_Author: [NOMBRE Y APELLIDO]_
 
-_Prospestive user:_
+_Prospestive user: [NOMBRE Y APELLIDO]_
 
 ## Empathy Map 5
-_Author:_
+_Author: [NOMBRE Y APELLIDO]_
 
-_Prospestive user:_
+_Prospestive user: [NOMBRE Y APELLIDO]_
 
 ## Empathy Map 6
-_Author:_
+_Author: [NOMBRE Y APELLIDO]_
 
-_Prospestive user:_
+_Prospestive user: [NOMBRE Y APELLIDO]_
 
 # Personas
 
 ## Persona 1
-_Authors:_ Daniel Acevedo & Ronald Pardo
+_Authors: Daniel Acevedo & Ronald Pardo_
 ![Ryan Castro (1)](https://github.com/user-attachments/assets/e76ba53b-2b5b-4e5d-a313-1811c90c964a)
 
 ## Persona 2
-_Authors:_
+_Authors: [NOMBRES Y APELLIDOS]_
 
 ## Persona 3
-_Authors:_
+_Authors: [NOMBRES Y APELLIDOS]_
 
 # Solution Description
