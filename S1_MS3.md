@@ -37,9 +37,10 @@ _Author:_ Julian Villate
 _Prospestive user:_ A practical and environmentally conscious adult man, aged 30-50, who values efficiency and sustainability. He regularly declutters his wardrobe, seeking convenient ways to sell or donate quality clothes he no longer needs. Motivated by a desire to reduce waste and contribute positively to the environment, he looks for user-friendly platforms that offer both financial benefits and a meaningful impact. With a busy lifestyle, he prefers solutions that are straightforward and time-efficient.
 
 ## Empathy Map 2
-_Author:_
+_Author:_ Daniel Acevedo
+![Untitled_2024-08-24_00-22-23](https://github.com/user-attachments/assets/10a7880c-a848-449a-a3cb-d67b27b07c79)
 
-_Prospestive user:_
+_Prospestive user:_ Someone who has accumulated clothes they no longer wear and wants to declutter their home. They care about sustainability and prefer to donate their clothes rather than throw them away, but they are frustrated by the lack of accessible donation options in their area. This person will likely be motivated by a desire to help others while reducing waste.
 
 ## Empathy Map 3
 _Author:_
