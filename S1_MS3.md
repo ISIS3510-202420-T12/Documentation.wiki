@@ -71,7 +71,8 @@ _Author: Julián Castro del Valle_
 
 _Prospective user: Andrés Suárez_
 
-![image](https://github.com/user-attachments/assets/b0c40921-d418-4d38-a0ed-965466ece62b)
+![Untitled](https://github.com/user-attachments/assets/e668f126-bbc3-481f-8226-3b36cb30ccbe)
+
 
 
 ## Empathy Map 5
