@@ -8,7 +8,7 @@ Define: Through the use of journey maps and situations, which are reflected in t
 
 Ideate: This is our last step and on which the brainstorming was made. We focused the brainstorm on the selected problem and all the insights gathered. The team's ideas were then visualized on the tool Mural where we first did the brainstorming itself. Secondly, we conducted a vote in which each member had up to 3 votes, to then finally merge similar ideas into the same ones and refine the current ones to adapt them to a solution.
 
-An example of this ideation process on Mural is explained here:
+Detailed ideas/features obtained through the brainstorming are present here on this [Miro file](https://miro.com/welcomeonboard/dmVWTk1IY256MDBpTFVKbTJZWFk3dnoyTmhjUFh0eVdHWXRXZE5rRm1YNEZWWXBIYm1qbm1OMllRcWxTT3RWTXwzMDc0NDU3MzU1MTkxMjc5Mzk1fDI=?share_link_id=194170910941) and the following image:
 
 image
 
