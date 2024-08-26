@@ -24,23 +24,23 @@
 
 ## Type 1
 
-[BQs]
+[1 BQ]
 
 ## Type 2
 
-[BQs]
+[4 BQs]
 
 ## Type 3
 
-[BQs]
+[3 BQs]
 
 ## Type 4
 
-[BQs]
+[1 BQ]
 
 ## Type 5
 
-[BQs]
+[1 BQ]
 
 # VD Map
 
