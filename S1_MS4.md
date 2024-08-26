@@ -24,23 +24,83 @@
 
 ## Type 1
 
-[1 BQ]
+### BQ 1.1
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
 
 ## Type 2
 
-[4 BQs]
+### BQ 2.1
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
+
+### BQ 2.2
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
+
+### BQ 2.3
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
+
+### BQ 2.4
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
 
 ## Type 3
 
-[3 BQs]
+### BQ 3.1
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
+
+### BQ 3.2
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
+
+### BQ 3.3
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
 
 ## Type 4
 
-[1 BQ]
+### BQ 4.1
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
 
 ## Type 5
 
-[1 BQ]
+### BQ 5.1
+_Author: [NOMBRE Y APELLIDO]_
+
+**Question:** [PREGUNTA]
+
+**Justification:** [PREGUNTA]
 
 # VD Map
 
