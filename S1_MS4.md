@@ -14,7 +14,7 @@
 
 # Problems-Alternative-Solutions (PAS)
 
-[PAS]
+[12 PAS]
 
 # Context Canvas
 
