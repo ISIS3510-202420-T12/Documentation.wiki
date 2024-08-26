@@ -12,9 +12,140 @@
 
 [IMG PERSONA]
 
-# Problems-Alternative-Solutions (PAS)
+# Problem-Alternatives-Solution (PAS)
 
-[12 PAS]
+## PAS 1
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 2
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 3
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 4
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 5
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 6
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 7
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 8
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 9
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 10
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 11
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
+## PAS 12
+_Author: [NOMBRE Y APELLIDO]_
+
+**Problem:** [PROBLEMA]
+
+**Alternatives:**
+* [ALTERNATIVA]
+* [ALTERNATIVA]
+
+**Solution:** [SOLUCIÓN]
+
 
 # Context Canvas
 
