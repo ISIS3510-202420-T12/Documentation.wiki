@@ -156,16 +156,16 @@ _Author: [NOMBRE Y APELLIDO]_
 ## Type 1
 
 ### BQ 1.1
-_Author: Ronald Pardo_
+_Author:_ Daniel Acevedo
 
-**Question:** What is the average time an item stays listed before being sold? (1|2|*)
+**Question:** Which is the functionality where the app crashes the most?
 
-**Justification:** This question focuses on basic app performance metrics, helping to understand the efficiency of the marketplace. This question can also be considered of type 2 because if users are taking a lot of time to find the item they want then a change on the search filters or relevant categories might be required.
+**Justification:** This question focuses on identifying the specific functionality or feature where the app experiences the most crashes. Understanding this is crucial for monitoring app performance, stability, and user experience. The goal is to highlight areas needing improvement to enhance the overall reliability of the app. This type of question relies on internal telemetry data, such as crash logs, and is primarily used by the development team to prioritize bug fixes and optimize the app. 
 
 ## Type 2
 
 ### BQ 2.1
-_Author: Ronald Pardo & Laura Arias Florez_
+_Author:_ Ronald Pardo & Laura Arias Florez
 
 **Question:** What tags of clothing are most frequently listed and sold?
 
