@@ -156,16 +156,16 @@ _Author: [NOMBRE Y APELLIDO]_
 ## Type 1
 
 ### BQ 1.1
-_Author: R
+_Author: Ronald Pardo_
 
 **Question:** What is the average time an item stays listed before being sold? (1|2|*)
 
-**Justification:** This question focuses on basic app performance metrics, helping to understand the efficiency of the marketplace. This question can also be considered of type 2 because if users are taking a lot of time to find the item they want then a change on the recommendation algorithm might be required. 
+**Justification:** This question focuses on basic app performance metrics, helping to understand the efficiency of the marketplace. This question can also be considered of type 2 because if users are taking a lot of time to find the item they want then a change on the search filters or relevant categories might be required.
 
 ## Type 2
 
 ### BQ 2.1
-_Author: Ronald Pardo & Laura Arias Florez
+_Author: Ronald Pardo & Laura Arias Florez_
 
 **Question:** What tags of clothing are most frequently listed and sold?
 
