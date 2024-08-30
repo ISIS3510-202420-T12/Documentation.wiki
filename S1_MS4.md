@@ -15,26 +15,22 @@
 # Problem-Alternatives-Solution (PAS)
 
 ## PAS 1
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Laura Arias_
 
-**Problem:** [PROBLEMA]
+**Problem:** "I have clothes I want to donate, but I'm not sure where to take them or if they'll be put to good use."
 
-**Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+**Alternatives:** "I look up local charities or drop clothes in donation bins. However, I find few and I'm never sure if they're reaching people who really need them."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A specialized section within the application that provides information on local donation points, taking into account the user's location, and allows users to see details on who they're donating to and how their clothing will be repurposed.
 
 ## PAS 2
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Laura Arias_
 
-**Problem:** [PROBLEMA]
+**Problem:** "I want to update my wardrobe for the new semester, but I'm on a tight student budget."
 
-**Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+**Alternatives:** "I shop at thrift stores or wait for sales, but it's hit-or-miss and time-consuming."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An app that offers a wide selection of affordable, gently-used clothing from fellow students, easily browsable and available for quick on-campus pickup.
 
 ## PAS 3
 _Author: [NOMBRE Y APELLIDO]_
