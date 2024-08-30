@@ -15,26 +15,26 @@
 # Problem-Alternatives-Solution (PAS)
 
 ## PAS 1
-_Author: Daniel Acevedo_
+_Author: [NOMBRE Y APELLIDO]_
 
-**Problem:** Users struggle to find relevant donation centers quickly, leading to frustration and delays in the donation process.
+**Problem:** [PROBLEMA]
 
 **Alternatives:**
-* Improve the search functionality to better filter donation centers based on user preferences
-* Highlight popular donation centers based on user reviews and ratings.
+* [ALTERNATIVA]
+* [ALTERNATIVA]
 
-**Solution:** Implement an enhanced recommendation system that suggests donation centers based on the user's location, donation history, and preferences, making it easier for users to find the right place to donate quickly.
+**Solution:** [SOLUCIÓN]
 
 ## PAS 2
-_Author: Daniel Acevedo_
+_Author: [NOMBRE Y APELLIDO]_
 
-**Problem:** Users are not engaging with the clothing condition rating feature, leading to inconsistencies in donation quality assessments.
+**Problem:** [PROBLEMA]
 
 **Alternatives:**
-* Simplify the clothing condition rating process to make it more user-friendly.
-* Provide guidelines or examples to help users accurately rate their items.
+* [ALTERNATIVA]
+* [ALTERNATIVA]
 
-**Solution:** Redesign the clothing condition rating feature to be more intuitive and provide clear examples, encouraging users to engage with it and ensuring more consistent and reliable assessments of donated items.
+**Solution:** [SOLUCIÓN]
 
 ## PAS 3
 _Author: [NOMBRE Y APELLIDO]_
@@ -186,20 +186,20 @@ _Author: Daniel Acevedo_
 **Justification:** By identifying the donation centers that users choose most often, the app can optimize the display of these centers in search results and suggest them to new users. This enhances the user experience by making finding and selecting popular, trusted donation centers easier.
 
 ### BQ 2.4
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Ronald Pardo_
 
-**Question:** [PREGUNTA]
+**Question:** 
 
-**Justification:** [PREGUNTA]
+**Justification:** [PREGU
 
 ## Type 3
 
 ### BQ 3.1
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Ronald Pardo_
 
-**Question:** [PREGUNTA]
+**Question:** How does the rating system impacts on whether the buyer buys again from the same vendor or not?
 
-**Justification:** [PREGUNTA]
+**Justification:** This questions would help us gather insights on whether a rsting system should be improved or removed altogether since buying again from the vendor would indicate that the buyer has trust on the vender or if the rating wasn't important for the buyer in the first place.
 
 ### BQ 3.2
 _Author: [NOMBRE Y APELLIDO]_
