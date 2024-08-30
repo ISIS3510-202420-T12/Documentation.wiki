@@ -2,11 +2,24 @@
 
 ## Problem Description
 
-[DESCRIPCIÓN]
+Bogota faces a growing crisis in the disposal of used clothing, which has significant environmental and social implications. Many residents, including university students, frequently discard clothing that's still in good condition, contributing to overflowing landfills and increased pollution. This cycle not only harms the environment but also undermines efforts to promote sustainable fashion and responsible consumption in the city. Additionally, there's a lack of easily accessible information about proper clothing disposal and donation options.
+Focusing on university communities, there are several factors which exacerbate the problem:
+1. Limited Budget: University students often operate on tight budgets, but wear several different outfits on the daily. Buying the cheapest yet still quality and fashionable option is then a priority.
+2. Restricted Living Space: Many students live in dormitories or shared apartments with minimal storage space. This lack of room often results in frequent purging of wardrobes, potentially leading to premature disposal of still-wearable items.
+3. Trust and Safety Concerns: While informal second-hand markets exist, students may be hesitant to use them due to concerns about transaction safety and the authenticity or condition of items.
+
+These factors combine to create a unique environment within university communities. Students are caught in a cycle of frequent clothing turnover, driven by budget constraints, space limitations, and fashion demands, yet lack options for responsibly managing their wardrobes. The absence of a trusted, centralized platform for buying, selling, and donating used clothing specifically tailored to university students can play an important role in the wider city problem of textile waste. This gap not only contributes to environmental issues but also represents a missed opportunity for fostering a culture of sustainability and resource sharing among the student population. Addressing these specific needs within the university context could serve as a catalyst for broader change in Bogota's approach to clothing disposal and second-hand markets.
 
 ## Proposed Solution Description
 
-[DESCRIPCIÓN]
+WearAbouts is a comprehensive mobile application designed to address the clothing disposal problem in Bogotá, with a initial focus on university communities. The app creates a sustainable, community-based solution for clothing exchange and responsible disposal. WearAbouts integrates buying, selling, and donating functionalities into a single, user-friendly platform, making it easier for users to manage their wardrobes affordably and responsibly.
+
+Key features of WearAbouts include:
+* A peer-to-peer marketplace for buying and selling second-hand clothing within local communities, reducing the flow of garments to landfills and providing easier and more trustworthy buy-sell interactions.
+* Up-to-date information on local donation points and clothing recycling centres, encouraging responsible disposal of unwanted items.
+* Educational content on sustainable fashion and the environmental impact of clothing waste, promoting awareness and participation.
+
+By facilitating local transactions and providing crucial information about clothing disposal options, WearAbouts aims to reduce textile waste, promote responsible consumption, and support the growth of recycling and upcycling in Bogota's fashion sector. While initially targeted at university students, the app has the potential to expand and address the broader city-wide issue of clothing disposal.
 
 # Analytics Persona
 
