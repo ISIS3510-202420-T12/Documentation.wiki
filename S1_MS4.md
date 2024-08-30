@@ -156,7 +156,7 @@ _Author: [NOMBRE Y APELLIDO]_
 ## Type 1
 
 ### BQ 1.1
-_Author:_ Daniel Acevedo
+_Author: Daniel Acevedo_
 
 **Question:** Which is the functionality where the app crashes the most?
 
@@ -179,11 +179,11 @@ _Author: Ronald Pardo_
 **Justification:** 
 
 ### BQ 2.3
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Daniel Acevedo_
 
-**Question:** [PREGUNTA]
+**Question:** Which donation centers are most frequently selected by users in the app?
 
-**Justification:** [PREGUNTA]
+**Justification:** By identifying the donation centers that users choose most often, the app can optimize the display of these centers in search results and suggest them to new users. This enhances the user experience by making finding and selecting popular, trusted donation centers easier.
 
 ### BQ 2.4
 _Author: [NOMBRE Y APELLIDO]_
