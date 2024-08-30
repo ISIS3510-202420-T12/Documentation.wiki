@@ -10,7 +10,7 @@
 
 # Analytics Persona
 
-[IMG PERSONA]
+![Analytics Persona](https://github.com/user-attachments/assets/e0147129-915d-4e4f-a4f7-0abf10a014a2)
 
 # Problem-Alternatives-Solution (PAS)
 
