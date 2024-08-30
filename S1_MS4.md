@@ -15,26 +15,26 @@
 # Problem-Alternatives-Solution (PAS)
 
 ## PAS 1
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Daniel Acevedo_
 
-**Problem:** [PROBLEMA]
+**Problem:** Users struggle to find relevant donation centers quickly, leading to frustration and delays in the donation process.
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* Improve the search functionality to better filter donation centers based on user preferences
+* Highlight popular donation centers based on user reviews and ratings.
 
-**Solution:** [SOLUCIÓN]
+**Solution:** Implement an enhanced recommendation system that suggests donation centers based on the user's location, donation history, and preferences, making it easier for users to find the right place to donate quickly.
 
 ## PAS 2
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Daniel Acevedo_
 
-**Problem:** [PROBLEMA]
+**Problem:** Users are not engaging with the clothing condition rating feature, leading to inconsistencies in donation quality assessments.
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* Simplify the clothing condition rating process to make it more user-friendly.
+* Provide guidelines or examples to help users accurately rate their items.
 
-**Solution:** [SOLUCIÓN]
+**Solution:** Redesign the clothing condition rating feature to be more intuitive and provide clear examples, encouraging users to engage with it and ensuring more consistent and reliable assessments of donated items.
 
 ## PAS 3
 _Author: [NOMBRE Y APELLIDO]_
