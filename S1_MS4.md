@@ -202,11 +202,11 @@ _Author: Ronald Pardo_
 **Justification:** This questions would help us gather insights on whether a rsting system should be improved or removed altogether since buying again from the vendor would indicate that the buyer has trust on the vender or if the rating wasn't important for the buyer in the first place.
 
 ### BQ 3.2
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Ronald Pardo & Jualian Villate_
 
-**Question:** [PREGUNTA]
+**Question:** How does the introduction of a "Quick list" function increases the numer of items being sold or donated on the application?
 
-**Justification:** [PREGUNTA]
+**Justification:** A quick list feature refers to a function on which the vendor can scan the clothing piece tags and automatically identify them to fill in the blanks of them when trying to submit the item. Identifying the growth of items being sold and donated and comparing before and after.
 
 ### BQ 3.3
 _Author: [NOMBRE Y APELLIDO]_
