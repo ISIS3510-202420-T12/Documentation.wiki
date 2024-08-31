@@ -220,7 +220,7 @@ _Author: Ronald Pardo & Jualian Villate_
 ### BQ 3.3
 _Author: Julián Castro & Alejandro Gómez_
 
-**Question:** What percentage of users engage with the app's tutorial or help section?
+**Question:** What percentage of users engage with the app's tutorial?
 
 **Justification:** Knowing this can indicate if users need more guidance or if the app is intuitive enough for users to navigate without additional help.
 
