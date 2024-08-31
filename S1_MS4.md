@@ -247,5 +247,8 @@ _Author: Julián Castro & Alejandro Gómez_
 **Justification:** This question covers multiple aspects by combining telemetry data and user experience analysis, offering insights into how user behavior affects app performance and potential monetization strategies.
 
 # VD Map
+_Author: Julián Castro & Ronald Pardo_
 
-[IMG VD MAP]
+If any visualization problem is encountered we encourage you to visit this [link to Miro](https://miro.com/app/board/uXjVKm6CGUM=/?moveToWidget=3458764598570314142&cot=14). This [alternative link](https://miro.com/app/board/uXjVKm6CGUM=/?share_link_id=617661120132) also works but a visual search for the VD Map would be needed.
+
+![VD Map](https://github.com/user-attachments/assets/a84b5840-85b7-4bfa-ab0a-8126a8f1e817)
