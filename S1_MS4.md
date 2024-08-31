@@ -112,15 +112,17 @@ _Author: Daniel Acevedo_
 **Solution:** A personalized recommendation system in the app that matches users with charities based on their values and interests, ensuring donations go to causes they genuinely support.
 
 ## PAS 9
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Alejandro Gómez_
 
-**Problem:** [PROBLEMA]
+**Problem:** "I have a lot of clothes I love, but they don't fit me anymore, and I don't want to just throw them away."
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* "I could try tailoring them, but it can be expensive, and there's no guarantee they'll fit perfectly after the alterations."
+* "I’ve thought about keeping them in case I fit into them again someday, but they’re just taking up space and I don’t want to keep things I won’t use."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An app that allows you to sell clothes that no longer fit to other students, ensuring your beloved items find a new home where they’ll be appreciated. You can also browse items from others that might fit your current needs, making it a sustainable and community-focused way to refresh your wardrobe.
+
+
 
 ## PAS 10
 _Author: [NOMBRE Y APELLIDO]_
