@@ -181,11 +181,11 @@ _Authors: Ronald Pardo & Laura Arias_
 **Justification:** The app items being sold will have tags to make it easier to search—like "oversized"—and this question allows us to get information that can be used to improve the user experience by optimizing category layouts and search functions.
 
 ### BQ 2.2
-_Author: Ronald Pardo_
+_Author: Daniel Acevedo_
 
-**Question:** 
+**Question:** How often do users revisit the app after making their first donation?
 
-**Justification:** 
+**Justification:** By tracking the frequency with which users return to the app after their initial donation, we can gauge user satisfaction and engagement. If the revisit rate is low, this might indicate a need for features that encourage continued use, such as personalized follow-up suggestions or reminders for future donations, ultimately enhancing the user experience and fostering long-term app usage.
 
 ### BQ 2.3
 _Author: Daniel Acevedo_
