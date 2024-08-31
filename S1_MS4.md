@@ -218,11 +218,11 @@ _Author: Ronald Pardo & Jualian Villate_
 **Justification:** A quick list feature refers to a function on which the vendor can scan the clothing piece tags and automatically identify them to fill in the blanks of them when trying to submit the item. Identifying the growth of items being sold and donated and comparing before and after.
 
 ### BQ 3.3
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Julián Castro & Alejandro Gómez_
 
-**Question:** [PREGUNTA]
+**Question:** What percentage of users engage with the app's tutorial or help section?
 
-**Justification:** [PREGUNTA]
+**Justification:** Knowing this can indicate if users need more guidance or if the app is intuitive enough for users to navigate without additional help.
 
 ## Type 4
 
