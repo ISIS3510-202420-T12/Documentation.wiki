@@ -236,11 +236,11 @@ _Author: Ronald Pardo_
 ## Type 5
 
 ### BQ 5.1
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Julián Castro & Alejandro Gómez_
 
-**Question:** [PREGUNTA]
+**Question:** Do users spend more time on the app during specific times of the day, and does this correlate with higher purchasing rates?
 
-**Justification:** [PREGUNTA]
+**Justification:** This question covers multiple aspects by combining telemetry data and user experience analysis, offering insights into how user behavior affects app performance and potential monetization strategies.
 
 # VD Map
 
