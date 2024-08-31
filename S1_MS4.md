@@ -162,7 +162,7 @@ _Author: [NOMBRE Y APELLIDO]_
 
 # Context Canvas
 
-![image](https://github.com/user-attachments/assets/29a3c017-97a2-4244-aefe-73a06f177c91)
+![Context Canvas](https://github.com/user-attachments/assets/cc15f28a-4fc9-49c5-8ec2-200093129a01)
 
 # Business Questions
 
