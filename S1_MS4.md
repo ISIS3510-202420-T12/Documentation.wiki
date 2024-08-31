@@ -136,15 +136,17 @@ _Author: Alejandro Gómez_
 **Solution:** An app that ensures quality control by vetting and verifying items before they are listed. Each piece is reviewed and rated for condition, providing you with a guarantee of quality. You can also view detailed photos and descriptions, ensuring you only buy unique, well-maintained clothing that meets your standards.
 
 ## PAS 11
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Julián Castro del Valle_
 
-**Problem:** [PROBLEMA]
+**Problem:**  "I want to sell some of my used clothes online, but the process of listing them is tedious."
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* "I could try selling on popular online marketplaces, but the creation process is complicated."
+* "Because of my laziness, I thought about donating them or just throwing them away, but I still want and need to make some money off them."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An app that has an intuitive and friendly user experience and user interface. That way, if it is attractive to users, they will feel more encouraged to list their clothes in the app and give them a second life.
+
+
 
 ## PAS 12
 _Author: [NOMBRE Y APELLIDO]_
