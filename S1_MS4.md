@@ -125,15 +125,15 @@ _Author: Alejandro Gómez_
 
 
 ## PAS 10
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Alejandro Gómez_
 
-**Problem:** [PROBLEMA]
+**Problem:** "I want to upgrade my wardrobe with unique pieces, but finding quality second-hand items that are in good condition is a challenge.
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* "I could sift through thrift stores hoping to find something good, but the quality and condition of items are often hit-or-miss."
+* "I’ve considered buying from online resale platforms, but it’s difficult to verify the condition and authenticity of the items before purchasing."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An app that ensures quality control by vetting and verifying items before they are listed. Each piece is reviewed and rated for condition, providing you with a guarantee of quality. You can also view detailed photos and descriptions, ensuring you only buy unique, well-maintained clothing that meets your standards.
 
 ## PAS 11
 _Author: [NOMBRE Y APELLIDO]_
