@@ -149,15 +149,13 @@ _Author: Julián Castro del Valle_
 
 
 ## PAS 12
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Laura Arias_
 
-**Problem:** [PROBLEMA]
+**Problem:** "I want to buy and sell second-hand clothes, but I'm worried about the safety of meeting strangers from general marketplaces."
 
-**Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+**Alternatives:** "I usually just buy new clothes from stores, even though it's more expensive. Sometimes I try to sell my old clothes on social media or general online marketplaces, but I feel uncomfortable sharing my contact information or meeting up with unknown people. Occasionally, I participate in clothing swap events near me, but they don't happen often enough to meet all my needs."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** Offer a secure, community-based platform which requires a specific type of login to interact, initially the login belonging to a university. This provides trustworthiness and familiarity since the sense of community brings a sense of security with it.
 
 
 # Context Canvas
@@ -215,14 +213,14 @@ _Author: Ronald Pardo_
 **Justification:** This questions would help us gather insights on whether a rsting system should be improved or removed altogether since buying again from the vendor would indicate that the buyer has trust on the vender or if the rating wasn't important for the buyer in the first place.
 
 ### BQ 3.2
-_Author: Ronald Pardo & Jualian Villate_
+_Authors: Ronald Pardo & Jualian Villate_
 
 **Question:** How does the introduction of a "Quick list" function increases the numer of items being sold or donated on the application?
 
 **Justification:** A quick list feature refers to a function on which the vendor can scan the clothing piece tags and automatically identify them to fill in the blanks of them when trying to submit the item. Identifying the growth of items being sold and donated and comparing before and after.
 
 ### BQ 3.3
-_Author: Julián Castro & Alejandro Gómez_
+_Authosr: Julián Castro & Alejandro Gómez_
 
 **Question:** What percentage of users engage with the app's tutorial?
 
@@ -240,15 +238,13 @@ _Author: Ronald Pardo_
 ## Type 5
 
 ### BQ 5.1
-_Author: Julián Castro & Alejandro Gómez_
+_Authors: Julián Castro & Alejandro Gómez_
 
 **Question:** Do users spend more time on the app during specific times of the day, and does this correlate with higher purchasing rates?
 
 **Justification:** This question covers multiple aspects by combining telemetry data and user experience analysis, offering insights into how user behavior affects app performance and potential monetization strategies.
 
 # VD Map
-_Author: Julián Castro & Ronald Pardo_
+_Authors: Julián Castro & Ronald Pardo_
 
-If any visualization problem is encountered we encourage you to visit this [link to Miro](https://miro.com/app/board/uXjVKm6CGUM=/?moveToWidget=3458764598570314142&cot=14). This [alternative link](https://miro.com/app/board/uXjVKm6CGUM=/?share_link_id=617661120132) also works but a visual search for the VD Map would be needed.
-
-![VD Map](https://github.com/user-attachments/assets/a84b5840-85b7-4bfa-ab0a-8126a8f1e817)
+![VP Map](https://github.com/user-attachments/assets/ba6d2fd1-b7c0-463b-99c0-4e95ce2f8a9d)
