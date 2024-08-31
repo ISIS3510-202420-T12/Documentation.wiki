@@ -158,7 +158,7 @@ _Author: [NOMBRE Y APELLIDO]_
 
 # Context Canvas
 
-[IMG CANVAS]
+![image](https://github.com/user-attachments/assets/24aea76a-e9b5-4c30-a7ad-7394b63e40b4)
 
 # Business Questions
 
