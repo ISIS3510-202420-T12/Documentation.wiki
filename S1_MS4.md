@@ -90,26 +90,26 @@ _Author: Ronald Pardo_
 **Solution:** An app that offers a wide selection of affordable, second-hand clothes from fellow students, allowing you to update your wardrobe sustainably and without breaking the bank.
 
 ## PAS 7
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Daniel Acevedo_
 
-**Problem:** [PROBLEMA]
+**Problem:** "I have clothes to donate, but I’m worried that the process will take too much time and effort, and I might end up just keeping them."
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* "I could wait until a donation drive comes to my area, but that could take weeks or even months."
+* "I’ve thought about dropping them off at a donation bin, but it’s often out of my way, and I’m not sure if they actually get used."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A feature within the app that allows users to schedule a pickup for donations directly from their home, making it quick and convenient to donate without leaving the house.
 
 ## PAS 8
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Daniel Acevedo_
 
-**Problem:** [PROBLEMA]
+**Problem:**  "I want to make sure my clothes are donated to a cause I care about, but I don’t know which organizations align with my values."
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* "I could research different charities independently, but it’s time-consuming, and I’m not always confident in my findings."
+* "I’ve thought about just donating to a well-known organization, but I worry my clothes might not be used as effectively as they could be."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** A personalized recommendation system in the app that matches users with charities based on their values and interests, ensuring donations go to causes they genuinely support.
 
 ## PAS 9
 _Author: [NOMBRE Y APELLIDO]_
