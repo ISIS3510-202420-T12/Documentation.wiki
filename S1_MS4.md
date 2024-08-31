@@ -245,6 +245,5 @@ _Authors: Julián Castro & Alejandro Gómez_
 **Justification:** This question covers multiple aspects by combining telemetry data and user experience analysis, offering insights into how user behavior affects app performance and potential monetization strategies.
 
 # VD Map
-_Authors: Julián Castro & Ronald Pardo_
 
 ![VP Map](https://github.com/user-attachments/assets/ba6d2fd1-b7c0-463b-99c0-4e95ce2f8a9d)
