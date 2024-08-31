@@ -68,26 +68,26 @@ _Author: Julian Villate_
 **Solution:** An app where you can discover one-of-a-kind, pre-loved clothing from students near you, handpicked for style and available for easy on-campus pickup.
 
 ## PAS 5
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Ronald Pardo_
 
-**Problem:** [PROBLEMA]
+**Problem:** "I’m moving out of my dorm soon, and I have way too many clothes I don’t want to take with me."
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* "I could throw them all in a donation bin, but I worry they’ll just end up in a landfill."
+*  "I could try selling them at a second-hand shop, but I’d have to lug everything across town, and they might not even accept it all."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An app that lets you easily list your clothes for sale directly to other students on campus, making it simple to downsize before your move.
 
 ## PAS 6
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Ronald Pardo_
 
-**Problem:** [PROBLEMA]
+**Problem:**  "I want to freshen up my wardrobe, but I don’t want to contribute to the fast fashion industry."
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+* "I could buy from sustainable brands, but they’re usually out of my budget as a student."
+* "I’ve thought about swapping clothes with friends, but we don’t always have the same taste or sizes."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An app that offers a wide selection of affordable, second-hand clothes from fellow students, allowing you to update your wardrobe sustainably and without breaking the bank.
 
 ## PAS 7
 _Author: [NOMBRE Y APELLIDO]_
@@ -158,7 +158,7 @@ _Author: [NOMBRE Y APELLIDO]_
 
 # Context Canvas
 
-![image](https://github.com/user-attachments/assets/24aea76a-e9b5-4c30-a7ad-7394b63e40b4)
+![image](https://github.com/user-attachments/assets/29a3c017-97a2-4244-aefe-73a06f177c91)
 
 # Business Questions
 
