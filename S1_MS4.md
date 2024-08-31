@@ -46,26 +46,26 @@ _Author: Laura Arias_
 **Solution:** An app that offers a wide selection of affordable, gently-used clothing from fellow students, easily browsable and available for quick on-campus pickup.
 
 ## PAS 3
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Julian Villate_
 
-**Problem:** [PROBLEMA]
+**Problem:** "My closet is overflowing with clothes I never wear, and it's driving me crazy to see them just sitting there."
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+*  "I could try organizing a yard sale, but it’s time-consuming and doesn’t guarantee I’ll find buyers."
+* "I’ve thought about just donating everything, but I wish there was an easier way to ensure my clothes go to someone who’ll appreciate them."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An app that connects you with other students who are looking for exactly what you’re ready to part with, making it easy to declutter and feel good about where your clothes are going.
 
 ## PAS 4
-_Author: [NOMBRE Y APELLIDO]_
+_Author: Julian Villate_
 
-**Problem:** [PROBLEMA]
+**Problem:** "I love finding unique, stylish pieces, but digging through thrift stores feels like searching for a needle in a haystack."
 
 **Alternatives:**
-* [ALTERNATIVA]
-* [ALTERNATIVA]
+*  "I’ve tried following fashion resale accounts on social media, but it’s hard to keep up with new posts, and items sell out quickly."
+* "I could stick to shopping in fast fashion stores, but I know it’s bad for the environment and I don’t feel good about it."
 
-**Solution:** [SOLUCIÓN]
+**Solution:** An app where you can discover one-of-a-kind, pre-loved clothing from students near you, handpicked for style and available for easy on-campus pickup.
 
 ## PAS 5
 _Author: [NOMBRE Y APELLIDO]_
