@@ -176,7 +176,7 @@ _Author: Daniel Acevedo_
 ### BQ 2.1
 _Authors: Ronald Pardo & Laura Arias_
 
-**Question:** What clothing tags are most frequently listed and sold?
+**Question:** What clothing tags are most frequently sold?
 
 **Justification:** The app items being sold will have tags to make it easier to search—like "oversized"—and this question allows us to get information that can be used to improve the user experience by optimizing category layouts and search functions.
 
