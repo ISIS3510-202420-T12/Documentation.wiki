@@ -195,11 +195,11 @@ _Author: Daniel Acevedo_
 **Justification:** By identifying the donation centers that users choose most often, the app can optimize the display of these centers in search results and suggest them to new users. This enhances the user experience by making finding and selecting popular, trusted donation centers easier.
 
 ### BQ 2.4
-_Author: Ronald Pardo_
+_Author: Alejandro Gómez
 
-**Question:** 
+**Question:** What is the average time a user spends on each product page?
 
-**Justification:** [PREGU
+**Justification:** Knowing this can help optimize product page design and content to enhance user engagement and conversion rates.
 
 ## Type 3
 
