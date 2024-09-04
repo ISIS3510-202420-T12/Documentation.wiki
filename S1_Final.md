@@ -42,10 +42,16 @@
 # Personas
 
 ## Prospective Persona 1
+_Authors: Daniel Acevedo & Ronald Pardo_
+![Personas-Venta](https://github.com/user-attachments/assets/051128ae-b462-47b4-bf4f-b697a7c26a39)
 
 ## Prospective Persona 2
+_Authors: Julián Villate & Julián Castro_
+![Personas-Compra](https://github.com/user-attachments/assets/26ecd881-930a-4a99-ae3c-e891dddd5b0e)
 
 ## Prospective Persona 3
+_Authors: Laura Arias & Alejandro Gómez_
+![Personas-Donación](https://github.com/user-attachments/assets/c53f0056-2a55-4619-9903-1e4444940ce3)
 
 ## Analytics Persona
 
@@ -53,14 +59,39 @@
 # Empathy Maps
 
 ## Empathy Map 1
+_Author: Julian Villate_
+
+_Prospestive user: Jhon Valencia_
+
+![image](https://github.com/user-attachments/assets/0511b402-998a-4748-8caa-5305b6991926)
 
 ## Empathy Map 2
+_Author: Laura Arias_
+
+_Prospestive user: Sara Villa_
+
+![Empathy Map](https://github.com/user-attachments/assets/3dc4559e-300b-4b66-ada7-b026861d6d65)
 
 ## Empathy Map 3
+_Author: Alejandro Gómez_
+
+_Prospestive user: Alan Martinez_
+
+![image](https://github.com/user-attachments/assets/7c9682e8-4a48-4400-b897-c6d4cafc04c2)
 
 ## Empathy Map 4
+_Author: Julián Castro del Valle_
+
+_Prospective user: Andrés Suárez_
+
+![Untitled](https://github.com/user-attachments/assets/e668f126-bbc3-481f-8226-3b36cb30ccbe)
 
 ## Empathy Map 5
+_Author: Daniel Acevedo_
+
+_Prospestive user: Samuel Fernandez_
+
+![Empathy Map - fix](https://github.com/user-attachments/assets/6287a6e5-53bf-460a-bc49-801b46a7a614)
 
 
 # Business Questions (BQs)
