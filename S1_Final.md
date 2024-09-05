@@ -371,6 +371,13 @@ The app allows Matías to rate the seller on a scale of 1-5 stars and leave a wr
 # Quality Scenarios (QS)
 
 ## QS 1
+| _Author: [NOMBRE APELLIDO]_ | QS 1 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 Context:
 During the back-to-school season, many students are trying to buy and sell clothes simultaneously. The app needs to handle a large influx of users without any lag or crashes.
@@ -378,8 +385,14 @@ During the back-to-school season, many students are trying to buy and sell cloth
 Expectation:
 The app maintains fast load times (less than 3 seconds per page) and smoothly processes transactions without freezing, even when there is a sudden spike in traffic. Users can seamlessly browse, buy, and sell clothes without interruptions.
 
-
 ## QS 2
+| _Author: [NOMBRE APELLIDO]_ | QS 2 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 Context:
 Ryan sells several items through the app and receives payments directly to his bank account. He’s concerned about the security of his financial details.
@@ -388,23 +401,93 @@ Expectation:
 The app uses encrypted payment gateways (e.g., Stripe, PayPal) to securely process all transactions. Ryan’s personal and financial information is encrypted and never shared with third parties. He receives confirmation receipts for every sale, ensuring transparency.
 
 ## QS 3
+| _Author: [NOMBRE APELLIDO]_ | QS 3 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 4
+| _Author: [NOMBRE APELLIDO]_ | QS 4 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 5
+| _Author: [NOMBRE APELLIDO]_ | QS 5 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 6
+| _Author: [NOMBRE APELLIDO]_ | QS 6 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 7
+| _Author: [NOMBRE APELLIDO]_ | QS 7 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 8
+| _Author: [NOMBRE APELLIDO]_ | QS 8 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 9
+| _Author: [NOMBRE APELLIDO]_ | QS 9 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 10
+| _Author: [NOMBRE APELLIDO]_ | QS 10 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 11
+| _Author: [NOMBRE APELLIDO]_ | QS 11 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 ## QS 12
+| _Author: [NOMBRE APELLIDO]_ | QS 12 |
+|-|-|
+| **Scenario Name** | [NOMBRE] |
+| **Quality Attributes** | [ATRIBUTOS] |
+| **App Status and Context** | [ESTADO Y CONTEXTO] |
+| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
+| **System Reaction** | [RESPUESTA] |
 
 # Ethics Video
