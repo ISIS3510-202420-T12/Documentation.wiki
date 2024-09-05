@@ -179,7 +179,20 @@ The app allows Matías to rate the seller on a scale of 1-5 stars and leave a wr
 
 ## QS 1
 
+Context:
+During the back-to-school season, many students are trying to buy and sell clothes simultaneously. The app needs to handle a large influx of users without any lag or crashes.
+
+Expectation:
+The app maintains fast load times (less than 3 seconds per page) and smoothly processes transactions without freezing, even when there is a sudden spike in traffic. Users can seamlessly browse, buy, and sell clothes without interruptions.
+
+
 ## QS 2
+
+Context:
+Ryan sells several items through the app and receives payments directly to his bank account. He’s concerned about the security of his financial details.
+
+Expectation:
+The app uses encrypted payment gateways (e.g., Stripe, PayPal) to securely process all transactions. Ryan’s personal and financial information is encrypted and never shared with third parties. He receives confirmation receipts for every sale, ensuring transparency.
 
 ## QS 3
 
