@@ -145,7 +145,7 @@ _Author: Alejandro Gómez_
 * "I could try tailoring them, but it can be expensive, and there's no guarantee they'll fit perfectly after the alterations."
 * "I’ve thought about keeping them in case I fit into them again someday, but they’re just taking up space and I don’t want to keep things I won’t use."
 
-**Solution:** An app that allows you to sell clothes that no longer fit to other students, ensuring your beloved items find a new home where they’ll be appreciated. You can also browse items from others that might fit your current needs, making it a sustainable and community-focused way to refresh your wardrobe.
+**Solution:** An app that allows you to sell clothes that no longer fit other students, ensuring your beloved items find a new home where they’ll be appreciated. You can also browse items from others that might fit your current needs, making it a sustainable and community-focused way to refresh your wardrobe.
 
 ## PAS 10
 _Author: Alejandro Gómez_
@@ -285,19 +285,19 @@ _Author: Ronald Pardo_
 ### BQ 3.1
 _Author: Ronald Pardo_
 
-**Question:** How does the rating system impacts on whether the buyer buys again from the same vendor or not?
+**Question:** How does the rating system impact whether the buyer buys again from the same vendor or not?
 
-**Justification:** This questions would help us gather insights on whether a rsting system should be improved or removed altogether since buying again from the vendor would indicate that the buyer has trust on the vender or if the rating wasn't important for the buyer in the first place.
+**Justification:** This question would help us gather insights on whether a rating system should be improved or removed altogether since buying again from the vendor would indicate that the buyer has trust in the vendor or if the rating wasn't important for the buyer in the first place.
 
 ### BQ 3.2
-_Authors: Ronald Pardo & Jualian Villate_
+_Authors: Ronald Pardo & Julian Villate_
 
-**Question:** How does the introduction of a "Quick list" function increases the numer of items being sold or donated on the application?
+**Question:** How does the introduction of a "Quick list" function increase the number of items being sold or donated on the application?
 
-**Justification:** A quick list feature refers to a function on which the vendor can scan the clothing piece tags and automatically identify them to fill in the blanks of them when trying to submit the item. Identifying the growth of items being sold and donated and comparing before and after.
+**Justification:** A quick list feature refers to a function on which the vendor can scan the clothing piece tags and automatically identify them to fill in the blanks when trying to submit the item. Identifying the growth of items being sold and donated and comparing before and after.
 
 ### BQ 3.3
-_Authosr: Julián Castro & Alejandro Gómez_
+_Authors: Julián Castro & Alejandro Gómez_
 
 **Question:** What percentage of users engage with the app's tutorial?
 
