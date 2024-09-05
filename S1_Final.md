@@ -140,8 +140,19 @@ _Prospestive user: Samuel Fernandez_
 # Functional Scenarios (FS)
 
 ## FS 1
+User Action:
+Matías wants to update his wardrobe for the new semester. He opens the app, searches for "sustainable jackets," and filters the results by size, price, and condition. He finds a jacket that fits his preferences and decides to purchase it.
+
+App Response:
+The app displays a detailed product description with multiple photos and the seller’s rating. Matías adds the jacket to his cart and completes the purchase using the app's integrated payment system. The app provides an estimated delivery time for on-campus pickup.
 
 ## FS 2
+
+User Action:
+After purchasing a second-hand sweater through the app, Matías wants to leave feedback for the seller. He goes to his transaction history and selects the recent purchase to rate and review.
+
+App Response:
+The app allows Matías to rate the seller on a scale of 1-5 stars and leave a written review. This information is added to the seller’s profile, helping future buyers assess trustworthiness. Similarly, the seller can rate Matías as a buyer, ensuring transparency for both parties.
 
 ## FS 3
 
