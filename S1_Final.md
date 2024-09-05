@@ -36,28 +36,130 @@
 # Problem-Alternatives-Solution (PAS)
 
 ## PAS 1
+_Author: Laura Arias_
+
+**Problem:** "I have clothes I want to donate, but I'm not sure where to take them or if they'll be put to good use."
+
+**Alternatives:** "I look up local charities or drop clothes in donation bins. However, I find few and I'm never sure if they're reaching people who really need them."
+
+**Solution:** A specialized section within the application that provides information on local donation points, taking into account the user's location, and allows users to see details on who they're donating to and how their clothing will be repurposed.
 
 ## PAS 2
+_Author: Laura Arias_
+
+**Problem:** "I want to update my wardrobe for the new semester, but I'm on a tight student budget."
+
+**Alternatives:** "I shop at thrift stores or wait for sales, but it's hit-or-miss and time-consuming."
+
+**Solution:** An app that offers a wide selection of affordable, gently-used clothing from fellow students, easily browsable and available for quick on-campus pickup.
 
 ## PAS 3
+_Author: Julian Villate_
+
+**Problem:** "My closet is overflowing with clothes I never wear, and it's driving me crazy to see them just sitting there."
+
+**Alternatives:**
+*  "I could try organizing a yard sale, but it’s time-consuming and doesn’t guarantee I’ll find buyers."
+* "I’ve thought about just donating everything, but I wish there was an easier way to ensure my clothes go to someone who’ll appreciate them."
+
+**Solution:** An app that connects you with other students who are looking for exactly what you’re ready to part with, making it easy to declutter and feel good about where your clothes are going.
 
 ## PAS 4
+_Author: Julian Villate_
+
+**Problem:** "I love finding unique, stylish pieces, but digging through thrift stores feels like searching for a needle in a haystack."
+
+**Alternatives:**
+*  "I’ve tried following fashion resale accounts on social media, but it’s hard to keep up with new posts, and items sell out quickly."
+* "I could stick to shopping in fast fashion stores, but I know it’s bad for the environment and I don’t feel good about it."
+
+**Solution:** An app where you can discover one-of-a-kind, pre-loved clothing from students near you, handpicked for style and available for easy on-campus pickup.
 
 ## PAS 5
+_Author: Ronald Pardo_
+
+**Problem:** "I’m moving out of my dorm soon, and I have way too many clothes I don’t want to take with me."
+
+**Alternatives:**
+* "I could throw them all in a donation bin, but I worry they’ll just end up in a landfill."
+*  "I could try selling them at a second-hand shop, but I’d have to lug everything across town, and they might not even accept it all."
+
+**Solution:** An app that lets you easily list your clothes for sale directly to other students on campus, making it simple to downsize before your move.
 
 ## PAS 6
+_Author: Ronald Pardo_
+
+**Problem:**  "I want to freshen up my wardrobe, but I don’t want to contribute to the fast fashion industry."
+
+**Alternatives:**
+* "I could buy from sustainable brands, but they’re usually out of my budget as a student."
+* "I’ve thought about swapping clothes with friends, but we don’t always have the same taste or sizes."
+
+**Solution:** An app that offers a wide selection of affordable, second-hand clothes from fellow students, allowing you to update your wardrobe sustainably and without breaking the bank.
 
 ## PAS 7
+_Author: Daniel Acevedo_
+
+**Problem:** "I have clothes to donate, but I’m worried that the process will take too much time and effort, and I might end up just keeping them."
+
+**Alternatives:**
+* "I could wait until a donation drive comes to my area, but that could take weeks or even months."
+* "I’ve thought about dropping them off at a donation bin, but it’s often out of my way, and I’m not sure if they actually get used."
+
+**Solution:** A feature within the app that allows users to schedule a pickup for donations directly from their home, making it quick and convenient to donate without leaving the house.
 
 ## PAS 8
+_Author: Daniel Acevedo_
+
+**Problem:**  "I want to make sure my clothes are donated to a cause I care about, but I don’t know which organizations align with my values."
+
+**Alternatives:**
+* "I could research different charities independently, but it’s time-consuming, and I’m not always confident in my findings."
+* "I’ve thought about just donating to a well-known organization, but I worry my clothes might not be used as effectively as they could be."
+
+**Solution:** A personalized recommendation system in the app that matches users with charities based on their values and interests, ensuring donations go to causes they genuinely support.
 
 ## PAS 9
+_Author: Alejandro Gómez_
+
+**Problem:** "I have a lot of clothes I love, but they don't fit me anymore, and I don't want to just throw them away."
+
+**Alternatives:**
+* "I could try tailoring them, but it can be expensive, and there's no guarantee they'll fit perfectly after the alterations."
+* "I’ve thought about keeping them in case I fit into them again someday, but they’re just taking up space and I don’t want to keep things I won’t use."
+
+**Solution:** An app that allows you to sell clothes that no longer fit to other students, ensuring your beloved items find a new home where they’ll be appreciated. You can also browse items from others that might fit your current needs, making it a sustainable and community-focused way to refresh your wardrobe.
 
 ## PAS 10
+_Author: Alejandro Gómez_
+
+**Problem:** "I want to upgrade my wardrobe with unique pieces, but finding quality second-hand items that are in good condition is a challenge.
+
+**Alternatives:**
+* "I could sift through thrift stores hoping to find something good, but the quality and condition of items are often hit-or-miss."
+* "I’ve considered buying from online resale platforms, but it’s difficult to verify the condition and authenticity of the items before purchasing."
+
+**Solution:** An app that ensures quality control by vetting and verifying items before they are listed. Each piece is reviewed and rated for condition, providing you with a guarantee of quality. You can also view detailed photos and descriptions, ensuring you only buy unique, well-maintained clothing that meets your standards.
 
 ## PAS 11
+_Author: Julián Castro del Valle_
+
+**Problem:**  "I want to sell some of my used clothes online, but the process of listing them is tedious."
+
+**Alternatives:**
+* "I could try selling on popular online marketplaces, but the creation process is complicated."
+* "Because of my laziness, I thought about donating them or just throwing them away, but I still want and need to make some money off them."
+
+**Solution:** An app that has an intuitive and friendly user experience and user interface. That way, if it is attractive to users, they will feel more encouraged to list their clothes in the app and give them a second life.
 
 ## PAS 12
+_Author: Laura Arias_
+
+**Problem:** "I want to buy and sell second-hand clothes, but I'm worried about the safety of meeting strangers from general marketplaces."
+
+**Alternatives:** "I usually just buy new clothes from stores, even though it's more expensive. Sometimes I try to sell my old clothes on social media or general online marketplaces, but I feel uncomfortable sharing my contact information or meeting up with unknown people. Occasionally, I participate in clothing swap events near me, but they don't happen often enough to meet all my needs."
+
+**Solution:** Offer a secure, community-based platform which requires a specific type of login to interact, initially the login belonging to a university. This provides trustworthiness and familiarity since the sense of community brings a sense of security with it.
 
 
 # Context Canvas
