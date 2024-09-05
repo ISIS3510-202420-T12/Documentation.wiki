@@ -26,7 +26,24 @@
 
 ## Problem
 
+Bogota faces a growing crisis in the disposal of used clothing, which has significant environmental and social implications. Many residents, including university students, frequently discard clothing that's still in good condition, contributing to overflowing landfills and increased pollution. This cycle not only harms the environment but also undermines efforts to promote sustainable fashion and responsible consumption in the city. Additionally, there's a lack of easily accessible information about proper clothing disposal and donation options.
+Focusing on university communities, there are several factors which exacerbate the problem:
+1. Limited Budget: University students often operate on tight budgets, but wear several different outfits on the daily. Buying the cheapest yet still quality and fashionable option is then a priority.
+2. Restricted Living Space: Many students live in dormitories or shared apartments with minimal storage space. This lack of room often results in frequent purging of wardrobes, potentially leading to premature disposal of still-wearable items.
+3. Trust and Safety Concerns: While informal second-hand markets exist, students may hesitate to use them due to concerns about transaction safety and the authenticity or condition of items.
+
+These factors combine to create a unique environment within university communities. Students are caught in a cycle of frequent clothing turnover, driven by budget constraints, space limitations, and fashion demands, yet lack options for responsibly managing their wardrobes. The absence of a trusted, centralized platform for buying, selling, and donating used clothing specifically tailored to university students can play an important role in the wider city problem of textile waste. This gap not only contributes to environmental issues but also represents a missed opportunity for fostering a culture of sustainability and resource sharing among the student population. Addressing these specific needs within the university context could serve as a catalyst for broader change in Bogota's approach to clothing disposal and second-hand markets.
+
 ## Proposed Solution
+
+WearAbouts is a comprehensive mobile application designed to address the clothing disposal problem in Bogotá, with an initial focus on university communities. The app creates a sustainable, community-based solution for clothing exchange and responsible disposal. WearAbouts integrates buying, selling, and donating functionalities into a single, user-friendly platform, making it easier for users to manage their wardrobes affordably and responsibly.
+
+Key features of WearAbouts include:
+* A peer-to-peer marketplace for buying and selling second-hand clothing within local communities, reducing the flow of garments to landfills and providing easier and more trustworthy buy-sell interactions.
+* Up-to-date information on local donation points and clothing recycling centres, encouraging responsible disposal of unwanted items.
+* Educational content on sustainable fashion and the environmental impact of clothing waste, promoting awareness and participation.
+
+By facilitating local transactions and providing crucial information about clothing disposal options, WearAbouts aims to reduce textile waste, promote responsible consumption, and support the growth of recycling and upcycling in Bogota's fashion sector. While initially targeted at university students, the app has the potential to expand and address the broader city-wide issue of clothing disposal.
 
 ## Revenue Model
 
@@ -60,7 +77,7 @@ _Author: Julian Villate_
 
 **Alternatives:**
 *  "I could try organizing a yard sale, but it’s time-consuming and doesn’t guarantee I’ll find buyers."
-* "I’ve thought about just donating everything, but I wish there was an easier way to ensure my clothes go to someone who’ll appreciate them."
+* "I've thought about just donating everything, but I wish there were an easier way to ensure my clothes go to someone who’ll appreciate them."
 
 **Solution:** An app that connects you with other students who are looking for exactly what you’re ready to part with, making it easy to declutter and feel good about where your clothes are going.
 
@@ -225,38 +242,88 @@ _Prospestive user: Samuel Fernandez_
 ## Type 1
 
 ### BQ 1.1
+_Author: Daniel Acevedo_
+
+**Question:** Which is the functionality where the app crashes the most?
+
+**Justification:** This question focuses on identifying the specific functionality or feature where the app experiences the most crashes. Understanding this is crucial for monitoring app performance, stability, and user experience. The goal is to highlight areas needing improvement to enhance the overall reliability of the app. This type of question relies on internal telemetry data, such as crash logs, and is primarily used by the development team to prioritize bug fixes and optimize the app. 
 
 ### BQ 1.2
 
 ## Type 2
 
 ### BQ 2.1
+_Authors: Ronald Pardo & Laura Arias_
+
+**Question:** What clothing tags are most frequently sold?
+
+**Justification:** The app items being sold will have tags to make it easier to search—like "oversized"—and this question allows us to get information that can be used to improve the user experience by optimizing category layouts and search functions.
 
 ### BQ 2.2
+_Author: Daniel Acevedo_
+
+**Question:** How often do users revisit the app after making their first donation?
+
+**Justification:** By tracking the frequency with which users return to the app after their initial donation, we can gauge user satisfaction and engagement. If the revisit rate is low, this might indicate a need for features that encourage continued use, such as personalized follow-up suggestions or reminders for future donations, ultimately enhancing the user experience and fostering long-term app usage.
 
 ### BQ 2.3
+_Author: Daniel Acevedo_
+
+**Question:** Which donation centres are most frequently selected by users in the app?
+
+**Justification:** By identifying the donation centres that users choose most often, the app can optimize the display of these centres in search results and suggest them to new users. This enhances the user experience by making finding and selecting popular, trusted donation centres easier.
 
 ### BQ 2.4
+_Author: Ronald Pardo_
+
+**Question:** What percentage of users abandon the listing creation process, and at which step does this most commonly occur?
+
+**Justification:** This question directly addresses user experience improvement by identifying pain points in the listing creation process. By understanding where users are most likely to give up, the app can focus on streamlining those specific steps, potentially through better UI design, clearer instructions, or simplified processes. This could lead to an increase in successful listings and, consequently, a more robust marketplace.
 
 ## Type 3
 
 ### BQ 3.1
+_Author: Ronald Pardo_
+
+**Question:** How does the rating system impacts on whether the buyer buys again from the same vendor or not?
+
+**Justification:** This questions would help us gather insights on whether a rsting system should be improved or removed altogether since buying again from the vendor would indicate that the buyer has trust on the vender or if the rating wasn't important for the buyer in the first place.
 
 ### BQ 3.2
+_Authors: Ronald Pardo & Jualian Villate_
+
+**Question:** How does the introduction of a "Quick list" function increases the numer of items being sold or donated on the application?
+
+**Justification:** A quick list feature refers to a function on which the vendor can scan the clothing piece tags and automatically identify them to fill in the blanks of them when trying to submit the item. Identifying the growth of items being sold and donated and comparing before and after.
 
 ### BQ 3.3
+_Authosr: Julián Castro & Alejandro Gómez_
+
+**Question:** What percentage of users engage with the app's tutorial?
+
+**Justification:** Knowing this can indicate if users need more guidance or if the app is intuitive enough for users to navigate without additional help.
 
 ### BQ 3.4
 
 ## Type 4
 
 ### BQ 4.1
+_Author: Ronald Pardo_
+
+**Question:** What type of user sells more clothing pieces?
+
+**Justification:** With this data we can create marketing strategies focused on certain user types like students or athletes to gain more vendor users and therefore enrich the marketplace.
 
 ### BQ 4.2
 
 ## Type 5
 
 ### BQ 5.1
+_Authors: Julián Castro & Alejandro Gómez_
+
+**Question:** Do users spend more time on the app during specific times of the day, and does this correlate with higher purchasing rates?
+
+**Justification:** This question covers multiple aspects by combining telemetry data and user experience analysis, offering insights into how user behaviour affects app performance and potential monetization strategies.
 
 ### BQ 5.2
 
