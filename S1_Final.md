@@ -411,22 +411,22 @@ Expectation:
 The app uses encrypted payment gateways (e.g., Stripe, PayPal) to securely process all transactions. Ryan’s personal and financial information is encrypted and never shared with third parties. He receives confirmation receipts for every sale, ensuring transparency.
 
 ## QS 3
-| _Author: [NOMBRE APELLIDO]_ | QS 3 |
+| _Author: Daniel Acevedo_ | QS 3 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Low Battery During Donation Upload |
+| **Quality Attributes** | Performance, Resilience, Usability |
+| **App Status and Context** | The app is uploading photos and descriptions of donation items to the server. |
+| **Changes in the Context** | The user's phone battery drops to 5%, and the app continues the upload process. |
+| **System Reaction** | The app pauses the upload process, notifies the user to charge the device, and saves the current state to resume the upload later without data loss. |
 
 ## QS 4
-| _Author: [NOMBRE APELLIDO]_ | QS 4 |
+| _Author: Daniel Acevedo_ | QS 4 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Loss of Internet Connection During Payment |
+| **Quality Attributes** | Eventual Connectivity, Resilience, Security |
+| **App Status and Context** | The user is in the process of paying for a second-hand item through the app’s payment system. |
+| **Changes in the Context** | The internet connection is lost just as the user is completing the payment transaction. |
+| **System Reaction** | The app notifies the user of the connection loss, saves the payment data locally, and automatically retries the transaction once the connection is restored, ensuring security and preventing double charges. |
 
 ## QS 5
 | _Author: [NOMBRE APELLIDO]_ | QS 5 |
