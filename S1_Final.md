@@ -435,13 +435,14 @@ The app provides Carlos with detailed information about how his donation was pro
 | **System Reaction** | The system is able to adapt to the available size and adjusts itself to fit accordingly without disturbing the order or functionality of the elements |
 
 ## QS 7
-| _Author: [NOMBRE APELLIDO]_ | QS 7 |
+| _Author: Alejandro Gómez_| QS 7 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Ensuring Accessibility for Visually Impaired Users|
+| **Quality Attributes** | Accessibility, Usability, GUI Responsiveness |
+| **App Status and Context** | A visually impaired user is navigating the app to browse and purchase second-hand clothing. The app should be usable with screen readers and other assistive technologies.|
+| **Changes in the Context** | The user relies on screen readers and voice commands to interact with the app, as well as high-contrast modes and large text options. |
+| **System Reaction** | The app should support screen readers by providing descriptive text for images, buttons, and other UI elements. It should include voice command functionality and ensure that all interactive elements are easily navigable. The app should also be responsive to various accessibility settings, ensuring that the user interface adapts appropriately to changes in text size, contrast, and other accessibility features without disrupting functionality.|
+
 
 ## QS 8
 | _Author: [NOMBRE APELLIDO]_ | QS 8 |
