@@ -414,19 +414,19 @@ The app provides Carlos with detailed information about how his donation was pro
 | _Author: Laura Arias_ | QS 5 |
 |-|-|
 | **Scenario Name** | User Authentication |
-| **Quality Attributes** | Security Reliability |
-| **App Status and Context** | The user attempts to login into the app |
-| **Changes in the Context** | The user enters the incorrect user or password multiple times |
+| **Quality Attributes** | Securit, Reliability |
+| **App Status and Context** | The app is in the login screen, no account is currently open |
+| **Changes in the Context** | The user attempts to login into the app and enters the incorrect user or password multiple times |
 | **System Reaction** | The system temporarily disables login after a certain number of failed attempts in order to deter unauthorised access and allow legitimate users to try again shortly |
 
 ## QS 6
 | _Author: Laura Arias_ | QS 6 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Resizing Based on Screen Size and Current Display |
+| **Quality Attributes** | Responsiveness, Usability |
+| **App Status and Context** | The app is open, displaying one of its views and the elements available in it |
+| **Changes in the Context** | The user is making use of the app from different devices with different screen sizes, or changing the display size within the same device |
+| **System Reaction** | The system is able to adapt to the available size and adjusts itself to fit accordingly without disturbing the order or functionality of the elements |
 
 ## QS 7
 | _Author: [NOMBRE APELLIDO]_ | QS 7 |
