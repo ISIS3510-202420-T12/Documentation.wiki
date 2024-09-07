@@ -362,6 +362,8 @@ _Authors: Ronald Pardo_
 
 # VD Map
 
+![brainstorming](https://github.com/user-attachments/assets/617c78c7-1431-4fb8-9656-c5bb05d4523c)
+
 # Functional Scenarios (FS)
 
 ## FS 1
