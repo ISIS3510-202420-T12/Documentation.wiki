@@ -362,6 +362,8 @@ _Authors: Ronald Pardo_
 
 # VD Map
 
+Due to size and pixel restrictions the visualization through an image format is not adequate, therefore we encourage the use of the [following link to visualize it better.](https://miro.com/app/board/uXjVKm6CGUM=/?share_link_id=378989214922) 
+
 ![brainstorming](https://github.com/user-attachments/assets/617c78c7-1431-4fb8-9656-c5bb05d4523c)
 
 # Functional Scenarios (FS)
