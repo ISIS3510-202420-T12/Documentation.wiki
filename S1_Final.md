@@ -355,6 +355,12 @@ App Response: The app confirms the donation details and checks for available pic
 
 ## FS 4
 
+User Action:
+Carlos is interested in seeing how his previous donations have made a difference. He logs into the app and navigates to his donation history. Carlos selects one of his past donations to check its status and see where his clothes ended up.
+
+App Response:
+The app provides Carlos with detailed information about how his donation was processed, including the charity that received the clothes and how they were repurposed. It also summarizes the environmental benefits, such as the reduction in textile waste and carbon emissions saved through his contributions.
+
 ## FS 5
 
 ## FS 6
