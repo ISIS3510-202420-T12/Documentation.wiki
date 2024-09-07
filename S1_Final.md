@@ -210,6 +210,8 @@ _Authors: Laura Arias & Alejandro Gómez_
 
 ## Analytics Persona
 
+![Analytics Persona Final ](https://github.com/user-attachments/assets/39d3700c-7535-4589-94e5-2dffed8054ff)
+
 
 # Empathy Maps
 
