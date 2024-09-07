@@ -379,26 +379,18 @@ The app provides Carlos with detailed information about how his donation was pro
 | **Changes in the Context** | A large number of users are browsing, buying, and selling items simultaneously. |
 | **System Reaction** | The app remains responsive, maintaining quick loading times (under 3 seconds per page), and efficiently processes multiple transactions without crashing or slowing down. |
 
-Context:
-During the back-to-school season, many students are trying to buy and sell clothes simultaneously. The app needs to handle a large influx of users without any lag or crashes.
 
-Expectation:
-The app maintains fast load times (less than 3 seconds per page) and smoothly processes transactions without freezing, even when there is a sudden spike in traffic. Users can seamlessly browse, buy, and sell clothes without interruptions.
 
 ## QS 2
-| _Author: [NOMBRE APELLIDO]_ | QS 2 |
+| _Author: Julian Villate_ | QS 2 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Offline Access |
+| **Quality Attributes** | Availability, usability |
+| **App Status and Context** | A user is browsing the app to donate clothes but temporarily loses internet connection. |
+| **Changes in the Context** | The app loses network connectivity while the user is mid-session. |
+| **System Reaction** | The app seamlessly shifts to offline mode, allowing the user to continue browsing saved items or reviewing their profile. Once the connection is restored, the app syncs any changes made during offline mode. |
 
-Context:
-Ryan sells several items through the app and receives payments directly to his bank account. He’s concerned about the security of his financial details.
 
-Expectation:
-The app uses encrypted payment gateways (e.g., Stripe, PayPal) to securely process all transactions. Ryan’s personal and financial information is encrypted and never shared with third parties. He receives confirmation receipts for every sale, ensuring transparency.
 
 ## QS 3
 | _Author: Daniel Acevedo_ | QS 3 |
