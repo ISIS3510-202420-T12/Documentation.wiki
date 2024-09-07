@@ -369,7 +369,7 @@ I want to find clothes within my budget quickly, so I can buy a few pieces witho
 
 ## FS 2
 
-
+I want to find clothes within my budget quickly, so I can buy a few pieces without wasting time scrolling endlessly. (Using the search filters for price range and condition)
 
 ## FS 3
 
@@ -377,11 +377,7 @@ Given that I previously set my donation preferences, I want to be notified when 
 
 ## FS 4
 
-User Action:
-Carlos is interested in seeing how his previous donations have made a difference. He logs into the app and navigates to his donation history. Carlos selects one of his past donations to check its status and see where his clothes ended up.
-
-App Response:
-The app provides Carlos with detailed information about how his donation was processed, including the charity that received the clothes and how they were repurposed. It also summarizes the environmental benefits, such as the reduction in textile waste and carbon emissions saved through his contributions.
+I want to track my sales easily, so I can see how much money I’ve made from selling my clothes. (Clicking on the 'My Sales' tab and viewing the summary)
 
 ## FS 5
 
