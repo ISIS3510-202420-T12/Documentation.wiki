@@ -371,13 +371,13 @@ The app provides Carlos with detailed information about how his donation was pro
 # Quality Scenarios (QS)
 
 ## QS 1
-| _Author: [NOMBRE APELLIDO]_ | QS 1 |
+| _Author: Julian Villate_ | QS 1 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | High Traffic Performance |
+| **Quality Attributes** | App responsiveness, performance under load |
+| **App Status and Context** | The app is being used by many students during the start of a new school semester, leading to high traffic. |
+| **Changes in the Context** | A large number of users are browsing, buying, and selling items simultaneously. |
+| **System Reaction** | The app remains responsive, maintaining quick loading times (under 3 seconds per page), and efficiently processes multiple transactions without crashing or slowing down. |
 
 Context:
 During the back-to-school season, many students are trying to buy and sell clothes simultaneously. The app needs to handle a large influx of users without any lag or crashes.
