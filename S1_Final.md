@@ -445,13 +445,13 @@ The app provides Carlos with detailed information about how his donation was pro
 
 
 ## QS 8
-| _Author: [NOMBRE APELLIDO]_ | QS 8 |
+| _Author: Alejandro Gómez Colorado_ | QS 8 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Managing Large Image Uploads for Product Listings |
+| **Quality Attributes** | Performance, Usability, Resilience |
+| **App Status and Context** | Sellers are uploading high-resolution images of clothing items to create product listings. |
+| **Changes in the Context** |  The images being uploaded are very large, potentially leading to long upload times or app slowdowns. |
+| **System Reaction** | he app should compress and optimize images before uploading to reduce file size and improve upload speed. It should provide feedback to users on upload progress and any potential issues. Additionally, users should receive clear notifications if their image upload is taking longer than expected, with options to cancel or retry the upload. The app should ensure that the user interface remains responsive during the upload process.|
 
 ## QS 9
 | _Author: [NOMBRE APELLIDO]_ | QS 9 |
