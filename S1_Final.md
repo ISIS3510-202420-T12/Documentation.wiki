@@ -385,6 +385,8 @@ Given that I have used clothing to donate, I want to find nearby donation points
 
 ## FS 6
 
+Given that I want to learn about sustainable fashion, I want to access educational content within the app, so I can understand how my clothing choices impact the environment. (Navigating to the "Sustainability Tips" section.)
+
 ## FS 7
 
 I want to see a list of all the items I’ve bought in the past, so I can leave a review for a seller. (Navigating to purchase history and reviewing an item)
