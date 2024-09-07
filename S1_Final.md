@@ -47,8 +47,19 @@ By facilitating local transactions and providing crucial information about cloth
 
 ## Revenue Model
 
+WearAbouts aims to foster sustainable consumption while encouraging a culture of donation and the sale of second-hand clothing. Our target audience includes individual vendors, small businesses, NGOs, and users interested in buying or donating pre-owned items. To sustain our platform while remaining true to our mission of supporting ethical and eco-friendly practices, we have developed the following revenue model:
+
+First, we implement a **commission fee** ranging from **2% to 10% on successful sales**. This sliding scale depends on the size of the company listing the items. Smaller businesses, particularly those from vulnerable or indigenous communities, will benefit from lower fees to ensure they remain competitive and thrive. On the other hand, larger companies, especially those contributing to fast fashion, will face higher fees—though exceptions may be made for larger businesses that demonstrate proven sustainable practices, verified by trustworthy third-party organizations. This approach not only supports small enterprises but also helps avoid fueling the fast fashion industry.
+
+For example, consider a small local vendor listing a jacket for $50. With a 2% commission, they would pay $1 in fees, keeping $49. A larger, less sustainable company selling a similar item for $100 might pay a 10% fee, or $10, resulting in $90 in proceeds. This differentiated approach ensures fair treatment while maintaining our commitment to ethical standards.
+
+Secondly, we offer **featured listings** that allow sellers to pay for premium placement of their items. Featured listings appear either on the homepage or at the top of search results, increasing visibility for a limited number of sellers. To maintain the quality of search results, we will cap the number of featured listings per user to three per search result or homepage view. Pricing for these premium spots will be tied to the item’s price: featured listings on the **homepage will cost 10%** of the item’s value, while search **result placements will cost 5%**. For example, a seller wishing to feature their $20 item in the search results would pay $1. If they wanted a homepage feature, the cost would rise to $2. This structure keeps the platform accessible, allowing second-hand sellers to promote their items without incurring hefty fees, while still generating revenue.
+
+Lastly, we will engage in **in-app advertising** with eco-friendly brands and local businesses that align with our values. Only businesses that demonstrate genuine sustainable practices will be allowed to advertise, ensuring our reputation remains aligned with our core mission of ethical commerce. We will avoid partnerships with large corporations to prevent conflicts of interest and to preserve the fairness of competition for small businesses. For instance, an advertisement for a local organic fabric supplier could be featured, driving traffic to their store while reinforcing our commitment to sustainability.
+
 ## Value Proposal
 
+WearAbouts provides a balanced, ethical marketplace where users can buy and sell second-hand clothing while promoting sustainable consumption. Our tiered fee structure ensures that small businesses, particularly those from underrepresented communities, can thrive, while larger corporations with verified sustainable practices still contribute fairly. Featured listings provide sellers with the opportunity to increase visibility at a cost relative to the value of their items, keeping the platform accessible for all users. By prioritizing partnerships with eco-friendly brands, we stay true to our mission of promoting sustainability while generating additional revenue through ethical advertising practices.
 
 # Problem-Alternatives-Solution (PAS)
 
