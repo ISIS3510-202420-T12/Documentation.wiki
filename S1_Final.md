@@ -49,13 +49,13 @@ By facilitating local transactions and providing crucial information about cloth
 
 WearAbouts aims to foster sustainable consumption while encouraging a culture of donation and the sale of second-hand clothing. Our target audience includes individual vendors, small businesses, NGOs, and users interested in buying or donating pre-owned items. To sustain our platform while remaining true to our mission of supporting ethical and eco-friendly practices, we have developed the following revenue model:
 
-First, we implement a **commission fee** ranging from **2% to 10% on successful sales**. This sliding scale depends on the size of the company listing the items. Smaller businesses —the rules of small businesses also apply to vendors offering second hand items, particularly those from vulnerable or indigenous communities, will benefit from lower fees to ensure they remain competitive and thrive. On the other hand, larger companies, especially those contributing to fast fashion, will face higher fees—though exceptions may be made for larger businesses that demonstrate proven sustainable practices, verified by trustworthy third-party organizations. This approach not only supports small enterprises but also helps avoid fueling the fast fashion industry.
+First, we implement a **commission fee** ranging from **2% to 10% on successful sales**. This sliding scale depends on the size of the company listing the items. Smaller businesses —the rules of small businesses also apply to vendors offering second-hand items, particularly those from vulnerable or Indigenous communities, who will benefit from lower fees to ensure they remain competitive and thrive. On the other hand, larger companies, especially those contributing to fast fashion, will face higher fees—though exceptions may be made for larger businesses that demonstrate proven sustainable practices, verified by trustworthy third-party organizations. This approach not only supports small enterprises but also helps avoid fueling the fast fashion industry.
 
 For example, consider a small local vendor listing a jacket for $50. With a 2% commission, they would pay $1 in fees, keeping $49. A larger, less sustainable company selling a similar item for $100 might pay a 10% fee, or $10, resulting in $90 in proceeds. This differentiated approach ensures fair treatment while maintaining our commitment to ethical standards.
 
 Secondly, we offer **featured listings** that allow sellers to pay for premium placement of their items. Featured listings appear either on the homepage or at the top of search results, increasing visibility for a limited number of sellers. To maintain the quality of search results, we will cap the number of featured listings per user to three per search result or homepage view. Pricing for these premium spots will be tied to the item’s price: featured listings on the **homepage will cost 10%** of the item’s value, while search **result placements will cost 5%**. For example, a seller wishing to feature their $20 item in the search results would pay $1. If they wanted a homepage feature, the cost would rise to $2. This structure keeps the platform accessible, allowing second-hand sellers to promote their items without incurring hefty fees, while still generating revenue.
 
-Lastly, we will engage in **in-app advertising** with eco-friendly brands and local businesses that align with our values. Only businesses that demonstrate genuine sustainable practices will be allowed to advertise, ensuring our reputation remains aligned with our core mission of ethical commerce. We will avoid partnerships with large corporations to prevent conflicts of interest and to preserve the fairness of competition for small businesses. For instance, an advertisement for a local organic fabric supplier could be featured, driving traffic to their store while reinforcing our commitment to sustainability.
+Lastly, we will engage in **in-app advertising** with eco-friendly brands and local businesses that align with our values. Only businesses that demonstrate genuinely sustainable practices will be allowed to advertise, ensuring our reputation remains aligned with our core mission of ethical commerce. We will avoid partnerships with large corporations to prevent conflicts of interest and to preserve the fairness of competition for small businesses. For instance, an advertisement for a local organic fabric supplier could be featured, driving traffic to their store while reinforcing our commitment to sustainability.
 
 ## Value Proposal
 
@@ -328,7 +328,7 @@ _Author: Ronald Pardo_
 
 **Question:** How does the introduction of educational content on sustainable fashion influence user participation in donations or clothing recycling?
 
-**Justification:** This question will help determine whether the educational content on sustainable fashion directly impacts user behavior in terms of donating or recycling clothing. By measuring the correlation between content engagement and increased participation in sustainability initiatives, we can assess the effectiveness of this feature and explore ways to improve user awareness and engagement with the app’s sustainability mission.
+**Justification:** This question will help determine whether the educational content on sustainable fashion directly impacts user behaviour in terms of donating or recycling clothing. By measuring the correlation between content engagement and increased participation in sustainability initiatives, we can assess the effectiveness of this feature and explore ways to improve user awareness and engagement with the app’s sustainability mission.
 
 ## Type 4
 
@@ -364,7 +364,7 @@ _Authors: Ronald Pardo_
 
 # VD Map
 
-Due to size and pixel restrictions the visualization through an image format is not adequate, therefore we encourage the use of the [following link to visualize it better.](https://miro.com/app/board/uXjVKm6CGUM=/?share_link_id=378989214922) 
+Due to size and pixel restrictions, the visualization through an image format is not adequate, therefore we encourage the use of the [following link to visualize it better.](https://miro.com/app/board/uXjVKm6CGUM=/?share_link_id=378989214922) 
 
 ![brainstorming](https://github.com/user-attachments/assets/617c78c7-1431-4fb8-9656-c5bb05d4523c)
 
@@ -495,7 +495,7 @@ Given that I have uploaded a few items for sale, I want to receive notifications
 | **Quality Attributes** | Performance, Usability, Resilience |
 | **App Status and Context** | Sellers are uploading high-resolution images of clothing items to create product listings. |
 | **Changes in the Context** |  The images being uploaded are very large, potentially leading to long upload times or app slowdowns. |
-| **System Reaction** | he app should compress and optimize images before uploading to reduce file size and improve upload speed. It should provide feedback to users on upload progress and any potential issues. Additionally, users should receive clear notifications if their image upload is taking longer than expected, with options to cancel or retry the upload. The app should ensure that the user interface remains responsive during the upload process.|
+| **System Reaction** | The app should compress and optimize images before uploading to reduce file size and improve upload speed. It should provide feedback to users on upload progress and any potential issues. Additionally, users should receive clear notifications if their image upload is taking longer than expected, with options to cancel or retry the upload. The app should ensure that the user interface remains responsive during the upload process.|
 
 ## QS 9
 | _Author: Ronald Pardo_ | QS 9 |
@@ -536,3 +536,6 @@ Given that I have uploaded a few items for sale, I want to receive notifications
 
 # Ethics Video
 [Video file](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EZMm8eA9_mVLiyvmv9Qirv4Bvor4GahDqQOKFq2vo5xGJg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Gcfk1d)
+
+# Contributions
+Team contributions can be noticed by looking and _Author_ and _Authors_ next to the texts, formats, and images. Whatever element does not have a specified author was developed as a group
