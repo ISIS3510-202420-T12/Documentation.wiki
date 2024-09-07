@@ -506,21 +506,22 @@ I want to receive notifications when a buyer sends me a message, so I can respon
 | **System Reaction** | The app handles payment requests smoothly, ensuring that transactions are completed without errors or delays. Payment confirmations are sent immediately, and users experience a fast, uninterrupted checkout process. |
 
 ## QS 11
-| _Author: [NOMBRE APELLIDO]_ | QS 11 |
+| _Author: Julián Castro del Valle_ | QS 11 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Efficient Notifications System |
+| **Quality Attributes** | Performance, reliability, responsiveness |
+| **App Status and Context** | The user has enabled notifications for new clothing listings and donation drives. |
+| **Changes in the Context** | Multiple events trigger notifications at the same time. |
+| **System Reaction** | The app sends notifications in a timely manner without delay or overload, ensuring the user receives relevant alerts in an organized, non-intrusive way. |
 
 ## QS 12
-| _Author: [NOMBRE APELLIDO]_ | QS 12 |
+
+| _Author: Julián Castro del Valle_ | QS 12 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Efficient Search Functionality |
+| **Quality Attributes** | Performance, usability, responsiveness |
+| **App Status and Context** | The user is searching for specific clothing items within the app's marketplace. |
+| **Changes in the Context** | The search query includes a broad range of keywords, potentially returning a large number of results. |
+| **System Reaction** | The app efficiently processes the search query and displays relevant results quickly while maintaining fast response times. |
 
 # Ethics Video
