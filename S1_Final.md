@@ -322,6 +322,11 @@ _Authors: Julián Castro & Alejandro Gómez_
 **Justification:** Knowing this can indicate if users need more guidance or if the app is intuitive enough for users to navigate without additional help.
 
 ### BQ 3.4
+_Author: Ronald Pardo_
+
+**Question:** How does the introduction of educational content on sustainable fashion influence user participation in donations or clothing recycling?
+
+**Justification:** This question will help determine whether the educational content on sustainable fashion directly impacts user behavior in terms of donating or recycling clothing. By measuring the correlation between content engagement and increased participation in sustainability initiatives, we can assess the effectiveness of this feature and explore ways to improve user awareness and engagement with the app’s sustainability mission.
 
 ## Type 4
 
@@ -333,6 +338,11 @@ _Author: Ronald Pardo_
 **Justification:** With this data we can create marketing strategies focused on certain user types like students or athletes to gain more vendor users and therefore enrich the marketplace.
 
 ### BQ 4.2
+_Author: Ronald Pardo_
+
+**Question:** Which user group is more likely to donate clothing rather than sell it, and what motivates this choice?
+
+**Justification:** Understanding the demographics and motivations behind users who prefer to donate versus sell will allow WearAbouts to develop more targeted features or marketing strategies. This could involve creating campaigns to encourage donations from groups more inclined to sell or rewarding frequent donators. Insights could help refine user engagement strategies.
 
 ## Type 5
 
@@ -344,7 +354,11 @@ _Authors: Julián Castro & Alejandro Gómez_
 **Justification:** This question covers multiple aspects by combining telemetry data and user experience analysis, offering insights into how user behaviour affects app performance and potential monetization strategies.
 
 ### BQ 5.2
+_Authors: Ronald Pardo_
 
+**Question:** Does the frequency of featured listings directly impact the overall transaction volume and app revenue?
+
+**Justification:** This question seeks to understand the relationship between the frequency with which vendors use featured listings and the resulting increase in sales and revenue. By tracking this data, WearAbouts can make informed decisions about pricing, potential caps on featured listings, or offer promotions to encourage their use. This insight would help optimize the revenue model and improve app monetization strategies.
 
 # VD Map
 
