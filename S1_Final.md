@@ -250,6 +250,12 @@ _Author: Daniel Acevedo_
 
 ### BQ 1.2
 
+_Author: Daniel Acevedo_
+
+**Question:** What is the app’s average memory usage during peak activity periods?
+
+**Justification:** This question focuses on monitoring the app’s memory consumption, particularly during periods of high activity. Excessive memory usage can lead to crashes, slow performance, or even force the app to close unexpectedly, impacting the user experience. By understanding how the app handles memory during peak times, the development team can identify potential memory leaks or inefficiencies and work to optimize performance. This question is based on internal telemetry data, such as memory logs, and helps prioritize improvements to enhance app stability and efficiency.
+
 ## Type 2
 
 ### BQ 2.1
