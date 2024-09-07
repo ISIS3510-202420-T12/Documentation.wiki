@@ -491,11 +491,11 @@ I want to receive notifications when a buyer sends me a message, so I can respon
 ## QS 10
 | _Author: Ronald Pardo_ | QS 10 |
 |-|-|
-| **Scenario Name** | Accessibility for Visually Impaired Users |
-| **Quality Attributes** | Accessibility, usability |
-| **App Status and Context** | A visually impaired user is navigating the app using a screen reader. |
-| **Changes in the Context** | The user tries to complete a transaction or donation but needs assistance in confirming details on the checkout page. |
-| **System Reaction** | The app’s interface is fully compatible with the screen reader, clearly describing buttons, forms, and fields. The user is able to complete the transaction independently without any barriers. |
+| **Scenario Name** | Smooth Payment Processing |
+| **Quality Attributes** | Reliability, transaction speed |
+| **App Status and Context** | A user is attempting to purchase an item during a high-demand sale period. |
+| **Changes in the Context** | Multiple users are processing payments simultaneously, leading to potential transaction bottlenecks. |
+| **System Reaction** | The app handles payment requests smoothly, ensuring that transactions are completed without errors or delays. Payment confirmations are sent immediately, and users experience a fast, uninterrupted checkout process. |
 
 ## QS 11
 | _Author: [NOMBRE APELLIDO]_ | QS 11 |
