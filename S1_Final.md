@@ -375,7 +375,11 @@ The app provides Carlos with detailed information about how his donation was pro
 
 ## FS 7
 
+I want to see a list of all the items I’ve bought in the past, so I can leave a review for a seller. (Navigating to purchase history and reviewing an item)
+
 ## FS 8
+
+I want to receive notifications when a buyer sends me a message, so I can respond quickly and close the sale faster. (Receiving notifications and opening the messaging feature)
 
 ## FS 9
 
