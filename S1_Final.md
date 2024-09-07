@@ -403,18 +403,22 @@ I want to receive notifications when a buyer sends me a message, so I can respon
 
 ## FS 9
 _Author: Laura Arias_
+
 I want to rate a seller after purchasing an item, so I can help future buyers make informed decisions. (Selecting a rating and leaving feedback)
 
 ## FS 10
 _Author: Laura Arias_
+
 I want to filter clothing listings by size and price, so I can quickly find items that fit me and are within my budget. (Using the filter options on the marketplace)
 
 ## FS 11
 _Author: Laura Arias_
+
 I want to find a nearby donation center, so I can responsibly dispose of my old clothes. (Opening the “Donation Centers” section and viewing map integration)
 
 ## FS 12
 _Author: Laura Arias_
+
 Given that I have uploaded a few items for sale, I want to receive notifications when someone is interested in my items, so I can respond promptly and complete the sale. (Receiving a notification and responding via the chat feature)
 
 # Quality Scenarios (QS)
