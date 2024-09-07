@@ -192,6 +192,7 @@ _Author: Laura Arias_
 
 # Context Canvas
 
+![Context Canvas Final](https://github.com/user-attachments/assets/0c57502e-5175-4693-ac9d-b797e59bbdfc)
 
 # Personas
 
