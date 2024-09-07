@@ -403,6 +403,7 @@ I want to receive notifications when a buyer sends me a message, so I can respon
 
 ## FS 9
 _Author: Laura Arias_
+I want to rate a seller after purchasing an item, so I can help future buyers make informed decisions. (Selecting a rating and leaving feedback)
 
 ## FS 10
 _Author: Laura Arias_
@@ -437,8 +438,6 @@ Given that I have uploaded a few items for sale, I want to receive notifications
 | **App Status and Context** | A user is browsing the app to donate clothes but temporarily loses internet connection. |
 | **Changes in the Context** | The app loses network connectivity while the user is mid-session. |
 | **System Reaction** | The app seamlessly shifts to offline mode, allowing the user to continue browsing saved items or reviewing their profile. Once the connection is restored, the app syncs any changes made during offline mode. |
-
-
 
 ## QS 3
 | _Author: Daniel Acevedo_ | QS 3 |
@@ -484,7 +483,6 @@ Given that I have uploaded a few items for sale, I want to receive notifications
 | **App Status and Context** | A visually impaired user is navigating the app to browse and purchase second-hand clothing. The app should be usable with screen readers and other assistive technologies.|
 | **Changes in the Context** | The user relies on screen readers and voice commands to interact with the app, as well as high-contrast modes and large text options. |
 | **System Reaction** | The app should support screen readers by providing descriptive text for images, buttons, and other UI elements. It should include voice command functionality and ensure that all interactive elements are easily navigable. The app should also be responsive to various accessibility settings, ensuring that the user interface adapts appropriately to changes in text size, contrast, and other accessibility features without disrupting functionality.|
-
 
 ## QS 8
 | _Author: Alejandro Gómez Colorado_ | QS 8 |
