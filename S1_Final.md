@@ -527,3 +527,4 @@ I want to receive notifications when a buyer sends me a message, so I can respon
 | **System Reaction** | The app efficiently processes the search query and displays relevant results quickly while maintaining fast response times. |
 
 # Ethics Video
+[Video file](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EZMm8eA9_mVLiyvmv9Qirv4Bvor4GahDqQOKFq2vo5xGJg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Gcfk1d)
