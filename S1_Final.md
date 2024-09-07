@@ -381,6 +381,8 @@ I want to track my sales easily, so I can see how much money I’ve made from se
 
 ## FS 5
 
+Given that I have used clothing to donate, I want to find nearby donation points, so I can drop off my items responsibly. (Clicking on the "Donation Centers" section to view available options.)
+
 ## FS 6
 
 ## FS 7
