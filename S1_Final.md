@@ -371,7 +371,10 @@ Due to size and pixel restrictions, the visualization through an image format is
 # Functional Scenarios (FS)
 
 ## FS 1
-I want to find clothes within my budget quickly, so I can buy a few pieces without wasting time scrolling endlessly. (Using the search filters for price range and condition).
+
+_Author: Daniel Acevedo_
+
+I want to check the environmental impact of my donations, so I can understand how my actions are helping reduce waste. (Navigating to the “Impact” section to view detailed statistics on donations).
 
 ## FS 2
 
@@ -417,9 +420,9 @@ _Author: Laura Arias_
 I want to find a nearby donation center, so I can responsibly dispose of my old clothes. (Opening the “Donation Centers” section and viewing map integration)
 
 ## FS 12
-_Author: Laura Arias_
+_Author: Daniel Acevedo_
 
-Given that I have uploaded a few items for sale, I want to receive notifications when someone is interested in my items, so I can respond promptly and complete the sale. (Receiving a notification and responding via the chat feature)
+Given that I’ve scheduled a pickup for my donations, I want to receive a notification when the driver is nearby, so I can prepare the items for collection. (Receiving a push notification when the pickup is within a certain distance from my location).
 
 # Quality Scenarios (QS)
 
