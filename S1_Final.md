@@ -419,16 +419,16 @@ The app uses encrypted payment gateways (e.g., Stripe, PayPal) to securely proce
 | **System Reaction** | The app notifies the user of the connection loss, saves the payment data locally, and automatically retries the transaction once the connection is restored, ensuring security and preventing double charges. |
 
 ## QS 5
-| _Author: [NOMBRE APELLIDO]_ | QS 5 |
+| _Author: Laura Arias_ | QS 5 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | User Authentication |
+| **Quality Attributes** | Security Reliability |
+| **App Status and Context** | The user attempts to login into the app |
+| **Changes in the Context** | The user enters the incorrect user or password multiple times |
+| **System Reaction** | The system temporarily disables login after a certain number of failed attempts in order to deter unauthorised access and allow legitimate users to try again shortly |
 
 ## QS 6
-| _Author: [NOMBRE APELLIDO]_ | QS 6 |
+| _Author: Laura Arias_ | QS 6 |
 |-|-|
 | **Scenario Name** | [NOMBRE] |
 | **Quality Attributes** | [ATRIBUTOS] |
