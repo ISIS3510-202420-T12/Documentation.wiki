@@ -333,25 +333,15 @@ _Authors: Julián Castro & Alejandro Gómez_
 # Functional Scenarios (FS)
 
 ## FS 1
-User Action:
-Matías wants to update his wardrobe for the new semester. He opens the app, searches for "sustainable jackets," and filters the results by size, price, and condition. He finds a jacket that fits his preferences and decides to purchase it.
-
-App Response:
-The app displays a detailed product description with multiple photos and the seller’s rating. Matías adds the jacket to his cart and completes the purchase using the app's integrated payment system. The app provides an estimated delivery time for on-campus pickup.
+I want to find clothes within my budget quickly, so I can buy a few pieces without wasting time scrolling endlessly. (Using the search filters for price range and condition).
 
 ## FS 2
 
-User Action:
-After purchasing a second-hand sweater through the app, Matías wants to leave feedback for the seller. He goes to his transaction history and selects the recent purchase to rate and review.
 
-App Response:
-The app allows Matías to rate the seller on a scale of 1-5 stars and leave a written review. This information is added to the seller’s profile, helping future buyers assess trustworthiness. Similarly, the seller can rate Matías as a buyer, ensuring transparency for both parties.
 
 ## FS 3
 
-User Action: Lucía wants to donate some clothes she no longer wears. She opens the app, navigates to the donation section, and selects “Schedule a Donation Pickup.” Lucía lists the items she is donating, including descriptions and photos, and chooses a time for pickup.
-
-App Response: The app confirms the donation details and checks for available pickup slots based on Lucía’s location. It presents her with a confirmation of the selected time, and she receives a notification reminding her to have the items ready. After the donation is picked up, the app updates her donation history and shows the environmental impact of her contribution.
+Given that I previously set my donation preferences, I want to be notified when donation drives are happening nearby, so I can donate my old clothes on time. (Receiving push notifications).
 
 ## FS 4
 
