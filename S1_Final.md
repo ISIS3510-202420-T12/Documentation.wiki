@@ -480,22 +480,22 @@ I want to receive notifications when a buyer sends me a message, so I can respon
 | **System Reaction** | he app should compress and optimize images before uploading to reduce file size and improve upload speed. It should provide feedback to users on upload progress and any potential issues. Additionally, users should receive clear notifications if their image upload is taking longer than expected, with options to cancel or retry the upload. The app should ensure that the user interface remains responsive during the upload process.|
 
 ## QS 9
-| _Author: [NOMBRE APELLIDO]_ | QS 9 |
+| _Author: Ronald Pardo_ | QS 9 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Secure Data Handling |
+| **Quality Attributes** | Security, data integrity |
+| **App Status and Context** | Users are entering sensitive personal information, including payment details and addresses, during the checkout process. |
+| **Changes in the Context** | A potential security vulnerability or attempted data breach occurs.|
+| **System Reaction** | The app’s security systems detect the threat, block unauthorized access, and alert the user to unusual activity. Data is encrypted, and no sensitive information is exposed. |
 
 ## QS 10
-| _Author: [NOMBRE APELLIDO]_ | QS 10 |
+| _Author: Ronald Pardo_ | QS 10 |
 |-|-|
-| **Scenario Name** | [NOMBRE] |
-| **Quality Attributes** | [ATRIBUTOS] |
-| **App Status and Context** | [ESTADO Y CONTEXTO] |
-| **Changes in the Context** | [CAMBIO EN CONTEXTO] |
-| **System Reaction** | [RESPUESTA] |
+| **Scenario Name** | Accessibility for Visually Impaired Users |
+| **Quality Attributes** | Accessibility, usability |
+| **App Status and Context** | A visually impaired user is navigating the app using a screen reader. |
+| **Changes in the Context** | The user tries to complete a transaction or donation but needs assistance in confirming details on the checkout page. |
+| **System Reaction** | The app’s interface is fully compatible with the screen reader, clearly describing buttons, forms, and fields. The user is able to complete the transaction independently without any barriers. |
 
 ## QS 11
 | _Author: [NOMBRE APELLIDO]_ | QS 11 |
