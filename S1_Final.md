@@ -349,6 +349,10 @@ The app allows Matías to rate the seller on a scale of 1-5 stars and leave a wr
 
 ## FS 3
 
+User Action: Lucía wants to donate some clothes she no longer wears. She opens the app, navigates to the donation section, and selects “Schedule a Donation Pickup.” Lucía lists the items she is donating, including descriptions and photos, and chooses a time for pickup.
+
+App Response: The app confirms the donation details and checks for available pickup slots based on Lucía’s location. It presents her with a confirmation of the selected time, and she receives a notification reminding her to have the items ready. After the donation is picked up, the app updates her donation history and shows the environmental impact of her contribution.
+
 ## FS 4
 
 ## FS 5
