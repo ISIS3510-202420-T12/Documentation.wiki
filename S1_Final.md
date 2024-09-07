@@ -21,6 +21,7 @@
 - [Functional Scenarios (FS)](#functional-scenarios-fs)
 - [Quality Scenarios (QS)](#quality-scenarios-qs)
 - [Ethics Video](#ethics-video)
+- [Contributions](#contributions)
 
 # Descriptions
 
@@ -364,9 +365,7 @@ _Authors: Ronald Pardo_
 
 # VD Map
 
-Due to size and pixel restrictions, the visualization through an image format is not adequate, therefore we encourage the use of the [following link to visualize it better.](https://miro.com/app/board/uXjVKm6CGUM=/?share_link_id=378989214922) 
-
-![brainstorming](https://github.com/user-attachments/assets/617c78c7-1431-4fb8-9656-c5bb05d4523c)
+![VD Map Final](https://github.com/user-attachments/assets/48afa1cb-a578-4b51-a945-4675565afd34)
 
 # Functional Scenarios (FS)
 
