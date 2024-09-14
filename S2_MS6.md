@@ -14,7 +14,6 @@ The value proposition of WearAbouts lies in its unique approach to sustainable f
 These elements distinguish WearAbouts from generic second-hand marketplaces by focusing on community-building, sustainability, and convenience.
 
 # UI/UX Design
-[FOTOS DEL DISEÑO]
 
 ## Colour Palette
 [PALETA DE COLORES]
@@ -29,8 +28,7 @@ These elements distinguish WearAbouts from generic second-hand marketplaces by f
 [MUESTRAS DE LOS ÍCONOS E IMÁGENES]
 
 ## UI Prototype
-
-### Ronald Pardo
+[Figma](https://www.figma.com/design/D9ZssYSS1PO6YzK6DAvfC4/App?node-id=0-1&t=RkWwu3YY1gcrdNLy-1)
 
 ![donation map page](https://github.com/user-attachments/assets/3a3594ea-268a-49dc-99b4-f9673e9a4048)
 ![donate](https://github.com/user-attachments/assets/8605bdfa-b6cb-4ec5-8462-bd80296adb54)
