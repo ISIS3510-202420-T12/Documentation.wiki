@@ -16,7 +16,7 @@ These elements distinguish WearAbouts from generic second-hand marketplaces by f
 # UI/UX Design
 
 ## Colour Palette
-[PALETA DE COLORES]
+![image](https://github.com/user-attachments/assets/24c6bf3f-bd01-44e6-b78d-cb8b51fae545)
 
 ### Rationale
 [EXPLICACIÓN DE LA PALETA]
