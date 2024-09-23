@@ -31,7 +31,8 @@ These elements distinguish WearAbouts from generic second-hand marketplaces by f
 [Figma](https://www.figma.com/design/D9ZssYSS1PO6YzK6DAvfC4/App?node-id=0-1&t=RkWwu3YY1gcrdNLy-1)
 
 ![donation map page](https://github.com/user-attachments/assets/3a3594ea-268a-49dc-99b4-f9673e9a4048)
-![donate](https://github.com/user-attachments/assets/8605bdfa-b6cb-4ec5-8462-bd80296adb54)
+![donate](https://github.com/user-attachments/assets/74a570b8-a444-4917-81a8-d23b925fb0f0)
+ser-attachments/assets/8605bdfa-b6cb-4ec5-8462-bd80296adb54)
 
 
 ## Navigational Patterns
