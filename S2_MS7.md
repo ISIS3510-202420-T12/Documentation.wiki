@@ -53,7 +53,41 @@ All the icons used on the UI prototype correspond to a style of filled svg icons
 ## UI Prototype
 [Figma](https://www.figma.com/design/D9ZssYSS1PO6YzK6DAvfC4/App?node-id=0-1&t=RkWwu3YY1gcrdNLy-1)
 
+These are the different views defined for the app's UI.
+
+__First Time Page__
+
+![first time page](https://github.com/user-attachments/assets/4b054bf4-092b-44e2-8dcf-acbd829969fa)
+
+__Home Page__
+
+![home page](https://github.com/user-attachments/assets/d00570a6-1d8f-4585-ba43-3a563964cff8)
+
+__Clothes Detail Page__
+
+![clothes detail page](https://github.com/user-attachments/assets/b5181be9-ac47-4fa8-a11d-4fb3d6743306)
+
+__User Page__
+
+![user page](https://github.com/user-attachments/assets/a2e902de-dcae-45d4-8187-10491bcb57e6)
+
+__Shopping Cart Page__
+
+![shopping cart page](https://github.com/user-attachments/assets/9a7f0e63-985f-431f-9248-b8558af74d67)
+
+__Checkout Page__
+
+![checkout page](https://github.com/user-attachments/assets/093f57a0-0ebd-418f-9078-fdf6a81b88ef)
+
+__Notifications Page__
+
+![notifications page](https://github.com/user-attachments/assets/758881c4-d16f-441e-ba70-19a9438422ad)
+
+__Donation Map Page__
+
 ![donation map page](https://github.com/user-attachments/assets/d2425c41-e965-44f5-a2f4-7a31d37cfcb0)
+
+__Donations Page__
 
 ![donate](https://github.com/user-attachments/assets/74a570b8-a444-4917-81a8-d23b925fb0f0)
 
