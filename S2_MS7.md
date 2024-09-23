@@ -60,5 +60,15 @@ In summary, Poppins is an ideal choice for our app as it embodies a modern, read
 ser-attachments/assets/8605bdfa-b6cb-4ec5-8462-bd80296adb54)
 
 
+__History Page__
+
+![image](https://github.com/user-attachments/assets/cb296064-81dc-412a-a432-62b7d1590039)
+
+__Favorites Page__
+
+![image](https://github.com/user-attachments/assets/45814a61-5bd5-48f5-ab56-243980103dba)
+
+
+
 ## Navigational Patterns
 [EXPLICACIÓN DE LOS PATRONES DE NAVEGACIÓN]
