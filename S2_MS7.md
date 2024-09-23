@@ -85,19 +85,19 @@ __Notifications Page__
 
 __Donation Map Page__
 
-![donation map page](https://github.com/user-attachments/assets/d2425c41-e965-44f5-a2f4-7a31d37cfcb0)
+![donation map page](https://github.com/user-attachments/assets/e12cbaa8-f23e-4cff-be84-98b152b3de93)
 
 __Donations Page__
 
-![donate](https://github.com/user-attachments/assets/74a570b8-a444-4917-81a8-d23b925fb0f0)
+![donate](https://github.com/user-attachments/assets/bf2c8f5b-9683-4a48-97b7-5a8eecd7a24f)
 
 __History Page__
 
-![image](https://github.com/user-attachments/assets/5c0213b3-7eb2-4784-bb0a-8d4501c32911)
+![history](https://github.com/user-attachments/assets/bc702597-cc49-42a0-991b-d00174960195)
 
 __Favorites Page__
 
-![image](https://github.com/user-attachments/assets/dd18d3ab-a8b9-4638-b481-23c709168a52)
+![favorites](https://github.com/user-attachments/assets/c60848a4-d419-443f-9a97-3c7e7a7dea48)
 
 
 ## Navigational Patterns
