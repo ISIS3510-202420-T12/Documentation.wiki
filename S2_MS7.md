@@ -36,25 +36,25 @@ By employing this blue to sea green gradient, WearAbouts effectively communicate
 
 ## Fonts
 
-__Poppins__
+The typography choices for WearAbouts play a crucial role in reinforcing the app's identity and enhancing user experience. For the majority of the app's content, we have selected Poppins, a geometric sans-serif typeface that embodies modernity and clarity. Poppins exudes a contemporary aesthetic with its rounded letters and balanced proportions, appealing to our fashion-forward target audience. This font's excellent readability across various screen sizes ensures that users can easily navigate the app, read product descriptions, and engage with reviews without eye strain, significantly enhancing the overall user experience.
 
-* __Modern Aesthetic:__ Poppins is a geometric sans-serif typeface that exudes a modern and clean aesthetic. Its rounded letters and balanced proportions give the app a contemporary look, appealing to our target audience of fashion-forward users.
+The friendly and inviting nature of Poppins, characterized by its softly rounded edges, aligns perfectly with the community-driven aspect of our platform. This subtle warmth in the typeface encourages user engagement and fosters a sense of belonging within the WearAbouts community. Furthermore, the clean lines of Poppins complement our chosen color palette beautifully, creating a harmonious design that elevates the app's visual appeal and user-friendliness.
 
-* __Readability:__ One of the key strengths of Poppins is its excellent readability across various screen sizes. This is crucial for our app, as we want users to easily read product descriptions, reviews, and navigation elements without straining their eyes. A clear and legible typeface enhances the overall user experience.
+For the WearAbouts logo and key headings, we have chosen Glorify, a distinctive font that adds a touch of elegance and authority to our branding. Glorify's unique characteristics convey a sense of respect and trust, qualities that are essential for a platform dealing with second-hand clothing transactions and donations. The font's refined appearance speaks to the quality and reliability of our service, while its subtle decorative elements add a dash of sophistication that sets WearAbouts apart in the sustainable fashion app landscape.
 
-* __Friendly and Inviting:__ The rounded edges of the Poppins font give it a friendly and approachable feel, which aligns with the community-driven aspect of our platform. This warmth encourages users to engage more with the app and fosters a sense of belonging.
+The combination of Poppins for body text and Glorify for branding elements creates a typographic hierarchy that guides users through the app intuitively. This thoughtful pairing ensures that important information stands out while maintaining an overall cohesive and inviting design. Together, these fonts reinforce WearAbouts' commitment to sustainability, community, and style, creating a visual language that resonates with our environmentally conscious and fashion-savvy users.
 
-* __Cohesion with Color Palette:__ The modern and clean lines of Poppins complement our chosen color palette beautifully. Together, they create a harmonious design that enhances the overall aesthetic of the app, making it visually appealing and user-friendly.
-
-In summary, Poppins is an ideal choice for our app as it embodies a modern, readable, and friendly style. Its versatility allows us to create an engaging user experience while maintaining a cohesive and inviting design.
+The fonts files that do not usually come by defualt on design tools (Glorify in our case) will be stored on this [folder](https://github.com/ISIS3510-202420-T12/Documentation/tree/main/public/fonts).
 
 ## Icons and Images
-[MUESTRAS DE LOS ÍCONOS E IMÁGENES]
+
+All the icons used on the UI prototype correspond to a style of filled svg icons that facilitate the use through design apps like Figma, which is the one we have used for the development of this prototype, these icons are present in the following [folder](https://github.com/ISIS3510-202420-T12/Documentation/tree/main/public/icons). Regarding images we have used default images for clothing pieces taken from websites that do not require licenses for the use of these, they are also stored in the following [folder](https://github.com/ISIS3510-202420-T12/Documentation/tree/main/public/imgs) of the repository.
 
 ## UI Prototype
 [Figma](https://www.figma.com/design/D9ZssYSS1PO6YzK6DAvfC4/App?node-id=0-1&t=RkWwu3YY1gcrdNLy-1)
 
 ![donation map page](https://github.com/user-attachments/assets/d2425c41-e965-44f5-a2f4-7a31d37cfcb0)
+
 ![donate](https://github.com/user-attachments/assets/74a570b8-a444-4917-81a8-d23b925fb0f0)
 ser-attachments/assets/8605bdfa-b6cb-4ec5-8462-bd80296adb54)
 
