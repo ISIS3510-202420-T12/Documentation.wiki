@@ -36,7 +36,18 @@ Overall, this color palette combines elements of trust, creativity, and environm
 
 
 ## Fonts
-[FUENTES DE TEXTO]
+
+__Poppins__
+
+* __Modern Aesthetic:__ Poppins is a geometric sans-serif typeface that exudes a modern and clean aesthetic. Its rounded letters and balanced proportions give the app a contemporary look, appealing to our target audience of fashion-forward users.
+
+* __Readability:__ One of the key strengths of Poppins is its excellent readability across various screen sizes. This is crucial for our app, as we want users to easily read product descriptions, reviews, and navigation elements without straining their eyes. A clear and legible typeface enhances the overall user experience.
+
+* __Friendly and Inviting:__ The rounded edges of the Poppins font give it a friendly and approachable feel, which aligns with the community-driven aspect of our platform. This warmth encourages users to engage more with the app and fosters a sense of belonging.
+
+* __Cohesion with Color Palette:__ The modern and clean lines of Poppins complement our chosen color palette beautifully. Together, they create a harmonious design that enhances the overall aesthetic of the app, making it visually appealing and user-friendly.
+
+In summary, Poppins is an ideal choice for our app as it embodies a modern, readable, and friendly style. Its versatility allows us to create an engaging user experience while maintaining a cohesive and inviting design.
 
 ## Icons and Images
 [MUESTRAS DE LOS ÍCONOS E IMÁGENES]
