@@ -62,12 +62,11 @@ ser-attachments/assets/8605bdfa-b6cb-4ec5-8462-bd80296adb54)
 
 __History Page__
 
-![image](https://github.com/user-attachments/assets/cb296064-81dc-412a-a432-62b7d1590039)
+![image](https://github.com/user-attachments/assets/5c91809f-9230-4e3b-aca9-90262d3da7fc)
 
 __Favorites Page__
 
-![image](https://github.com/user-attachments/assets/45814a61-5bd5-48f5-ab56-243980103dba)
-
+![image](https://github.com/user-attachments/assets/9541c2d2-be37-4d29-8cbb-9130c9980e70)
 
 
 ## Navigational Patterns
