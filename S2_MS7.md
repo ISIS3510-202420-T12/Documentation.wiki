@@ -56,8 +56,6 @@ All the icons used on the UI prototype correspond to a style of filled svg icons
 ![donation map page](https://github.com/user-attachments/assets/d2425c41-e965-44f5-a2f4-7a31d37cfcb0)
 
 ![donate](https://github.com/user-attachments/assets/74a570b8-a444-4917-81a8-d23b925fb0f0)
-ser-attachments/assets/8605bdfa-b6cb-4ec5-8462-bd80296adb54)
-
 
 __History Page__
 
