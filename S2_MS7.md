@@ -67,4 +67,6 @@ __Favorites Page__
 
 
 ## Navigational Patterns
-[EXPLICACIÓN DE LOS PATRONES DE NAVEGACIÓN]
+
+
+In order to facilitate the navigation for the user we have implemented a navbar at the bottom of the app at all times everywhere on the app except for cases on which a detail page is being visualized. This navbar includes the following buttons: homepage on which a global view of many items can be found and where all adds will be at; an offer page on which the user gets access to a special filtered screen on which offers can easily be found; a donation button which redirects to the donation page on which the user can visualize all the NGOs available through the app for clothing pieces donations and even money donation to avoid limiting the possible impacts of users on the app by only making available an option of donation of clothing pieces; a favourites place on which the user can visualize the items they tagged as wanted or loved or to expected to buy, making it easier for them to categorize them and have easy and fast access to the items; and finally the last button with a profile picture corresponds to a screen on which the user can see their profile and information about them, for example, if the user is also a vendor then a showcase of their items will be shown on this page and also a rating from all the users that have bought items from this user.
