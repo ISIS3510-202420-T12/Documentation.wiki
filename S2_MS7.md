@@ -19,7 +19,21 @@ These elements distinguish WearAbouts from generic second-hand marketplaces by f
 ![image](https://github.com/user-attachments/assets/24c6bf3f-bd01-44e6-b78d-cb8b51fae545)
 
 ### Rationale
-[EXPLICACIÓN DE LA PALETA]
+
+* __#22577A (Deep Teal):__ This color serves as a strong foundation for our app, representing trust and reliability. It evokes feelings of calmness and stability, essential qualities for users looking to make purchases. Additionally, its depth reflects the idea of sustainability, which aligns with the second-hand clothing market.
+
+* __#38A3A5 (Medium Teal):__ This vibrant shade adds a fresh and modern touch to the application. It symbolizes creativity and energy, inviting users to explore the diverse clothing options available. This color fosters a sense of community and engagement among users, encouraging them to interact with the app.
+
+* __#57CC99 (Light Mint Green):__ This color adds a soft, welcoming feel to the interface. It promotes a sense of balance and harmony, appealing to environmentally conscious consumers. The lightness of this shade brightens the overall aesthetic, making the shopping experience more enjoyable.
+
+* __#80ED99 (Pale Mint Green):__ This uplifting hue enhances the app's cheerful and friendly atmosphere. It encourages positive emotions and a sense of adventure in users as they browse through various styles. Its brightness draws attention to key features without being overwhelming.
+
+* __#C7F9CC (Very Light Mint Green):__ This soft, pastel tone serves as a neutral backdrop, allowing other colors to pop while maintaining a cohesive look. It signifies freshness and clarity, creating an inviting space for users to explore second-hand clothing options.
+
+Overall, this color palette combines elements of trust, creativity, and environmental consciousness, which resonate well with our target audience. It enhances user experience by creating an inviting, engaging, and stylish environment for exploring second-hand fashion.
+
+
+
 
 ## Fonts
 [FUENTES DE TEXTO]
