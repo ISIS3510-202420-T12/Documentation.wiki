@@ -11,7 +11,7 @@ In both apps we decided to use an MVVM style for our applications since it's bot
 
 ![diagrama de clases wearbaouts](https://github.com/user-attachments/assets/73616c09-77a9-45a8-9eef-6b2524c9de3d)
 
-We will store this data in firestore, where we can build an access Nosql databases easily and also allows us to store no conventional data like photos that we will need for out app
+We will store this data in firestore, where we can build an access Nosql databases easily and also allows us to store no conventional data like photos that we will need for our apps
 
 
 # Implemented Features (IF)
