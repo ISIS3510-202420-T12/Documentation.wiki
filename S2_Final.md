@@ -13,11 +13,13 @@ In this deply diagram we can see how is firebase going to be the main component 
 
 ![diagrama de despliegue wearabotus](https://github.com/user-attachments/assets/172be220-7462-464b-b62f-81105b7742e4)
 
+## Component Diagram
 Now, getting into detail, our app fill be composed of these components(may vary on the platform). 
 ![diagrama de componentes](https://github.com/user-attachments/assets/94257796-9f59-4d08-ad42-2e848ee9f5ce)
 
 The class services manages all the info that is extracted from firebase using the repositories designed for each object(model). Changenotifier is an observer that detects whenever the data disposed in this repo changes and notifies everyone. In this case the viewmodel will have direct connection to the needed data but is also notified when this data changes. The purpose of the viewmodel is to manage how the data is managed in the view.
 
+The view interacts with the viewmodel using the producer consumir pattern where the producer(viewmodel) manage and gives the data the view (consumer) need. Also, the changeNotifier class will detect any changes in the repositories is an application of the observer pattern.
 ## Data
 
 This will be database schema we will use to store our data
