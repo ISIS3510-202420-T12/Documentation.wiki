@@ -6,6 +6,13 @@
 
 In both apps we decided to use an MVVM style for our applications since it's both recommended for Android and Flutter development. The MVVM pattern clearly separates business logic (Model), user interface (View), and presentation logic (ViewModel). This separation makes the application easier to maintain and scale. With business logic and presentation logic separated from the user interface, it’s easier to write unit tests for the Model and ViewModel, improving code quality. 
 
+Our solution will be build upon a serverless pattern since we are going to use firebase services directly through our apps. The reason behind why we choosed firebase is simple, Firebase is a highly effective tool for building serverless mobile applications due to the comprehensive range of services to minimize backend complexity. One of the key strengths of Firebase is that it functions as a complete Backend as a Service (BaaS), providing essential features like authentication, cloud storage, and databases without the need to manage servers manually. This allows us focus on the core functionality and user experience of the mobile app without worrying about infrastructure management.
+
+In this deply diagram we can see how is firebase going to be the main component outside our application.
+
+![diagrama de despliegue wearabotus](https://github.com/user-attachments/assets/172be220-7462-464b-b62f-81105b7742e4)
+
+
 
 ## Data
 
