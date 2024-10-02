@@ -9,10 +9,14 @@ In both apps we decided to use an MVVM style for our applications since it's bot
 Our solution will be build upon a serverless pattern since we are going to use firebase services directly through our apps. The reason behind why we choosed firebase is simple, Firebase is a highly effective tool for building serverless mobile applications due to the comprehensive range of services to minimize backend complexity. One of the key strengths of Firebase is that it functions as a complete Backend as a Service (BaaS), providing essential features like authentication, cloud storage, and databases without the need to manage servers manually. This allows us focus on the core functionality and user experience of the mobile app without worrying about infrastructure management.
 
 In this deply diagram we can see how is firebase going to be the main component outside our application.
+## Deploy diagram
 
 ![diagrama de despliegue wearabotus](https://github.com/user-attachments/assets/172be220-7462-464b-b62f-81105b7742e4)
 
+Now, getting into detail, our app fill be composed of these components(may vary on the platform). 
+![diagrama de componentes](https://github.com/user-attachments/assets/94257796-9f59-4d08-ad42-2e848ee9f5ce)
 
+The class services manages all the info that is extracted from firebase using the repositories designed for each object(model). Changenotifier is an observer that detects whenever the data disposed in this repo changes and notifies everyone. In this case the viewmodel will have direct connection to the needed data but is also notified when this data changes. The purpose of the viewmodel is to manage how the data is managed in the view.
 
 ## Data
 
