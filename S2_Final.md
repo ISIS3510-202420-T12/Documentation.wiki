@@ -2,14 +2,12 @@
 
 For this sprint, we will implement the following Business Questions (BQs) related to the authentication, homepage (marketplace), and donation page functionalities:
 
-**Type 1**
 
-BQ 1.1
-Which is the functionality where the app crashes the most?
-This question focuses on monitoring potential crashes, improving stability and user experience. (login/singup)
+**Type 2 Questions**
 
-
-**Type 2**
+BQ 2.2
+How often do users revisit the app after making their first donation?
+This can help track the effectiveness of the authentication system by identifying repeat user logins post-donation, showing user engagement. (login/singup)
 
 BQ 2.3
 Which donation centers are most frequently selected by users?
