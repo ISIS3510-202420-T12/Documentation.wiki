@@ -46,6 +46,8 @@ In this deply diagram we can see how is firebase going to be the main component 
 
 ![diagrama de despliegue wearabotus](https://github.com/user-attachments/assets/172be220-7462-464b-b62f-81105b7742e4)
 
+In this diagram we can see how most of the external components are contained inside firebase emphasizing the importance of this tool in our project. Also, we used the google maps API for our location-related functionalities(like the donation map).
+
 ## Component Diagram
 Now, getting into detail, our app fill be composed of these components(may vary on the platform). 
 ![diagrama de componentes](https://github.com/user-attachments/assets/94257796-9f59-4d08-ad42-2e848ee9f5ce)
@@ -75,6 +77,7 @@ This will be database schema we will use to store our data
 
 ![diagrama de clases wearbaouts](https://github.com/user-attachments/assets/41090a75-e8cc-4369-aceb-36559ab451dc)
 
+This diagram contains all the main classes that will be used in the database and translated to the app through the firebase sdk. It is important to value how each class has its importance in the system and how reddundancy is applied. We decided to apply redundancy to avoid using too much entities in a single query improving the query readability and performance.
 
 We will store this data in firestore, where we can build an access Nosql databases easily and also allows us to store no conventional data like photos that we will need for our apps.
 
