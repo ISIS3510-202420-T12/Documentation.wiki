@@ -30,7 +30,7 @@ We are going to use firebase google-analytics integration to keep track of every
 
 ![Analytics drawio (3)](https://github.com/user-attachments/assets/b888731f-0abe-422e-9b2f-7a41849e6482)
 
-This is a code example of a log created using the tool
+This is a code example of a log is created using the tool
 
 ![image](https://github.com/user-attachments/assets/5fb04369-835c-466d-9b86-89475282589c)
 
