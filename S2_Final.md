@@ -44,6 +44,20 @@ Now, getting into detail, our app fill be composed of these components(may vary 
 The class services manages all the info that is extracted from firebase using the repositories designed for each object(model). Changenotifier is an observer that detects whenever the data disposed in this repo changes and notifies everyone. In this case the viewmodel will have direct connection to the needed data but is also notified when this data changes. The purpose of the viewmodel is to manage how the data is managed in the view.
 
 The view interacts with the viewmodel using the producer consumir pattern where the producer(viewmodel) manage and gives the data the view (consumer) need. Also, the changeNotifier class will detect any changes in the repositories is an application of the observer pattern.
+
+The tactis are also based on the services firebase provides us:
+Scalability (Backend as a Service):
+Firebase offers built-in scalability, allowing the backend to grow with the application’s user base and usage without requiring any architectural changes. This reduces the complexity of scaling a server-side infrastructure.
+
+Real-time Updates (Event-driven Architecture):
+Firebase supports real-time data synchronization, an event-driven architecture tactic. In this case, when data in Firestore or the Realtime Database changes, the application receives instant updates, which are then processed by the ViewModel and reflected in the UI.
+
+Availability and Fault Tolerance (Cloud-based Infrastructure):
+Firebase operates on Google Cloud infrastructure, which ensures high availability and fault tolerance. This tactic minimizes downtime and improves the resilience of the application without the need for complex server management.
+
+Security (Authentication and Access Control):
+Firebase Authentication and Firebase Security Rules provide built-in mechanisms for securing user data. These tactics enforce access control and ensure that only authorized users can perform certain operations, without requiring the manual development of security protocols.
+
 ## Data
 
 This will be database schema we will use to store our data
@@ -51,7 +65,9 @@ This will be database schema we will use to store our data
 ![diagrama de clases wearbaouts](https://github.com/user-attachments/assets/41090a75-e8cc-4369-aceb-36559ab451dc)
 
 
-We will store this data in firestore, where we can build an access Nosql databases easily and also allows us to store no conventional data like photos that we will need for our apps
+We will store this data in firestore, where we can build an access Nosql databases easily and also allows us to store no conventional data like photos that we will need for our apps.
+
+
 
 
 # Implemented Features (IF)
