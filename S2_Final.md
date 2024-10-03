@@ -1,5 +1,24 @@
 # Business Questions (BQs)
 
+For this sprint, we will implement the following Business Questions (BQs) related to the authentication, homepage (marketplace), and donation page functionalities:
+
+**Type 1**
+
+BQ 1.1
+Which is the functionality where the app crashes the most?
+This question focuses on monitoring potential crashes, improving stability and user experience. (login/singup)
+
+
+**Type 2**
+
+BQ 2.3
+Which donation centers are most frequently selected by users?
+Identifying popular donation centers. (Donation page)
+
+BQ 2.5
+What product categories are most frequently browsed in the marketplace?
+Helps optimize category filtering and layout on the homepage (shoes, bottoms, tops, jackets). (Homepage)
+
 # Analytics Pipeline (AP)
 
 # Architectural Design (AD)
