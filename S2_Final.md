@@ -8,16 +8,19 @@ For this sprint, we will implement the following Business Questions (BQs) relate
 BQ 2.1
 
 What clothing tags are most frequently sold?
+
 The app items being sold will have tags to make it easier to search—like "oversized"—and this question allows us to get information that can be used to improve the user experience by optimizing category layouts and search functions. (Homepage)
 
 BQ 2.2
 
 How often do users revisit the app after making their first donation?
+
 This can help track the effectiveness of the authentication system by identifying repeat user logins post-donation, showing user engagement. (login/singup)
 
 BQ 2.3
 
 Which donation centers are most frequently selected by users?
+
 Identifying popular donation centers. (Donation page)
 
 
