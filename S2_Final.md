@@ -88,10 +88,16 @@ We will store this data in firestore, where we can build an access Nosql databas
 
 - __Marketplace feature:__ Displays various items of clothing available for purchase, enabling users to scroll through products seamlessly.
 
+![Imagen de WhatsApp 2024-10-02 a las 23 47 09_1266ddfb](https://github.com/user-attachments/assets/5af16b78-2cb7-409b-9fc9-c719e07e7b2e)
+
+
 - __See donations feature__: Usxer can access a visual map on which they can find places to go and donate clothings.
 
 ![Imagen de WhatsApp 2024-10-02 a las 23 49 55_a8dc4694](https://github.com/user-attachments/assets/3d229a80-71e3-464c-bfc1-c0b72245453a)
 
 - __Login feature__: Allows users to create accounts and log in securely to access the app.
+
+![Imagen de WhatsApp 2024-10-02 a las 23 46 22_4d539171](https://github.com/user-attachments/assets/a575033f-2914-4a67-bd86-013088274465)
+
 
 # Ethics Video
