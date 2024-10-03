@@ -86,8 +86,9 @@ We will store this data in firestore, where we can build an access Nosql databas
 
 # Implemented Features (IF)
 
-- Marketplace feature
-- See donations feature
-- Login feature
+- __Marketplace feature:__ Displays various items of clothing available for purchase, enabling users to scroll through products seamlessly.
+
+- __See donations feature__:
+- __Login feature__: Allows users to create accounts and log in securely to access the app.
 
 # Ethics Video
