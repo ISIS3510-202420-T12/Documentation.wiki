@@ -101,3 +101,4 @@ We will store this data in firestore, where we can build an access Nosql databas
 
 
 # Ethics Video
+[Video file](https://uniandes-my.sharepoint.com/:v:/g/personal/l_ariasf_uniandes_edu_co/EWAVHcELxulKplloipU-Hc0BMO4wf6SIcvuyV8-jliJdmA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QNPFjL)
