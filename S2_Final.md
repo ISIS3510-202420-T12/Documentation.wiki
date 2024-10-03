@@ -26,6 +26,11 @@ Identifying popular donation centers. (Donation page)
 
 # Analytics Pipeline (AP)
 
+We are going to use firebase google-analytics integration to keep track of everything that happens in our application. This tools allows to create logs wherever and whenever we want in our application.
+
+![Analytics](https://github.com/user-attachments/assets/00e9964c-1d7c-43fc-a9e8-fe38be6311a4)
+
+
 # Architectural Design (AD)
 
 In both apps we decided to use an MVVM style for our applications since it's both recommended for Android and Flutter development. The MVVM pattern clearly separates business logic (Model), user interface (View), and presentation logic (ViewModel). This separation makes the application easier to maintain and scale. With business logic and presentation logic separated from the user interface, it’s easier to write unit tests for the Model and ViewModel, improving code quality. 
