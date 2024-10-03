@@ -45,6 +45,8 @@ The class services manages all the info that is extracted from firebase using th
 
 The view interacts with the viewmodel using the producer consumir pattern where the producer(viewmodel) manage and gives the data the view (consumer) need. Also, the changeNotifier class will detect any changes in the repositories is an application of the observer pattern.
 
+Since our core functionality involves a marketplace we have decided also to implement the Saga Pattern. This pattern helps manage long-running transactions, particularly in distributed systems where actions may need to be compensated or rolled back if a part of the process fails. In the marketplace, this would apply when handling purchases or reservations. If a transaction fails (e.g., due to payment issues), the Saga ensures that the related actions (such as updating product availability) are compensated appropriately.
+
 The tactis are also based on the services firebase provides us:
 Scalability (Backend as a Service):
 Firebase offers built-in scalability, allowing the backend to grow with the application’s user base and usage without requiring any architectural changes. This reduces the complexity of scaling a server-side infrastructure.
