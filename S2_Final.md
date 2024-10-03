@@ -4,6 +4,9 @@ For this sprint, we will implement the following Business Questions (BQs) relate
 
 
 **Type 2 Questions**
+BQ 2.1
+What clothing tags are most frequently sold?
+The app items being sold will have tags to make it easier to search—like "oversized"—and this question allows us to get information that can be used to improve the user experience by optimizing category layouts and search functions. (Homepage)
 
 BQ 2.2
 How often do users revisit the app after making their first donation?
@@ -13,9 +16,6 @@ BQ 2.3
 Which donation centers are most frequently selected by users?
 Identifying popular donation centers. (Donation page)
 
-BQ 2.5
-What product categories are most frequently browsed in the marketplace?
-Helps optimize category filtering and layout on the homepage (shoes, bottoms, tops, jackets). (Homepage)
 
 # Analytics Pipeline (AP)
 
