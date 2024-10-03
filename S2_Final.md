@@ -28,7 +28,7 @@ Identifying popular donation centers. (Donation page)
 
 We are going to use firebase google-analytics integration to keep track of everything that happens in our application. This tools allows to create logs wherever and whenever we want in our application.
 
-![Analytics (1)](https://github.com/user-attachments/assets/ce7ee913-4348-484d-a51f-09a8111707f2)
+![Analytics drawio](https://github.com/user-attachments/assets/a9400d72-7281-4c12-a05b-483b5306e23d)
 
 This is a code example of a log created using the tool
 
