@@ -86,4 +86,8 @@ We will store this data in firestore, where we can build an access Nosql databas
 
 # Implemented Features (IF)
 
+- Marketplace
+- Donations
+- Login
+
 # Ethics Video
