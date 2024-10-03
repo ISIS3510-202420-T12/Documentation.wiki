@@ -30,6 +30,10 @@ We are going to use firebase google-analytics integration to keep track of every
 
 ![Analytics](https://github.com/user-attachments/assets/00e9964c-1d7c-43fc-a9e8-fe38be6311a4)
 
+This is a code example of a log created using the tool
+
+![image](https://github.com/user-attachments/assets/5fb04369-835c-466d-9b86-89475282589c)
+
 
 # Architectural Design (AD)
 
