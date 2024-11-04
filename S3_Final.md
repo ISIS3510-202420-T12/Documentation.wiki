@@ -7,3 +7,13 @@ For eventual connectivity scenarios we decided to give priority to clothes infor
 
 * When internet connection state switches in the app, 
 
+## Bussines Questions
+
+* Which product category are the most sold?
+
+* Which are the most selected filters?
+
+* Which is the most popular donation place?
+
+* Which is the most visited page in the app?
+
