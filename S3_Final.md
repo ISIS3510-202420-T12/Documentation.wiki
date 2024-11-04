@@ -1,4 +1,4 @@
-# Sprint 3 derivable
+# Sprint 3 deliverable
 
 ## Contributions
 
