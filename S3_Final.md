@@ -1,5 +1,15 @@
 # Sprint 3 derivable
 
+## Contributions
+
+# Julian Villate's contributions.
+* Added favorites page
+* Added notifications page
+* Added memory strategies
+* Added analytics events
+* Added cache strategy
+
+
 ## Features
 
 Including features added in the last Sprint. These are the current features of the app:
