@@ -8,7 +8,21 @@ Including features added in the last Sprint. These are the current features of t
 * Donation page: A page where you can look around for campaigns and donate.
 * Donation Map: A page where you can see where are local clothe donation places.
 * Favorites: A screen where you can now see your favorite items from the marketplace.
-* Notifications: Now your activity is tracked and you can check it thorough the notifications page
+* Notifications: Now your activity is tracked and you can check it thorough the notifications page.
+
+
+## Bussines Questions
+
+
+* Which product categories are the most sold? Type 4
+
+* Which are the most selected filters? Type 2, 3
+
+* Which is the most popular donation place? Type 4
+
+* Which is the most visited page in the app? Type 3
+
+
 
 ## Eventual connectivity strategies.
 
@@ -17,14 +31,4 @@ For eventual connectivity scenarios we decided to give priority to clothes infor
 * When without internet connection users can log in in the app using their fingerprint. 
 
 * When internet connection state switches in the app, 
-
-## Bussines Questions
-
-* Which product categories are the most sold?
-
-* Which are the most selected filters?
-
-* Which is the most popular donation place?
-
-* Which is the most visited page in the app?
 
