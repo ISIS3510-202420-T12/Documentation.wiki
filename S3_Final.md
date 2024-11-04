@@ -1,3 +1,4 @@
+# Sprint 3 derivable
 
 ## Features
 
@@ -30,5 +31,20 @@ For eventual connectivity scenarios we decided to give priority to clothes infor
 
 * When without internet connection users can log in in the app using their fingerprint. 
 
-* When internet connection state switches in the app, 
+* When internet connection state switches in the app, most functionalities(Donation and marketplace) that require internet connection are blocked with a screen that displays information about the need of internet access and has a button "retry" that let's the app recover it's normal state.
+
+* The Favorites and Notifications functionalities keep working without internet access.
+
+## Local memory strategies.
+
+For local memory we decided to save the user information locally, this information is acceded when the app starts. Also, the notifications and favorites list are saved locally in order to be acceded without the need of internet connection.
+
+## Multi-threading strategies
+
+
+
+## Cache strategies.
+
+Given the importance of images in our app. We decided to use cache to save the clothe's cards images in the marketplace so this images weren't downloaded again and again every time they appear on screen.
+ 
 
