@@ -2,7 +2,7 @@
 
 ## Contributions
 
-# Julian Villate's contributions.
+### Julian Villate's contributions.
 * Added favorites page
 * Added notifications page
 * Added memory strategies
