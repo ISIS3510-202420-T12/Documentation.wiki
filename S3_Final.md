@@ -41,6 +41,7 @@ For local memory we decided to save the user information locally, this informati
 
 ## Multi-threading strategies
 
+Given that some resources like images are really heavy it is important to isolate the processes that load information. That's why out strategy is to use a dedicated background processing system for heavy tasks. This using methods from each platform like await, async, isolate or stream that allows to run multiple tasks without blocking the main thread while loading data for each screen.
 
 
 ## Cache strategies.
