@@ -9,6 +9,12 @@
 * Added analytics events
 * Added cache strategy
 
+### Daniel Acevedo's contributions.
+* Updated donation map page to handle internet connectivity checks and integrated carousel controller adjustments.
+* Modified the donation view model to load location data and display error notifications in case of network disconnection.
+* Modified HomeFrame to handle lack of internet connection specifically in the HomePage, allowing sections like Favorites to load without restrictions when offline.
+* Enhanced the login screen functionality to provide detailed error messages on authentication failure, integrated a ‘Discover now’ button redirecting to the authentication screen, and updated user creation logic to reside in the viewmodel for a cleaner architecture.
+* Designed an error screen with an icon and red text to indicate the lack of internet connection on the HomePage. The screen includes a "Retry" button that allows the user to recheck the connection.
 
 ## Features
 
