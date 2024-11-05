@@ -5,7 +5,6 @@ Welcome to the Team 12 wiki! Here you will find all the documentation on our pro
 
 ## Flutter
 * Daniel Acevedo - DanielAcevedo99
-* Laura Arias - Laudarias
 * Julián Villate - JackRakham
 
 ## Kotlin
