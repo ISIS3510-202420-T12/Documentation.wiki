@@ -82,7 +82,7 @@ For eventual connectivity scenarios we decided to give priority to clothes and d
 
 * The Favorites and Notifications functionalities keep working without internet access.
 
-* The Donations page, in absence of an Internet connection, displays a message that communicates the need of it. When reconnected, it automatically reloads the content.
+* The Donations page in Kotlin, in absence of an Internet connection, displays a message that communicates the need of it. When reconnected, it automatically reloads the content.
 
 ## Local memory strategies.
 
@@ -98,7 +98,7 @@ For instance, in the Kotlin app implementation we have used viewModelScope to en
 
 ## Cache strategies.
 
-Given the importance of images in our app. We decided to use cache to save the clothe's cards images in the marketplace so this images weren't downloaded again every time they appear on screen.
+Given the importance of images in our app, we decided to use cache to save clothes' cards images in the marketplace so these images weren't downloaded again every time they appear on screen. This helps reduce unnecesary efforts on storage and memory, which improves overall efficiency in the app. This is also good for users with unstable networks, because it will let them see the clothes' images without the need of a fast Internet connection.
  
 # Ethics Video
 ## Link: https://uniandes-my.sharepoint.com/:v:/g/personal/df_acevedo_uniandes_edu_co/Eby0u2DzQKtDtqufPictrNEBZGn3rTKGvcrnRImO5UpswA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pVwP9M
