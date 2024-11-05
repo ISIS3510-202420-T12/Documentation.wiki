@@ -64,4 +64,6 @@ Given that some resources like images are really heavy it is important to isolat
 
 Given the importance of images in our app. We decided to use cache to save the clothe's cards images in the marketplace so this images weren't downloaded again and again every time they appear on screen.
  
+# Ethics Video
+## Link:
 
