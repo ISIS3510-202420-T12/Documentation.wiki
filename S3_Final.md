@@ -31,6 +31,22 @@
 * Coroutines strategy applied to donation places fetch from firestore
 * BigQuery data fetch from firestore in hot-stream using both firestore extension and SQL sentences inside bigquery
 
+### Julián Castro's contributions
+* Fixed bugs in login and register screens
+* Biometric authentication visuals added in the Login functionality
+* Biometric permissions added in AndroidManifest
+* Creation of Firebase database for authentication and data storage
+* Implemented eventual connectivity strategy for the Donations page
+* Created a function to check Internet connection and apply it as part of ECn strategy
+
+
+### Alejandro Gómez's contributions
+* Added cache strategy
+* Added memory strategies
+* Updated Home Screen
+* Updated the detail display of a Clothing item
+* Added firebase database attributes to models
+
 ## Features
 
 Including features added in the last Sprint. These are the current features of the app:
@@ -43,7 +59,7 @@ Including features added in the last Sprint. These are the current features of t
 * Notifications: Now your activity is tracked and you can check it thorough the notifications page.
 
 
-## Bussines Questions implemented for this sprint
+## Business Questions implemented for this sprint
 
 
 * Which product categories are the most sold? Type 4
@@ -58,17 +74,19 @@ Including features added in the last Sprint. These are the current features of t
 
 ## Eventual connectivity strategies.
 
-For eventual connectivity scenarios we decided to give priority to clothes information. Users now can view their favorite items in the new favorites page offline. Also, if the user has already log in in the past, they can use the app freely in their account offline. Also, users can watch their notifications history.
+For eventual connectivity scenarios we decided to give priority to clothes and donations' information. Users now can view their favorite items in the new favorites page offline. Also, if the user has already log in in the past, they can use the app freely in their account offline. Also, users can watch their notifications history.
 
 * When without internet connection users can log in in the app using their fingerprint. 
 
-* When internet connection state switches in the app, most functionalities(Donation and marketplace) that require internet connection are blocked with a screen that displays information about the need of internet access and has a button "retry" that let's the app recover it's normal state.
+* When internet connection state switches in the app, most functionalities that require internet connection are blocked with a screen that displays information about the need of internet access and has a button "retry" that let's the app recover it's normal state.
 
 * The Favorites and Notifications functionalities keep working without internet access.
 
+* The Donations page, in absence of an Internet connection, displays a message that communicates the need of it. When reconnected, it automatically reloads the content.
+
 ## Local memory strategies.
 
-For local memory we decided to save the user information locally, this information is acceded when the app starts. Also, the notifications and favorites list are saved locally in order to be acceded without the need of internet connection.
+For local memory we decided to save the user information locally, this information is acceded when the app starts. Also, the notifications and favorites list are saved locally in order to be accessed without the need of internet connection. Because there is not a real necessity of loading in a database the clothes that a user marks as favorites, and due to the fact that they don't really take up much space in users' phones, we decided to keep these features in local storage.
 
 ## Multi-threading/Coroutines strategies
 
@@ -80,7 +98,7 @@ For instance, in the Kotlin app implementation we have used viewModelScope to en
 
 ## Cache strategies.
 
-Given the importance of images in our app. We decided to use cache to save the clothe's cards images in the marketplace so this images weren't downloaded again and again every time they appear on screen.
+Given the importance of images in our app. We decided to use cache to save the clothe's cards images in the marketplace so this images weren't downloaded again every time they appear on screen.
  
 # Ethics Video
 ## Link: https://uniandes-my.sharepoint.com/:v:/g/personal/df_acevedo_uniandes_edu_co/Eby0u2DzQKtDtqufPictrNEBZGn3rTKGvcrnRImO5UpswA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pVwP9M
