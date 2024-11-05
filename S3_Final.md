@@ -29,6 +29,7 @@
 * Navbar creation
 * Creation of project structure with BaseContentPage class as a factory method implementation
 * Coroutines strategy applied to donation places fetch from firestore
+* BigQuery data fetch from firestore in hot-stream using both firestore extension and SQL sentences inside bigquery
 
 ## Features
 
