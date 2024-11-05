@@ -16,6 +16,20 @@
 * Enhanced the login screen functionality to provide detailed error messages on authentication failure, integrated a ‘Discover now’ button redirecting to the authentication screen, and updated user creation logic to reside in the viewmodel for a cleaner architecture.
 * Designed an error screen with an icon and red text to indicate the lack of internet connection on the HomePage. The screen includes a "Retry" button that allows the user to recheck the connection.
 
+### Ronald Pardo's contributions.
+* Map visualization page
+* Map visualization pins added
+* Map focus function in map added
+* Donation points in maps as a slideshow added, ordered from distance to the user ascending
+* Firestore connection to Donation page
+* Firestore connection to Home page
+* Solved multiple bugs on location permissions and location fetch processes
+* Location permission and location data functionalities
+* Donate function inside Donation page
+* Navbar creation
+* Creation of project structure with BaseContentPage class as a factory method implementation
+* Coroutines strategy applied to donation places fetch from firestore
+
 ## Features
 
 Including features added in the last Sprint. These are the current features of the app:
