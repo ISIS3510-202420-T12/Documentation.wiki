@@ -83,5 +83,5 @@ For instance, in the Kotlin app implementation we have used viewModelScope to en
 Given the importance of images in our app. We decided to use cache to save the clothe's cards images in the marketplace so this images weren't downloaded again and again every time they appear on screen.
  
 # Ethics Video
-## Link:
+## Link: https://uniandes-my.sharepoint.com/:v:/g/personal/df_acevedo_uniandes_edu_co/Eby0u2DzQKtDtqufPictrNEBZGn3rTKGvcrnRImO5UpswA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pVwP9M
 
