@@ -3,7 +3,13 @@
 ## Contributions
 
 ### Julian Villate's contributions.
+* Added profile page.
 
+* Added purchase history feature.
+
+* Added Sales model and repository.
+
+* Added user sales data access through used viewmodel.
 
 ### Daniel Acevedo's contributions.
 * Login Fix: Replaced hardcoded credentials with Firestore validation for user login.
