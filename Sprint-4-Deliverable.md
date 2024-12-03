@@ -38,6 +38,9 @@
 
 ### Alejandro Gómez's contributions
 
+* Profiling before optimizations
+
+
 
 ## Features
 
