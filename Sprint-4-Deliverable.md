@@ -97,6 +97,16 @@ Given the importance of images in our app, we decided to use cache to save cloth
 #### Targeted Feature
 The targeted feature is the filtering done on the main page. This consists of conditional rendering of ClotheCards based on the selected categories at the top of the page.
 #### Prior Profiling
+![image](https://github.com/user-attachments/assets/cb7a4b2d-4287-4ed2-bc0d-b136a80c1a43)
+Jank huge
+![image](https://github.com/user-attachments/assets/ab9a4050-3541-41f3-b802-60550baf1cda)
+jank medium
+![image](https://github.com/user-attachments/assets/8b4f3f47-7723-4a1a-8d95-60a9eab4f083)
+jank without problems
+![image](https://github.com/user-attachments/assets/271ff826-fa2e-4e4e-9bb3-cc1cac33d9e0)
+Bottom Up filtered by self time CPU Profiling
+![image](https://github.com/user-attachments/assets/4f5f9c83-7a7a-4ecb-b0fc-822a83aa633b)
+Bottom Up filtered by total time CPU 
 #### Changes
 #### Later Profiling
  
