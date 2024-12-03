@@ -129,6 +129,13 @@ Overdrawing
 
 The light blue background and the design elements, such as cards, images, and navigation components, are well-implemented to prevent overdraw issues. The app is performing efficiently, with no significant rendering problems.
 #### Changes
+
+![image](https://github.com/user-attachments/assets/c53ff09a-9c68-49ec-9b25-052e0d87b9a0)
+
+
+Changing from a StatefulWidget to a StatelessWidget in Flutter can be considered an effective micro-optimization because it reduces the complexity of the widget lifecycle and decreases overhead during widget rebuilds. A StatefulWidget introduces a State object that Flutter must manage separately, tracking lifecycle events such as initState, dispose, and setState. These operations involve additional memory usage and processing, which can accumulate in scenarios with frequent rebuilds or a large number of widgets. By switching to a StatelessWidget, you eliminate this overhead, as the widget has no associated state to manage, leading to faster rendering and a smaller memory footprint.
+
+Moreover, StatelessWidget is optimized for scenarios where the UI does not depend on dynamic changes or local state. Without the need for state-related computations, the widget tree becomes leaner and rebuilds are more efficient, especially in complex UIs. This optimization can significantly improve performance in apps with high frame rate requirements or when targeting lower-end devices. While the difference may not always be dramatic, in high-performance applications or resource-constrained environments, every small optimization contributes to a smoother user experience.
 #### Later Profiling
 
 Overdrawing: This contemplates a full analysis for the UI of the release for Sprint 4
