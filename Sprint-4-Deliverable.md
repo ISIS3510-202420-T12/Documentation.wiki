@@ -30,7 +30,15 @@
 * Filtering on Featured section fix.
 
 ### Ronald Pardo's contributions.
-
+* Created header and set up its navigation to start its implementation
+* Create profile page
+* Updated clothing detail screen with more useful information and better UI/UX
+* Created a better UI/UX for home page
+* Created implementation of supabase storage system for users images and backgrounds
+* View model of new table users
+* Implemented local storage strategy on login with biometrics with encrypted shared preferences
+* Implemented coroutine strategy with fetch of new user table
+* Fixed bugs of filters in homepage
 
 ### Julián Castro's contributions
 
@@ -55,6 +63,7 @@ Including features added in the last Sprint. These are the current features of t
 * (New) Profile page: A page where you can see the user basic information.
 * (New) Purchase history: A list where you can see your last purchases.
 * (New) Searchbar: A search bar where you can search for clothes.
+* (New) Notifications: page that shows user notifications such as buy of an item they sell
 
 
 ## Business Questions implemented for this sprint
@@ -85,6 +94,8 @@ Additionally, with the introduction of the marketplace search feature, the provi
 
 Additionally, SharedPreferences is used to update and manage the search history dynamically. When a user performs a new search, the addSearch method adds the query to the top of the recentSearches list, ensuring uniqueness by checking for duplicates. The updated list is then saved back to SharedPreferences using the setStringList method, keeping the local storage in sync. Furthermore, the clearSearchHistory method allows users to delete their search history, removing both the local state and the stored data in SharedPreferences. This integration ensures a seamless and persistent user experience by maintaining recent searches across app sessions while providing flexibility to manage the search history.
 
+For the login page we have made use of the feature encrypted shared preferences to store the encrypted values of user and password, with this we only give access to the user email to the rest of the views, as this is the only neeeded value to extract the user data for the other views.
+
 This is how the feature looks like:
 ![WhatsApp Image 2024-12-02 at 23 41 24_da2dddee](https://github.com/user-attachments/assets/fc942a00-128a-4857-8c19-7116b6572593)
 
@@ -93,6 +104,8 @@ This is how the feature looks like:
 Given that some resources like images are really heavy it is important to isolate the processes that load information. That's why out strategy is to use a dedicated background processing system for heavy tasks using concurrency mainly. This using methods from each platform like await, async, isolate or stream that allows to run multiple tasks without blocking the main thread while loading data for each screen.
 
 For instance, in the Kotlin app implementation we have used viewModelScope to encapsulate a suspended function that fetches the data from a Firestore instance. Coroutines provide a way to handle concurrency without necessarily creating new threads. When a coroutine is launched using viewModelScope.launch, it runs concurrently with the main thread, allowing asynchronous tasks to be performed without blocking the main UI thread. This is a concurrency strategy because it allows multiple tasks (like network calls) to proceed independently, in this case, while the main thread remains responsive. Firebase's .await() implicitly switches to a background thread to fetch data, so while coroutines are concurrency-first, multithreading can be involved in the background, depending on the dispatcher and operations in use for Firestore.
+
+With the implementation of the new table on Users in the code, now we implement a coroutine to fetch the data from it, through the viewModelScope function that has inside the DB fetch call. (Koltin)
 
 ![image](https://github.com/user-attachments/assets/86f8c64d-a28f-4518-bbe4-00f52c8bb727)
 
