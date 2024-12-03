@@ -47,7 +47,9 @@ Including features added in the last Sprint. These are the current features of t
 
 ## Business Questions implemented for this sprint
 
-
+* How much time in average does the users spend in the profile page?
+* How much time in average does the users spend in the marketplace view?
+* What percentage of users use the search bar?
 
 
 ## Eventual connectivity strategies.
