@@ -106,7 +106,14 @@ jank without problems
 ![image](https://github.com/user-attachments/assets/271ff826-fa2e-4e4e-9bb3-cc1cac33d9e0)
 Bottom Up filtered by self time CPU Profiling
 ![image](https://github.com/user-attachments/assets/4f5f9c83-7a7a-4ecb-b0fc-822a83aa633b)
-Bottom Up filtered by total time CPU 
+Bottom Up filtered by total time CPU
+![image](https://github.com/user-attachments/assets/3e0f9779-8c12-413a-807e-52746fe73c12)
+MethodTable
+![image](https://github.com/user-attachments/assets/573cb1f4-4d25-4fad-b28d-960fad828d35)
+CPU Flame Chart
+![image](https://github.com/user-attachments/assets/9e9b2444-a0f7-442a-bdec-42ec3e33b3ed)
+Memory analysis
+ 
 
 Overdrawing
 ![Imagen de WhatsApp 2024-12-02 a las 23 21 01_515fbc7c](https://github.com/user-attachments/assets/9feaf3df-7888-45d6-93e8-2acbb7539285)
