@@ -130,7 +130,8 @@ Overdrawing
 The light blue background and the design elements, such as cards, images, and navigation components, are well-implemented to prevent overdraw issues. The app is performing efficiently, with no significant rendering problems.
 #### Changes
 #### Later Profiling
-Overdrawing
+
+Overdrawing: This contemplates a full analysis for the UI of the release for Sprint 4
 ![Imagen de WhatsApp 2024-12-02 a las 23 21 01_515fbc7c](https://github.com/user-attachments/assets/9feaf3df-7888-45d6-93e8-2acbb7539285)
 ![Imagen de WhatsApp 2024-12-02 a las 23 21 01_e0715f3a](https://github.com/user-attachments/assets/6b75025a-8bf7-43d3-8743-394a42b119d1)
 ![Imagen de WhatsApp 2024-12-02 a las 23 21 01_fd5c7045](https://github.com/user-attachments/assets/cd4a0013-7ea9-4aad-a99e-e4054672d33a)
