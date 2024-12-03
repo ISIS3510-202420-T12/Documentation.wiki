@@ -81,6 +81,12 @@ For eventual connectivity scenarios we decided to give priority to clothes and d
 ## Local memory strategies.
 
 For local memory we decided to save the user information locally, this information is acceded when the app starts. Also, the notifications and favorites list are saved locally in order to be accessed without the need of internet connection. Because there is not a real necessity of loading in a database the clothes that a user marks as favorites, and due to the fact that they don't really take up much space in users' phones, we decided to keep these features in local storage.
+Additionally, with the introduction of the marketplace search feature, the provided MarketplaceSearchPage implementation, SharedPreferences is utilized as a local storage mechanism to persist the user's recent search history. When the app is launched, the _loadRecentSearches method retrieves the list of recent searches from SharedPreferences using the getStringList method and assigns it to the recentSearches variable. This ensures that users see their search history even after closing and reopening the app. If no previous search history exists, a fallback to an empty list is provided. The list is displayed in the app's UI, allowing users to revisit their previous searches conveniently.
+
+Additionally, SharedPreferences is used to update and manage the search history dynamically. When a user performs a new search, the addSearch method adds the query to the top of the recentSearches list, ensuring uniqueness by checking for duplicates. The updated list is then saved back to SharedPreferences using the setStringList method, keeping the local storage in sync. Furthermore, the clearSearchHistory method allows users to delete their search history, removing both the local state and the stored data in SharedPreferences. This integration ensures a seamless and persistent user experience by maintaining recent searches across app sessions while providing flexibility to manage the search history.
+
+This is how the feature looks like:
+![WhatsApp Image 2024-12-02 at 23 41 24_da2dddee](https://github.com/user-attachments/assets/fc942a00-128a-4857-8c19-7116b6572593)
 
 ## Multi-threading/Coroutines strategies
 
