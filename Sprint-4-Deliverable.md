@@ -40,6 +40,9 @@ Including features added in the last Sprint. These are the current features of t
 * Donation Map: A page where you can see where are local clothe donation places.
 * Favorites: A screen where you can now see your favorite items from the marketplace.
 * Notifications: Now your activity is tracked and you can check it thorough the notifications page.
+* (New) Profile page: A page where you can see the user basic information.
+* (New) Purchase history: A list where you can see your last purchases.
+* (New) Searchbar: A search bar where you can search for clothes.
 
 
 ## Business Questions implemented for this sprint
@@ -59,7 +62,7 @@ Including features added in the last Sprint. These are the current features of t
 
 ## Cache strategies.
 
-
+* Cached images for purchase history view.
  
 # Ethics Video
 ## Link: 
