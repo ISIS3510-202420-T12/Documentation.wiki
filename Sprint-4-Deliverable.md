@@ -20,6 +20,15 @@
 
 * Code Refactoring: Used Provider for dependency injection, improved error handling, and ensured widgets react dynamically to ViewModel updates.
 
+### David Valderrama's contributions.
+* Added marketplace search page.
+
+* Added marketplace search result page.
+
+* CategoryTab now reflects state through rendering color despite page change.
+
+* Filtering on Featured section fix.
+
 ### Ronald Pardo's contributions.
 
 
