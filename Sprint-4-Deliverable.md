@@ -93,7 +93,6 @@ Given the importance of images in our app, we decided to use cache to save cloth
 (New) Cached images for purchase history view.
 
 ## Micro-optimization Strategies
-The following section presents the implemented micro-optimizations
 ### Flutter App
 #### Targeted Feature
 The targeted feature is the filtering done on the main page. This consists of conditional rendering of ClotheCards based on the selected categories at the top of the page.
@@ -102,5 +101,5 @@ The targeted feature is the filtering done on the main page. This consists of co
 #### Later Profiling
  
 # Ethics Video
-## Link: 
+## Link: https://uniandes-my.sharepoint.com/:v:/g/personal/df_acevedo_uniandes_edu_co/EfyDQJP-531LkFmRwGmxAtgBABUwcZlifF4i5VyOZyVqhA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HFn2OL
 
