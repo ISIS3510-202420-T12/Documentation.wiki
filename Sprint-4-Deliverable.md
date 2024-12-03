@@ -112,8 +112,9 @@ MethodTable
 ![image](https://github.com/user-attachments/assets/573cb1f4-4d25-4fad-b28d-960fad828d35)
 CPU Flame Chart
 ![image](https://github.com/user-attachments/assets/9e9b2444-a0f7-442a-bdec-42ec3e33b3ed)
-Memory analysis
- 
+Memory analysis - Snapshot 1
+![image](https://github.com/user-attachments/assets/2dca42e4-ddd2-4a5a-9bcd-d3ec3b9295ac)
+Memory analysis - Snapshot 2
 
 Overdrawing
 ![Imagen de WhatsApp 2024-12-02 a las 23 21 01_515fbc7c](https://github.com/user-attachments/assets/9feaf3df-7888-45d6-93e8-2acbb7539285)
