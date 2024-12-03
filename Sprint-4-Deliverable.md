@@ -64,6 +64,8 @@ For eventual connectivity scenarios we decided to give priority to clothes and d
 
 * The Donations page in Kotlin, in absence of an Internet connection, displays a message that communicates the need of it. When reconnected, it automatically reloads the content.
 
+* (New) In the profile view if the internet connection is not available the app tries to retrieve information from cache, if this fails, the app displays a no connection message.
+
 ## Local memory strategies.
 
 For local memory we decided to save the user information locally, this information is acceded when the app starts. Also, the notifications and favorites list are saved locally in order to be accessed without the need of internet connection. Because there is not a real necessity of loading in a database the clothes that a user marks as favorites, and due to the fact that they don't really take up much space in users' phones, we decided to keep these features in local storage.
