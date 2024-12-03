@@ -117,9 +117,19 @@ Overdrawing
 ![Imagen de WhatsApp 2024-12-02 a las 23 21 02_e97dac6e](https://github.com/user-attachments/assets/ad08e1e8-4914-4e7f-b37a-8361d3ee5521)
 ![Imagen de WhatsApp 2024-12-02 a las 23 21 03_9b0f7879](https://github.com/user-attachments/assets/d557d943-e2c1-4561-be4c-07d3ec3f9642)
 ![Imagen de WhatsApp 2024-12-02 a las 23 21 03_96a4e5ee](https://github.com/user-attachments/assets/bbc32228-c192-4a86-bdb8-6070fc4764c0)
-
+The light blue background and the design elements, such as cards, images, and navigation components, are well-implemented to prevent overdraw issues. The app is performing efficiently, with no significant rendering problems.
 #### Changes
 #### Later Profiling
+Overdrawing
+![Imagen de WhatsApp 2024-12-02 a las 23 21 01_515fbc7c](https://github.com/user-attachments/assets/9feaf3df-7888-45d6-93e8-2acbb7539285)
+![Imagen de WhatsApp 2024-12-02 a las 23 21 01_e0715f3a](https://github.com/user-attachments/assets/6b75025a-8bf7-43d3-8743-394a42b119d1)
+![Imagen de WhatsApp 2024-12-02 a las 23 21 01_fd5c7045](https://github.com/user-attachments/assets/cd4a0013-7ea9-4aad-a99e-e4054672d33a)
+![Imagen de WhatsApp 2024-12-02 a las 23 21 02_9f233c50](https://github.com/user-attachments/assets/2ad2161b-89e2-44f9-a32d-b4d0e2e74632)
+![Imagen de WhatsApp 2024-12-02 a las 23 21 02_78a95655](https://github.com/user-attachments/assets/9c3cf362-1ca6-4e3a-9c4e-68f70ce634fb)
+![Imagen de WhatsApp 2024-12-02 a las 23 21 02_e97dac6e](https://github.com/user-attachments/assets/ad08e1e8-4914-4e7f-b37a-8361d3ee5521)
+![Imagen de WhatsApp 2024-12-02 a las 23 21 03_9b0f7879](https://github.com/user-attachments/assets/d557d943-e2c1-4561-be4c-07d3ec3f9642)
+![Imagen de WhatsApp 2024-12-02 a las 23 21 03_96a4e5ee](https://github.com/user-attachments/assets/bbc32228-c192-4a86-bdb8-6070fc4764c0)
+The light blue background and the design elements, such as cards, images, and navigation components, are well-implemented to prevent overdraw issues. The app is performing efficiently, with no significant rendering problems.
  
 # Ethics Video
 ## Link: https://uniandes-my.sharepoint.com/:v:/g/personal/df_acevedo_uniandes_edu_co/EfyDQJP-531LkFmRwGmxAtgBABUwcZlifF4i5VyOZyVqhA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HFn2OL
